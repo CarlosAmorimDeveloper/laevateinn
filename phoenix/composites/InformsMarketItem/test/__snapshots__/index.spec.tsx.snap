@@ -1,0 +1,79 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`InformsMarketItem Should render tree of snapshot test in component 1`] = `
+<div
+  className="InformsMarketItem"
+  data-component="InformsMarketItem"
+>
+  <div
+    className="ds-section-date-container"
+    data-component="Box"
+  >
+    <div
+      className="ds-section-date-content"
+      data-component="Box"
+    >
+      <svg
+        fill="none"
+        height={16}
+        viewBox="0 0 14 16"
+        width={16}
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <path
+          d="M12.333 2h-.667V.666h-1.333V2H3.666V.666H2.333V2h-.667C.933 2 .333 2.6.333 3.333V14c0 .733.6 1.333 1.333 1.333h10.667c.733 0 1.333-.6 1.333-1.333V3.333c0-.733-.6-1.333-1.333-1.333zm0 12H1.666V6.666h10.667V14zm0-8.667H1.666v-2h10.667v2z"
+          fill="#000"
+        />
+      </svg>
+      <span
+        className="ds-section-date-day"
+      >
+        18
+      </span>
+      <p
+        className="ds-section-date-mounth"
+        data-component="Text"
+      >
+        abr
+      </p>
+    </div>
+    <svg
+      data-testid="informs-market-item-click"
+      fill="none"
+      height={16}
+      onClick={[Function]}
+      viewBox="0 0 12 14"
+      width={16}
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <path
+        d="M9.643.25c-1.294 0-2.357 1.046-2.357 2.32 0 .202.03.4.08.587L3.971 5.325a2.357 2.357 0 00-1.614-.646C1.063 4.68 0 5.726 0 7 0 8.275 1.063 9.32 2.357 9.32c.63 0 1.203-.244 1.627-.646l3.382 2.169a2.23 2.23 0 00-.08.586c0 1.274 1.063 2.32 2.357 2.32 1.294 0 2.357-1.046 2.357-2.32 0-1.274-1.063-2.32-2.357-2.32-.625 0-1.19.25-1.614.646L4.634 7.586c.05-.187.08-.384.08-.586 0-.204-.03-.398-.08-.587l3.382-2.169c.424.403.996.646 1.627.646C10.937 4.89 12 3.844 12 2.57 12 1.296 10.937.25 9.643.25zm0 1.265a1.054 1.054 0 110 2.11 1.054 1.054 0 110-2.11zm-7.286 4.43a1.054 1.054 0 110 2.11 1.054 1.054 0 110-2.11zm7.286 4.43a1.054 1.054 0 110 2.11 1.054 1.054 0 110-2.11z"
+        fill="#65747A"
+      />
+    </svg>
+  </div>
+  <div
+    className="ds-description-content"
+    data-component="Box"
+  >
+    <p
+      className="ds-description"
+      data-component="Text"
+      style={
+        {
+          "fontWeight": 700,
+          "marginBottom": 24,
+        }
+      }
+    >
+      Realização da Assembleia Geral Ordinária
+    </p>
+    <p
+      className="ds-time"
+      data-component="Text"
+    >
+      03/03/2022
+    </p>
+  </div>
+</div>
+`;

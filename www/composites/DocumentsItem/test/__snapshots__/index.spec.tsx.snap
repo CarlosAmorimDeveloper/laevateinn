@@ -1,0 +1,15 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`DocumentsItem Should render tree of snapshot test in component 1`] = `
+<div
+  className="DocumentsItem"
+  data-component="DocumentsItem"
+>
+  <div
+    className="ds-container"
+    data-component="Box"
+  >
+    Termos e Condições de Uso
+  </div>
+</div>
+`;

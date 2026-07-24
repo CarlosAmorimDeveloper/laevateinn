@@ -1,0 +1,25 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`InformativeInvestmentsCard Should render tree of snapshot test in component 1`] = `
+<div
+  className="InformativeInvestmentsCard"
+  data-component="InformativeInvestmentsCard"
+>
+  <img
+    className="ds-icon"
+    data-component="Image"
+    src="investments_stock.svg"
+  />
+  <h3
+    className="ds-title"
+  >
+    Ações
+  </h3>
+  <p
+    className="ds-description"
+    data-component="Text"
+  >
+    Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+  </p>
+</div>
+`;

@@ -1,0 +1,9 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Input Should render tree of snapshot test in component 1`] = `
+<input
+  className=""
+  data-component="Input"
+  placeholder="Digite seu nome"
+/>
+`;

@@ -1,0 +1,94 @@
+@import "../../../src/picpay.less";
+
+.Profitability-Picpay {
+  flex-direction: column;
+  padding-right: 1px;
+
+  .ds-upside-wrapper {
+    justify-content: space-between;
+    display: flex;
+    padding-bottom: 4.5px;
+  }
+
+  .ds-price-variation {
+    font-size: var(--font-size-note);
+    line-height: 16px;
+    color: var(--elevate-03);
+    font-weight: bold;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    max-width: 90%;
+  }
+
+  .ds-sensitive-info {
+    width: 70px;
+    height: 16px;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+  }
+
+  .ds-price-variation-sensitive {
+    font-size: var(--font-size-note);
+    line-height: 16px;
+    color: var(--elevate-03);
+    font-weight: bold;
+  }
+
+  .ds-icon-wrapper {
+    display: inline-flex;
+    max-width: 90%;
+  }
+
+  .ds-upside-icon {
+    margin-right: 8px;
+    background-color: var(--success-50);
+    height: 16px;
+    width: 16px;
+    border-radius: 8px;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+  }
+
+  .ds-percent-variation {
+    font-size: var(--font-size-note);
+    line-height: 16px;
+    color: var(--primary-500);
+    font-weight: 400;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  &.isNegative {
+    .ds-percent-variation {
+      color: var(--critical-500);
+    }
+
+    .ds-upside-icon {
+      background-color: var(--critical-50);
+    }
+  }
+}
+
+.ds-period-label {
+  margin-top: 4px;
+  font-size: var(--font-size-label);
+  line-height: 16px;
+  color: var(--elevate-03);
+  font-weight: 400;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  max-width: 90%;
+}
+
+&.loading {
+  .ds-profitability-progress {
+    .ds-skeleton {
+      height: 49px;
+    }
+  }
+}

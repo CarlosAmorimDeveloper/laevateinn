@@ -1,0 +1,85 @@
+@import "../../../src/picpay.less";
+
+.FixedIncomeItemFavorite {
+  border: 1px solid var(--scale-200);
+  border-radius: 12px;
+  padding: 16px;
+  display: flex;
+  justify-content: space-between;
+
+  .fixed-income-container {
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .fixed-tag-wrapper {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+
+  .fixed-tag-container {
+    background-color: var(--success-50);
+    padding: 4px 8px;
+    border-radius: 9px;
+    display: inline-flex;
+    height: 24px;
+  }
+
+  .fixed-tag-name {
+    font-size: var(--font-size-label);
+    font-weight: 500;
+    line-height: 16px;
+    color: var(--primary-700);
+  }
+
+  .fixed-income-title {
+    font-size: var(--font-size-body);
+    font-weight: 700;
+    line-height: 19px;
+    color: var(--scale-900);
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .fixed-income-description {
+    font-size: var(--font-size-note);
+    font-weight: 400;
+    line-height: 17px;
+    color: var(--scale-900);
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .fixed-income-content {
+    padding-top: 8px;
+  }
+
+  .fixed-income-heading-wrapper {
+    display: flex;
+    gap: 8px;
+    flex-direction: column;
+  }
+
+  .fixed-income-icon-wrapper {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    align-self: center;
+    justify-content: flex-end;
+    flex: 0.5;
+  }
+
+  &.loading {
+    padding: 0px;
+    border: none;
+
+    .fixed-income-skeleton {
+      height: 84px;
+      width: 100%;
+      border-radius: 12px;
+    }
+  }
+}

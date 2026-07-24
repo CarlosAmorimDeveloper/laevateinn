@@ -1,0 +1,39 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Button Should render tree of snapshot test in component 1`] = `
+<button
+  className="ButtonModal"
+  data-component="Button"
+>
+  <div
+    className="ds-input"
+    data-component="Box"
+  >
+    <p
+      className="ds-title"
+      data-component="Text"
+    />
+    <p
+      className="ds-label"
+      data-component="Text"
+    />
+  </div>
+  <div
+    className="ds-image"
+    data-component="Box"
+  >
+    <svg
+      fill="none"
+      height={6}
+      viewBox="0 0 10 6"
+      width={12}
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <path
+        d="M4.293 5.293L.707 1.707C.077 1.077.523 0 1.414 0h7.172c.89 0 1.337 1.077.707 1.707L5.707 5.293a1 1 0 01-1.414 0z"
+        fill="#000"
+      />
+    </svg>
+  </div>
+</button>
+`;

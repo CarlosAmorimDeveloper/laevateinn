@@ -1,0 +1,70 @@
+@import "../../../src/global.less";
+
+.ActiveFilteredItem-Phoenix {
+  border-radius: 16px;
+  padding: 16px 32px;
+  display: flex;
+  flex-direction: row;
+  min-height: 73px;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+  border: 1px solid transparent;
+  white-space: nowrap;
+  overflow: hidden;
+
+  &.bordered {
+    border: 1px solid #e0edf2;
+  }
+
+  .ds-active-filtered-link {
+    display: flex;
+    flex: 1;
+    justify-content: space-between;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    overflow: hidden;
+  }
+
+  .ds-icon-container {
+    border-radius: 8px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .ds-query-part-container {
+    display: flex;
+    flex: 0.9;
+    max-width: 70%;
+  }
+
+  .ds-left-stack-container {
+    margin-left: 16px;
+    display: flex;
+    flex-direction: column;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    overflow: hidden;
+
+    .ds-tag-container {
+      font-size: var(--font-size-label);
+      font-weight: 700;
+      color: var(--BASE_0);
+      text-overflow: ellipsis;
+      white-space: nowrap;
+      overflow: hidden;
+    }
+
+    .ds-stack-card-title {
+      border-radius: 4px;
+      color: var(--BASE_0);
+      font-size: var(--font-size-body);
+      font-weight: 600;
+      margin: 0px;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+      overflow: hidden;
+    }
+  }
+}

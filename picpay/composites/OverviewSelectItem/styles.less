@@ -1,0 +1,91 @@
+@import "../../../src/picpay.less";
+
+.OverviewSelectItem-Picpay {
+  align-items: center;
+  flex-direction: column;
+  display: inline-flex;
+
+  .ds-overview-wrapper {
+    display: flex;
+    padding: 1px;
+    border-radius: 13px;
+    align-items: center;
+    justify-content: center;
+
+    .ds-overview-content {
+      display: flex;
+      padding: 14px;
+      background-color: var(--scale-50);
+      border-radius: 12px;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .ds-overview-icon {
+      margin-right: 10px;
+      height: 16px;
+      width: 22px;
+    }
+
+    svg {
+      margin-right: 10px;
+    }
+
+    .ds-overview-title {
+      font-size: var(--font-size-label);
+      line-height: 14px;
+      color: var(--scale-900);
+      font-weight: bold;
+    }
+  }
+
+  .ds-overview-selected-line {
+    background-color: transparent;
+    height: 5px;
+    border-radius: 12px;
+    display: flex;
+    width: 24px;
+    margin-top: 4px;
+  }
+
+  &.selected {
+    .ds-overview-wrapper {
+      background: conic-gradient(
+        from 90deg,
+        var(--success-10),
+        var(--success-100),
+        var(--primary-500)
+      );
+    }
+
+    .ds-overview-selected-line {
+      background-color: var(--primary-500);
+    }
+
+    &.us {
+      .ds-overview-wrapper {
+        background: conic-gradient(
+          from 90deg,
+          var(--solid-50),
+          var(--solid-500)
+        );
+      }
+
+      .ds-overview-selected-line {
+        background-color: var(--solid-500);
+      }
+    }
+  }
+
+  &.loading {
+    height: 55px;
+    padding: 1px;
+    width: 110px;
+
+    .ds-overview-skeleton {
+      height: 44px;
+      border-radius: 12px;
+      width: 108.62px;
+    }
+  }
+}

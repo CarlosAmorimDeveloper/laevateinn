@@ -1,0 +1,174 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`BankData Should render tree of snapshot test in component 1`] = `
+<div
+  className="BankData"
+  data-component="BankData"
+>
+  <div
+    className="ds-bank-data-up-container"
+    data-component="Box"
+  >
+    <div
+      className="ds-left-container"
+      data-component="Box"
+    >
+      <p
+        className="ds-left-title"
+        data-component="Text"
+      >
+        469 - Liga Invest
+      </p>
+      <p
+        className="ds-left-description"
+        data-component="Text"
+      >
+        Banco
+      </p>
+    </div>
+    <div
+      data-component="Box"
+      data-testid="bank-data-on-bank-click"
+      onClick={[Function]}
+    >
+      <svg
+        fill="none"
+        height={20}
+        viewBox="0 0 24 25"
+        width={18}
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <g
+          clipPath="url(#clip0_1597_260516)"
+        >
+          <path
+            d="M21 9.44a1.307 1.307 0 00-.06-.27v-.09a1.07 1.07 0 00-.19-.28l-6-6a1.071 1.071 0 00-.28-.19.32.32 0 00-.09 0 .88.88 0 00-.33-.11H10a3 3 0 00-3 3v1H6a3 3 0 00-3 3v10a3 3 0 003 3h8a3 3 0 003-3v-1h1a3 3 0 003-3v-6-.06zm-6-3.53l2.59 2.59H16a1 1 0 01-1-1V5.91zm0 13.59a1 1 0 01-1 1H6a1 1 0 01-1-1v-10a1 1 0 011-1h1v7a3 3 0 003 3h5v1zm4-4a1 1 0 01-1 1h-8a1 1 0 01-1-1v-10a1 1 0 011-1h3v3a3 3 0 003 3h3v5z"
+            fill="#3333"
+          />
+        </g>
+        <defs>
+          <clipPath
+            id="clip0_1597_260516"
+          >
+            <path
+              d="M0 0H24V24H0z"
+              fill="#3333"
+              transform="translate(0 .5)"
+            />
+          </clipPath>
+        </defs>
+      </svg>
+    </div>
+  </div>
+  <div
+    className="ds-bank-data-container"
+    data-component="Box"
+  >
+    <div
+      className="ds-left-container"
+      data-component="Box"
+    >
+      <p
+        className="ds-left-title"
+        data-component="Text"
+      >
+        00001
+      </p>
+      <p
+        className="ds-left-description"
+        data-component="Text"
+      >
+        Agência
+      </p>
+    </div>
+    <div
+      data-component="Box"
+      data-testid="bank-data-on-agency-click"
+      onClick={[Function]}
+    >
+      <svg
+        fill="none"
+        height={20}
+        viewBox="0 0 24 25"
+        width={18}
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <g
+          clipPath="url(#clip0_1597_260516)"
+        >
+          <path
+            d="M21 9.44a1.307 1.307 0 00-.06-.27v-.09a1.07 1.07 0 00-.19-.28l-6-6a1.071 1.071 0 00-.28-.19.32.32 0 00-.09 0 .88.88 0 00-.33-.11H10a3 3 0 00-3 3v1H6a3 3 0 00-3 3v10a3 3 0 003 3h8a3 3 0 003-3v-1h1a3 3 0 003-3v-6-.06zm-6-3.53l2.59 2.59H16a1 1 0 01-1-1V5.91zm0 13.59a1 1 0 01-1 1H6a1 1 0 01-1-1v-10a1 1 0 011-1h1v7a3 3 0 003 3h5v1zm4-4a1 1 0 01-1 1h-8a1 1 0 01-1-1v-10a1 1 0 011-1h3v3a3 3 0 003 3h3v5z"
+            fill="#3333"
+          />
+        </g>
+        <defs>
+          <clipPath
+            id="clip0_1597_260516"
+          >
+            <path
+              d="M0 0H24V24H0z"
+              fill="#3333"
+              transform="translate(0 .5)"
+            />
+          </clipPath>
+        </defs>
+      </svg>
+    </div>
+  </div>
+  <div
+    className="ds-bank-data-container"
+    data-component="Box"
+  >
+    <div
+      className="ds-left-container"
+      data-component="Box"
+    >
+      <p
+        className="ds-left-title"
+        data-component="Text"
+      >
+        000000203-3
+      </p>
+      <p
+        className="ds-left-description"
+        data-component="Text"
+      >
+        Número da conta
+      </p>
+    </div>
+    <div
+      data-component="Box"
+      data-testid="bank-data-on-account-click"
+      onClick={[Function]}
+    >
+      <svg
+        fill="none"
+        height={20}
+        viewBox="0 0 24 25"
+        width={18}
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <g
+          clipPath="url(#clip0_1597_260516)"
+        >
+          <path
+            d="M21 9.44a1.307 1.307 0 00-.06-.27v-.09a1.07 1.07 0 00-.19-.28l-6-6a1.071 1.071 0 00-.28-.19.32.32 0 00-.09 0 .88.88 0 00-.33-.11H10a3 3 0 00-3 3v1H6a3 3 0 00-3 3v10a3 3 0 003 3h8a3 3 0 003-3v-1h1a3 3 0 003-3v-6-.06zm-6-3.53l2.59 2.59H16a1 1 0 01-1-1V5.91zm0 13.59a1 1 0 01-1 1H6a1 1 0 01-1-1v-10a1 1 0 011-1h1v7a3 3 0 003 3h5v1zm4-4a1 1 0 01-1 1h-8a1 1 0 01-1-1v-10a1 1 0 011-1h3v3a3 3 0 003 3h3v5z"
+            fill="#3333"
+          />
+        </g>
+        <defs>
+          <clipPath
+            id="clip0_1597_260516"
+          >
+            <path
+              d="M0 0H24V24H0z"
+              fill="#3333"
+              transform="translate(0 .5)"
+            />
+          </clipPath>
+        </defs>
+      </svg>
+    </div>
+  </div>
+</div>
+`;

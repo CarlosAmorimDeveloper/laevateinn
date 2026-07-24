@@ -1,0 +1,84 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`FixedIncomeItem Should render tree of snapshot test in component 1`] = `
+<div
+  className="FixedIncomeItem"
+  data-component="FixedIncomeItem"
+  onClick={[Function]}
+>
+  <div
+    className="ds-filter-buttons"
+    data-component="Box"
+  >
+    <p
+      className="ds-buttons"
+      data-component="Text"
+    >
+      Prefixado jun/2032
+    </p>
+    <p
+      className="ds-buttons"
+      data-component="Text"
+    >
+      FGC
+    </p>
+    <p
+      className="ds-buttons"
+      data-component="Text"
+    >
+      Fitch - AAA
+    </p>
+  </div>
+  <p
+    className="ds-title"
+    data-component="Text"
+  >
+    CDB Banco Original
+  </p>
+  <p
+    className="ds-description"
+    data-component="Text"
+  >
+    Pagamento semestral
+  </p>
+  <div
+    className="ds-values-container"
+    data-component="Box"
+  >
+    <div
+      className="ds-minimum-value"
+      data-component="Box"
+    >
+      <p
+        className="ds-minimum-value-title"
+        data-component="Text"
+      >
+        Valor mínimo
+      </p>
+      <p
+        className="ds-minimum-value-value"
+        data-component="Text"
+      >
+        R$ 2.655,31
+      </p>
+    </div>
+    <div
+      className="ds-profitability-year"
+      data-component="Box"
+    >
+      <p
+        className="ds-profitability-year-title"
+        data-component="Text"
+      >
+        Rentabilidade ao ano
+      </p>
+      <p
+        className="ds-profitability-year-percentage"
+        data-component="Text"
+      >
+        IPCA + 50,95%
+      </p>
+    </div>
+  </div>
+</div>
+`;

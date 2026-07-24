@@ -1,0 +1,42 @@
+@import "../../../src/picpay.less";
+
+.TagStatus-Picpay {
+  display: flex;
+
+  .ds-label {
+    font-size: var(--font-size-label);
+    line-height: 16px;
+    margin-left: 5px;
+  }
+
+  .ds-tag {
+    display: flex;
+    border-radius: 4px;
+    padding: 4px;
+    background-color: var(--success-50);
+  }
+
+  &.canceled {
+    .ds-tag {
+      background-color: var(--critical-50);
+    }
+  }
+
+  &.opened {
+    .ds-tag {
+      background-color: var(--solid-50);
+    }
+  }
+
+  &.partial-executed {
+    .ds-tag {
+      background-color: var(--warning-50);
+    }
+  }
+
+  .ds-skeleton {
+    width: 100px;
+    height: 20px;
+    border-radius: 6px;
+  }
+}

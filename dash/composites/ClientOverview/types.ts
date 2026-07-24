@@ -1,0 +1,31 @@
+import { MouseEventHandler, ReactNode } from "react";
+import { Score } from "../../../types/score";
+export interface IClientOverview {
+  accountBr?: string;
+  accountUsd?: string;
+  age?: string;
+  childrenStatus?: ReactNode;
+  className?: string;
+  dataComponent?: string;
+  dataTestId?: string;
+  dateSince?: string;
+  error?: string;
+  iconAccountBr?: JSX.Element | null;
+  iconAccountUsd?: JSX.Element | null;
+  iconEdit?: string;
+  labelAccount?: string;
+  labelAvatar?: string;
+  labelOrigin?: string;
+  labelOverview?: string;
+  labelSince?: string;
+  labelStatus?: string;
+  loading?: boolean;
+  name?: string;
+  nationality?: string;
+  onClickEdit?: MouseEventHandler;
+  origin?: string;
+  profile?: string;
+  score?: Score;
+  urlAvatar?: string;
+  yearSince?: string;
+}

@@ -1,0 +1,89 @@
+@import "../../../src/global.less";
+
+.InformsMarketItem-Phoenix {
+  display: flex;
+  flex-direction: column;
+  padding: 16px 8px 8px 16px;
+  max-width: 144px;
+  background: #f9f9fa;
+  box-shadow: 0px 3px 3px rgba(0, 0, 0, 0.12);
+  border-radius: 16px;
+
+  .ds-section-date-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 8px;
+  }
+
+  .ds-section-date-content {
+    display: flex;
+    align-items: center;
+  }
+
+  .ds-section-date-day {
+    font-weight: 300;
+    font-size: 24px;
+    line-height: 24px;
+    color: #00cb00;
+    margin-left: 4px;
+  }
+
+  .ds-title {
+    max-width: 88px;
+    font-weight: 600;
+    font-size: 14px;
+    line-height: 16px;
+    color: var(--BASE_0);
+  }
+
+  .ds-section-date-mounth {
+    font-weight: 300;
+    font-size: 12px;
+    line-height: 16px;
+    color: #5c6e75;
+    align-self: flex-end;
+  }
+
+  .ds-description-content {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .ds-description {
+    font-weight: 700;
+    font-size: 16px;
+    line-height: 16px;
+    color: var(--BASE_0);
+  }
+
+  .ds-time {
+    font-weight: 300;
+    font-size: 12px;
+    line-height: 16px;
+
+    color: #5c6e75;
+  }
+
+  .ds-time-undefined {
+    font-weight: 700;
+    font-size: 12px;
+    line-height: 16px;
+    color: #262626;
+  }
+
+  &.loading {
+    padding: 0px;
+    border: none;
+    background: transparent;
+    box-shadow: none;
+    backdrop-filter: none;
+    border-radius: 16px;
+
+    .ds-informs-market-item-skeleton {
+      width: 144px;
+      height: 152px;
+      border-radius: 16px;
+    }
+  }
+}

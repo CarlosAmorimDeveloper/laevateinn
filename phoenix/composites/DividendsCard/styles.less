@@ -1,0 +1,139 @@
+@import "../../../src/global.less";
+
+.DividendsCard-Phoenix {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  border: 1px solid #e0edf2;
+  border-radius: 16px;
+  padding: 20px 24px 27px 24px;
+
+  .ds-header {
+    display: flex;
+    flex: 1;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .ds-box-empty {
+    margin-top: 18px;
+    margin-bottom: 18px;
+    -webkit-box-sizing: border-box;
+    -moz-box-sizing: border-box;
+    box-sizing: border-box;
+  }
+
+  .ds-title {
+    font-size: var(--font-size-small);
+    line-height: 24px;
+    font-weight: 700;
+    color: var(--BASE_0);
+    padding: 6px 0px 7px 0px;
+  }
+
+  .ds-icon-info {
+    height: 32px;
+    width: 32px;
+  }
+
+  .ds-box-description {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+  }
+
+  .ds-label {
+    font-size: var(--font-size-label);
+    line-height: 16px;
+    font-weight: 400;
+    color: #5c6e75;
+    padding-top: 16px;
+    max-width: 70%;
+  }
+
+  .ds-box-value {
+    display: flex;
+    flex: 1;
+    align-items: center;
+  }
+
+  .ds-icon-currency {
+    height: 43px;
+    width: 34px;
+    margin-right: 4px;
+  }
+
+  .ds-value {
+    font-size: var(--font-size-small);
+    line-height: 36px;
+    font-weight: 700;
+    color: #00cc00;
+    max-width: 70%;
+  }
+
+  .ds-box-data {
+    padding-top: 16px;
+  }
+
+  .ds-label-data {
+    font-size: var(--font-size-body);
+    line-height: 24px;
+    font-weight: 400;
+    color: var(--BASE_0);
+  }
+
+  .ds-footer-data {
+    display: flex;
+    justify-content: space-between;
+    border: 1px;
+    border-width: 1px;
+    border-bottom-style: solid;
+    border-color: #e2ebee;
+    padding-bottom: 12px;
+    padding-top: 12px;
+    align-items: center;
+  }
+
+  .ds-ticker-date {
+    font-size: var(--font-size-note);
+    line-height: 16px;
+    font-weight: 400;
+    color: #5c6e75;
+  }
+
+  .ds-ticker-name {
+    font-size: var(--font-size-note);
+    line-height: 24px;
+    font-weight: 700;
+    color: #4e4e4e;
+  }
+
+  .ds-title-right {
+    font-size: var(--font-size-label);
+    line-height: 16px;
+    font-weight: 400;
+    color: #0b3def;
+    padding-top: 24px;
+    text-align: end;
+  }
+
+  p {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  &.loading {
+    .ds-skeleton-header {
+      height: 22px;
+      border-radius: 8px;
+      margin-bottom: 28px;
+    }
+
+    .ds-skeleton {
+      height: 62px;
+      border-radius: 8px;
+      margin-bottom: 28px;
+    }
+  }
+}

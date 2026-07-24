@@ -1,0 +1,46 @@
+@import "../../../src/picpay.less";
+
+.CopyAccount-Picpay {
+  border: 1px solid var(--scale-50);
+  padding: 12px;
+  border-radius: 12px;
+  gap: 0px;
+  display: inline-flex;
+  flex-direction: column;
+  align-items: flex-start;
+  height: 92px;
+
+  &:hover {
+    .hover();
+  }
+
+  .ds-copy-account-title {
+    font-weight: 700;
+    font-size: var(--font-size-label);
+    line-height: 16px;
+    min-width: 49px;
+    color: var(--elevate-03);
+    white-space: nowrap;
+    margin-top: 8px;
+  }
+
+  .ds-copy-account-description {
+    font-weight: 400;
+    font-size: var(--font-size-label);
+    line-height: 16px;
+    color: var(--scale-800);
+    white-space: nowrap;
+    margin-top: 4px;
+  }
+
+  &.loading {
+    border: none;
+    padding: 0px;
+
+    .ds-copy-account-skeleton {
+      height: 92px;
+      width: 75px;
+      border-radius: 12px;
+    }
+  }
+}

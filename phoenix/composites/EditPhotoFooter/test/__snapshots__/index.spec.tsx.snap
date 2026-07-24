@@ -1,0 +1,71 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`EditPhotoFooter Should render tree of snapshot test in component 1`] = `
+<div
+  className="EditPhotoFooter"
+  data-component="EditPhotoFooter"
+>
+  <div
+    className="ds-footer"
+    data-component="Box"
+  >
+    <div
+      className="Label ds-labels"
+      data-component="Label"
+    >
+      <p
+        className="ds-title"
+        data-component="Text"
+      >
+        Fotografia
+      </p>
+      <p
+        className="ds-description"
+        data-component="Text"
+        style={
+          {
+            "fontSize": "1.21rem",
+          }
+        }
+      >
+        12/09/2022 - 13h32
+      </p>
+    </div>
+    <div
+      className="ds-section-buttons"
+      data-component="Box"
+    >
+      <a
+        className="Link"
+        href="://"
+      >
+        <button
+          className="Button secondary ds-button-update"
+          data-component="ButtonReact"
+        >
+          <div
+            data-component="Box"
+          >
+            Trocar foto
+          </div>
+        </button>
+      </a>
+      <a
+        className="Link"
+        href="://"
+      >
+        <button
+          className="Button primary ds-button-save"
+          data-component="ButtonReact"
+        >
+          <div
+            data-component="Box"
+          >
+            Salvar
+          </div>
+        </button>
+      </a>
+    </div>
+  </div>
+</div>
+`;

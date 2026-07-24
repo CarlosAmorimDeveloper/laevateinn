@@ -1,0 +1,124 @@
+@import "../../../src/picpay.less";
+
+.OrderDetails-Picpay {
+  justify-content: space-between;
+  display: flex;
+
+  .ds-container {
+    display: flex;
+    flex: 1;
+    max-width: 60%;
+  }
+
+  .ds-box-icon-ticker {
+    display: flex;
+    align-items: center;
+  }
+
+  .ds-icon-ticker {
+    margin-right: 16px;
+  }
+
+  .ds-box-description {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    max-width: 60%;
+  }
+
+  .ds-title {
+    font-size: var(--font-size-body);
+    line-height: 19px;
+    font-weight: 700;
+    padding-bottom: 4px;
+  }
+
+  .ds-box-ticker {
+    background-color: var(--success-50);
+    padding: 4px;
+    border-radius: 4px;
+    justify-content: center;
+  }
+
+  .ds-ticker {
+    font-size: var(--font-size-note);
+    line-height: 18px;
+    font-weight: 400;
+    color: var(--primary-500);
+  }
+
+  .ds-tag {
+    display: flex;
+    max-width: 40%;
+    background-color: var(--success-50);
+    padding: 6px;
+    border-radius: 4px;
+    align-self: flex-end;
+    align-items: center;
+    justify-content: flex-end;
+  }
+
+  &.canceled {
+    .ds-tag {
+      background-color: var(--critical-50);
+    }
+  }
+
+  &.opened {
+    .ds-tag {
+      background-color: var(--solid-50);
+    }
+  }
+
+  &.partial-executed {
+    .ds-tag {
+      background-color: var(--warning-50);
+    }
+  }
+
+  .ds-label {
+    font-size: var(--font-size-label);
+    line-height: 16px;
+    margin-left: 5px;
+  }
+
+  p {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  &.loading {
+    .ds-skeleton-container {
+      display: flex;
+      flex: 1;
+      justify-content: space-between;
+    }
+
+    .ds-skeleton-ticker {
+      height: 45px;
+      width: 45px;
+      border-radius: 8px;
+      margin-right: 5px;
+    }
+
+    .ds-skeleton-title {
+      height: 45px;
+      width: 150px;
+      border-radius: 8px;
+    }
+
+    .ds-skeleton-footer {
+      display: flex;
+      flex: 1;
+      justify-content: flex-end;
+      margin-left: 5px;
+    }
+
+    .ds-skeleton-tag {
+      height: 45px;
+      width: 90px;
+      border-radius: 8px;
+    }
+  }
+}

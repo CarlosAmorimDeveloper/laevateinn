@@ -1,0 +1,49 @@
+@import "../../../src/picpay.less";
+
+.FinancialInformationItemWithOutImage-Picpay {
+  .ds-skeleton-container {
+    width: 160px;
+    height: 89px;
+    border-radius: 12px;
+  }
+
+  .ds-container {
+    border-radius: 12px;
+    border: 1px solid var(--scale-200);
+    padding: 16px;
+    background-color: var(--color-white);
+    display: inline-flex;
+    flex-direction: column;
+    justify-content: center;
+    height: 89px;
+    max-width: 85%;
+  }
+
+  .ds-title {
+    font-size: var(--font-size-note);
+    line-height: 16px;
+    font-weight: 400;
+    color: var(--scale-900);
+    text-align: left;
+  }
+
+  .ds-value {
+    font-size: var(--font-size-small);
+    line-height: 24px;
+    font-weight: 600;
+    color: var(--scale-900);
+  }
+
+  .ds-label {
+    font-size: var(--font-size-label);
+    line-height: 16px;
+    font-weight: 400;
+    color: var(--scale-900);
+  }
+
+  p {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+}

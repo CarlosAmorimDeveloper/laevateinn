@@ -1,0 +1,64 @@
+@import "../../../src/global.less";
+
+.AssetInformation-Phoenix {
+  padding: 16px;
+  border-bottom: 1px solid #e2ebee;
+  justify-content: space-between;
+  display: flex;
+
+  .ds-label {
+    color: #5c6e75;
+    font-size: var(--font-size-note);
+    font-weight: 400;
+    line-height: 16px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    max-width: 60%;
+  }
+
+  .ds-value {
+    color: #4e4e4e;
+    font-size: var(--font-size-note);
+    font-weight: 700;
+    line-height: 16px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    max-width: 60%;
+  }
+
+  &.hasTopBorder {
+    border-top-left-radius: 12px;
+    border-top-right-radius: 12px;
+  }
+
+  &.hasBottomBorder {
+    border-bottom-left-radius: 12px;
+    border-bottom-right-radius: 12px;
+  }
+
+  .ds-percentage-wrapper {
+    display: flex;
+    max-width: 70%;
+  }
+
+  .ds-percentage {
+    font-weight: 700;
+    max-width: 100%;
+  }
+
+  &.loading {
+    .ds-skeleton-label {
+      height: 16px;
+      width: 123px;
+      border-radius: 4px;
+    }
+
+    .ds-skeleton-value {
+      height: 16px;
+      width: 61px;
+      border-radius: 4px;
+    }
+  }
+}

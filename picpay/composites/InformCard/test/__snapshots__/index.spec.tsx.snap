@@ -1,0 +1,195 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`InformCard Should render tree of snapshot test in component 1`] = `
+<div
+  className="InformCard"
+  data-component="InformCard"
+>
+  <div
+    className="ds-header"
+    data-component="Box"
+  >
+    <p
+      className="ds-title"
+      data-component="Text"
+    >
+      Atividades
+    </p>
+    <div
+      className="ds-icon-info"
+      data-component="Box"
+    >
+      <svg
+        fill="none"
+        height={20}
+        viewBox="0 0 16 16"
+        width={20}
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <path
+          d="M8 7.333A.667.667 0 007.333 8v2.667a.667.667 0 101.334 0V8A.667.667 0 008 7.333zm.253-2.613a.667.667 0 00-.506 0 .667.667 0 00-.22.14.767.767 0 00-.14.22.667.667 0 00.14.727c.064.059.139.106.22.14a.667.667 0 00.92-.614.7.7 0 00-.194-.473.667.667 0 00-.22-.14zM8 1.333a6.667 6.667 0 100 13.334A6.667 6.667 0 008 1.333zm0 12A5.334 5.334 0 118 2.666a5.334 5.334 0 010 10.667z"
+          fill="#486DE8"
+        />
+      </svg>
+    </div>
+  </div>
+  <p
+    className="ds-label"
+    data-component="Text"
+  >
+    Ativos brazucas
+  </p>
+  <div
+    className="ds-box-description"
+    data-component="Box"
+  >
+    <p
+      className="ds-value"
+      data-component="Text"
+    >
+      12
+    </p>
+    <a
+      className="Link"
+      data-testid="inform-card-active-press"
+      href="://"
+      onClick={[Function]}
+    >
+      <div
+        className="ds-icon-arrow"
+        data-component="Box"
+        onClick={[Function]}
+      >
+        <svg
+          fill="none"
+          height={14}
+          viewBox="0 0 21 18"
+          width={14}
+          xmlns="http://www.w3.org/2000/svg"
+        >
+          <path
+            clipRule="evenodd"
+            d="M10.365.367a1.25 1.25 0 011.77 0l7.5 7.5a1.25 1.25 0 010 1.77l-7.5 7.5a1.252 1.252 0 01-1.77-1.77l6.618-6.615-6.618-6.615a1.25 1.25 0 010-1.77z"
+            fill="#333333"
+            fillRule="evenodd"
+          />
+          <path
+            clipRule="evenodd"
+            d="M0 8.752a1.25 1.25 0 011.25-1.25H17.5a1.25 1.25 0 010 2.5H1.25A1.25 1.25 0 010 8.752z"
+            fill="#333333"
+            fillRule="evenodd"
+          />
+        </svg>
+      </div>
+    </a>
+  </div>
+  <div
+    className="ds-line"
+    data-component="Box"
+  />
+  <p
+    className="ds-label"
+    data-component="Text"
+  >
+    Ordens em aberto
+  </p>
+  <div
+    className="ds-box-description"
+    data-component="Box"
+  >
+    <p
+      className="ds-value"
+      data-component="Text"
+    >
+      3
+    </p>
+    <a
+      className="Link"
+      data-testid="inform-card-order-press"
+      href="://"
+      onClick={[Function]}
+    >
+      <div
+        className="ds-icon-arrow"
+        data-component="Box"
+        onClick={[Function]}
+      >
+        <svg
+          fill="none"
+          height={14}
+          viewBox="0 0 21 18"
+          width={14}
+          xmlns="http://www.w3.org/2000/svg"
+        >
+          <path
+            clipRule="evenodd"
+            d="M10.365.367a1.25 1.25 0 011.77 0l7.5 7.5a1.25 1.25 0 010 1.77l-7.5 7.5a1.252 1.252 0 01-1.77-1.77l6.618-6.615-6.618-6.615a1.25 1.25 0 010-1.77z"
+            fill="#333333"
+            fillRule="evenodd"
+          />
+          <path
+            clipRule="evenodd"
+            d="M0 8.752a1.25 1.25 0 011.25-1.25H17.5a1.25 1.25 0 010 2.5H1.25A1.25 1.25 0 010 8.752z"
+            fill="#333333"
+            fillRule="evenodd"
+          />
+        </svg>
+      </div>
+    </a>
+  </div>
+  <div
+    className="ds-line"
+    data-component="Box"
+  />
+  <p
+    className="ds-label"
+    data-component="Text"
+  >
+    Lançamento futuros
+  </p>
+  <div
+    className="ds-box-description"
+    data-component="Box"
+  >
+    <p
+      className="ds-value"
+      data-component="Text"
+    >
+      R$ 0,00
+    </p>
+    <a
+      className="Link"
+      data-testid="inform-card-sale-off-press"
+      href="://"
+      onClick={[Function]}
+    >
+      <div
+        className="ds-icon-arrow"
+        data-component="Box"
+        onClick={[Function]}
+      >
+        <svg
+          fill="none"
+          height={14}
+          viewBox="0 0 21 18"
+          width={14}
+          xmlns="http://www.w3.org/2000/svg"
+        >
+          <path
+            clipRule="evenodd"
+            d="M10.365.367a1.25 1.25 0 011.77 0l7.5 7.5a1.25 1.25 0 010 1.77l-7.5 7.5a1.252 1.252 0 01-1.77-1.77l6.618-6.615-6.618-6.615a1.25 1.25 0 010-1.77z"
+            fill="#333333"
+            fillRule="evenodd"
+          />
+          <path
+            clipRule="evenodd"
+            d="M0 8.752a1.25 1.25 0 011.25-1.25H17.5a1.25 1.25 0 010 2.5H1.25A1.25 1.25 0 010 8.752z"
+            fill="#333333"
+            fillRule="evenodd"
+          />
+        </svg>
+      </div>
+    </a>
+  </div>
+</div>
+`;

@@ -1,0 +1,83 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`ActiveFilteredItem Should render tree of snapshot test in component 1`] = `
+<div
+  className="ActiveFilteredItem bordered"
+  data-component="BoxAnimated"
+  style={
+    {
+      "display": "none",
+      "opacity": 0,
+    }
+  }
+>
+  <div
+    className="ds-query-part-container"
+    data-component="Box"
+  >
+    <div
+      className="ds-icon-container"
+      data-component="Box"
+    >
+      <div
+        className="ImageTicker"
+        data-component="ImageTicker"
+      >
+        <img
+          className="ds-image"
+          data-component="Image"
+          data-testid="image-ticker-on-error"
+          onError={[Function]}
+          src="https://www.logotypes101.com/logos/801/E2011EFEC4B8F8284AEEF42D27BB95E0/jbs_.png"
+        />
+      </div>
+    </div>
+    <div
+      className="ds-left-stack-container"
+      data-component="Box"
+    >
+      <p
+        className="ds-stack-card-title"
+        data-component="Text"
+      >
+        Bolsa Gringa
+      </p>
+      <p
+        className="ds-tag-container br"
+        data-component="Text"
+      >
+        JBSS3
+      </p>
+    </div>
+  </div>
+  <div
+    className="TextDayVariation isNegative"
+    data-component="Box"
+  >
+    <p
+      className="ds-price"
+      data-component="Text"
+    >
+      R$ 1,00
+    </p>
+    <div
+      className="ds-percentage-container"
+      data-component="Box"
+    >
+      <img
+        data-component="Image"
+        height={16}
+        src="down.webp"
+        width={16}
+      />
+      <p
+        className="ds-percentage"
+        data-component="Text"
+      >
+        -0,05
+        %
+      </p>
+    </div>
+  </div>
+</div>
+`;

@@ -1,0 +1,19 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`TariffText Should render tree of snapshot test in component 1`] = `
+<div
+  className="TariffText"
+  data-component="TariffText"
+>
+  <img
+    className="ds-tariff-image"
+    data-component="Image"
+    src="tariff.svg"
+  />
+  <img
+    className="ds-tariff-black-image"
+    data-component="Image"
+    src="tariff_black.svg"
+  />
+</div>
+`;

@@ -1,0 +1,218 @@
+@import "../../../src/picpay.less";
+
+.OverviewContent-Picpay {
+  padding: 20px 0px;
+  background-color: transparent;
+  border-radius: 12px;
+
+  &.br {
+    .ds-progressLine {
+      background-color: var(--secondary-500);
+    }
+  }
+
+  &.us {
+    .ds-progressLine {
+      background-color: var(--solid-500);
+    }
+  }
+
+  &.white {
+    p {
+      color: var(--color-white);
+    }
+
+    &.br {
+      .ds-progressLine {
+        background-color: var(--success-200);
+      }
+    }
+
+    &.us {
+      .ds-progressLine {
+        background-color: var(--solid-200);
+      }
+    }
+  }
+
+  &.black {
+    p {
+      color: var(--scale-900);
+    }
+  }
+
+  p {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  .ds-provider {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 16px;
+
+    p {
+      font-size: var(--font-size-label);
+      line-height: 16px;
+      font-weight: 300;
+      color: var(--color-white);
+      margin-top: -2px;
+    }
+
+    img {
+      margin-left: 8px;
+    }
+  }
+
+  .ds-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0px 20px;
+
+    .ds-box-progress {
+      width: 70px;
+      text-align: end;
+
+      p {
+        font-size: var(--font-size-label);
+        line-height: 16px;
+        font-weight: 700;
+        margin-top: 6px;
+      }
+    }
+  }
+
+  .ds-header-flag {
+    display: flex;
+    align-items: center;
+    max-width: 75%;
+    align-self: flex-start;
+
+    img {
+      width: 24px;
+      height: 18px;
+      margin-right: 9px;
+    }
+
+    p {
+      font-size: var(--font-size-note);
+      line-height: 18px;
+      font-weight: 600;
+      white-space: normal;
+    }
+  }
+
+  .ds-box-amount {
+    display: inline-flex;
+    align-items: center;
+    margin-bottom: var(--spacing-md);
+
+    .ds-amount {
+      font-size: var(--font-size-small);
+      line-height: 24px;
+      font-weight: 700;
+      margin: 12px 8px 16px 20px;
+      margin-top: 0px;
+      margin-bottom: 0px;
+    }
+
+    img {
+      width: 20px;
+      height: 20px;
+    }
+
+    .ds-box-color-sensitive {
+      width: 90px;
+      height: 10px;
+      border-radius: 8px;
+      margin: 19px 8px 23px 20px;
+      display: flex;
+      align-items: center;
+    }
+
+    .ds-loading {
+      width: 120px;
+      height: 26px;
+      border-radius: 8px;
+      margin: 13px 8px 13px 20px;
+    }
+  }
+
+  .ds-diviser {
+    height: 1px;
+    width: 100%;
+    background-color: rgba(204, 204, 204, 0.3);
+  }
+
+  .ds-box-values {
+    display: flex;
+    justify-content: space-between;
+    margin: 16px 20px 0px 20px;
+    flex: 1;
+
+    .ds-section-amount {
+      flex: 1;
+      max-width: 50%;
+    }
+
+    .ds-section-balance {
+      flex: 1;
+      max-width: 50%;
+      text-align: end;
+    }
+
+    .ds-label {
+      font-size: var(--font-size-label);
+      line-height: 15px;
+      font-weight: 400;
+    }
+
+    .ds-value {
+      font-size: var(--font-size-body);
+      line-height: 19px;
+      font-weight: 600;
+    }
+
+    .ds-box-color-sensitive {
+      width: 80px;
+      height: 8px;
+      display: inline-flex;
+    }
+
+    .ds-loading {
+      width: 90px;
+      height: 14px;
+      border-radius: 8px;
+      margin-top: 2px;
+      display: inline-flex;
+    }
+  }
+
+  .ds-convertion-value {
+    display: flex;
+    align-items: center;
+    margin: 16px 11px 0px 11px;
+
+    p {
+      font-size: var(--font-size-label);
+      line-height: 15px;
+      font-weight: 400;
+      margin: 0px 9px;
+    }
+
+    img {
+      width: 13px;
+      height: 13px;
+    }
+
+    .ds-converted-skeleton {
+      width: 50px;
+      height: 12px;
+      border-radius: 8px;
+      margin-left: 9px;
+    }
+  }
+}

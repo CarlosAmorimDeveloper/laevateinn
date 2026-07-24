@@ -1,0 +1,97 @@
+@import "../../../src/global.less";
+
+.TooltipRed-Dash {
+  .ds-tooltip-wrapper {
+    display: inline-flex;
+    position: relative;
+  }
+
+  /* Absolute positioning */
+  .ds-tooltip-tip {
+    position: absolute;
+    border-radius: 4px;
+    left: 50%;
+    transform: translateX(-50%);
+    padding: 16px;
+    background: #ff4429;
+    z-index: 99;
+    border-radius: 16px;
+    width: 174px;
+    word-break: break-all;
+    margin-left: 6px;
+  }
+
+  /* CSS border triangles */
+  .ds-tooltip-tip::before {
+    content: " ";
+    left: 100%;
+    border: solid transparent;
+    height: 0px;
+    width: 0px;
+    position: absolute;
+    pointer-events: none;
+    border-width: 8px;
+    margin-left: calc(8px * -1);
+  }
+
+  /* Absolute positioning */
+  .ds-tooltip-tip.top {
+    top: calc(26px * -1);
+  }
+
+  /* CSS border triangles */
+  .ds-tooltip-tip.top::before {
+    top: 100%;
+    border-top-color: #ff4429;
+  }
+
+  /* Absolute positioning */
+  .ds-tooltip-tip.right {
+    left: calc(100% + 26px);
+    top: 50%;
+    transform: translateX(0px) translateY(-50%);
+  }
+
+  /* CSS border triangles */
+  .ds-tooltip-tip.right::before {
+    left: calc(8px * -1);
+    top: 50%;
+    transform: translateX(0px) translateY(-50%);
+    border-right-color: #ff4429;
+  }
+
+  /* Absolute positioning */
+  .ds-tooltip-tip.bottom {
+    bottom: calc(26px * -1);
+  }
+
+  /* CSS border triangles */
+  .ds-tooltip-tip.bottom::before {
+    bottom: 100%;
+    border-bottom-color: #ff4429;
+  }
+
+  /* Absolute positioning */
+  .ds-tooltip-tip.left {
+    left: auto;
+    right: calc(100% + 26px);
+    top: 50%;
+    transform: translateX(0) translateY(-50%);
+  }
+
+  /* CSS border triangles */
+  .ds-tooltip-tip.left::before {
+    left: auto;
+    right: calc(8px * -2);
+    top: 50%;
+    transform: translateX(0) translateY(-50%);
+    border-left-color: #ff4429;
+  }
+
+  p {
+    color: var(--BASE_100);
+    font-weight: 400px;
+    font-size: var(--font-size-label);
+    line-height: 16px;
+  }
+}

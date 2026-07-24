@@ -1,0 +1,46 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`HeaderImage Should render tree of snpashot test in component 1`] = `
+<div
+  className="HeaderImage hasOpacity"
+  data-component="HeaderImage"
+>
+  <img
+    alt=""
+    className="ds-header-image"
+    data-component="Image"
+    loading="eager"
+    src="://"
+  />
+  <div
+    className="Heading light"
+    data-component="Heading"
+  >
+    <p
+      className="ds-title-heading"
+      data-component="Text"
+      style={
+        {
+          "fontSize": undefined,
+          "textAlign": "left",
+        }
+      }
+    >
+      title
+    </p>
+    <p
+      className="ds-description-heading"
+      data-component="Text"
+      style={
+        {
+          "fontSize": undefined,
+          "marginTop": 24,
+          "textAlign": "left",
+        }
+      }
+    >
+      description
+    </p>
+  </div>
+</div>
+`;

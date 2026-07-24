@@ -1,0 +1,325 @@
+@import "../../../src/global.less";
+
+.Footer-Institutional {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+
+  .ds-container {
+    display: flex;
+    flex: 2;
+    justify-content: space-between;
+    margin-right: 25%;
+  }
+
+  .ds-box {
+    display: block;
+    flex-direction: column;
+    padding-right: 65px;
+  }
+
+  .ds-box-download {
+    display: block;
+    flex-direction: column;
+    padding-right: 15px;
+  }
+
+  .ds-title {
+    font-size: var(--font-size-small);
+    line-height: 24px;
+    font-weight: 700;
+    margin-bottom: 25px;
+    white-space: nowrap;
+  }
+
+  .ds-description {
+    font-size: var(--font-size-body);
+    line-height: 20px;
+    font-weight: 400;
+    white-space: nowrap;
+  }
+
+  .ds-title-app {
+    font-size: var(--font-size-small);
+    line-height: 24px;
+    font-weight: 700;
+    margin-bottom: 25px;
+    white-space: nowrap;
+  }
+
+  .ds-container-app {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .ds-icon-app {
+    width: 149px;
+    height: 44px;
+  }
+
+  .ds-separator-app {
+    margin-top: 24px;
+  }
+
+  .ds-container-logo {
+    border-bottom-style: solid;
+    border-bottom-width: 1px;
+    border-bottom-color: #e4e4e4;
+    margin-bottom: 24px;
+    padding-bottom: 24px;
+    padding-top: 169px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-right: 0px;
+  }
+
+  .ds-icon-logo {
+    height: 48px;
+    width: 65px;
+  }
+
+  .ds-icons-networks {
+    margin: 15px;
+  }
+
+  .ds-title-footer {
+    margin-bottom: 45px;
+  }
+
+  .ds-container-icons-footer {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+  }
+
+  .ds-icons-anbima {
+    margin-left: 20px;
+  }
+
+  .ds-icons-anbima-distribuicao {
+    margin-left: 20px;
+  }
+
+  .ds-icon-cvm {
+    margin-right: 22px;
+  }
+
+  .ds-icon-bacen {
+    margin-right: 22px;
+  }
+
+  .ds-icon-b3 {
+    margin-right: 22px;
+  }
+
+  .ds-icon-bsm-grey {
+    width: 82px;
+    height: 40px;
+  }
+
+  p {
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  @media only screen and (max-width: 1174px) {
+    .ds-box {
+      padding-right: 30px;
+    }
+  }
+
+  @media only screen and (max-width: 1001px) {
+    .ds-box {
+      padding-right: 10px;
+    }
+  }
+
+  @media only screen and (max-width: 909px) {
+    .ds-box {
+      padding-right: 5px;
+    }
+  }
+
+  //VIRA MOBILE/TABLET
+  @media only screen and (max-width: 896px) {
+    .ds-container {
+      display: inline-block;
+    }
+
+    .ds-box {
+      margin-bottom: 40px;
+    }
+
+    .ds-container-app {
+      display: flex;
+      flex-direction: row;
+      margin-bottom: 45px;
+
+      .Link {
+        margin: 0px;
+      }
+    }
+
+    .ds-separator-app {
+      padding-left: 16px;
+    }
+
+    .ds-container-logo {
+      border-top-style: solid;
+      border-top-width: 1px;
+      border-top-color: #e4e4e4;
+      padding-top: 40px;
+      padding-bottom: 30px;
+      border-bottom-width: 0px;
+    }
+
+    .ds-container-icons-footer {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .ds-box-footer {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding-bottom: 46px;
+    }
+
+    .ds-box-footer-anbima {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding-bottom: 40px;
+    }
+  }
+
+  @media only screen and (max-width: 466px) {
+    .ds-container-icons-footer {
+      justify-content: center;
+    }
+
+    .ds-icon-cvm-grey {
+      width: 50px;
+      height: 30px;
+      margin-right: 22px;
+    }
+
+    .ds-icon-bacen-grey {
+      width: 132px;
+      height: 22px;
+      margin-right: 22px;
+    }
+
+    .ds-icon-b3-grey {
+      width: 80px;
+      height: 31px;
+      margin-right: 22px;
+    }
+
+    .ds-icon-bsm-grey {
+      width: 72px;
+      height: 30px;
+    }
+
+    .ds-icons-anbima {
+      margin-right: 31px;
+      margin-left: 0px;
+    }
+
+    .ds-icons-anbima-distribuicao {
+      margin-left: 0px;
+    }
+  }
+
+  @media only screen and (max-width: 426px) {
+    .ds-container-icons-footer {
+      justify-content: center;
+    }
+
+    .ds-icon-cvm-grey {
+      width: 45px;
+      height: 30px;
+      margin-right: 24px;
+    }
+
+    .ds-icon-bacen-grey {
+      width: 92px;
+      height: 20px;
+      margin-right: 24px;
+    }
+
+    .ds-icon-b3-grey {
+      width: 58px;
+      height: 27px;
+      margin-right: 24px;
+    }
+
+    .ds-icon-bsm-grey {
+      width: 58px;
+      height: 28px;
+    }
+
+    .ds-icons-anbima {
+      margin-right: 21px;
+      margin-left: 0px;
+    }
+
+    .ds-icons-anbima-distribuicao {
+      margin-left: 0px;
+    }
+  }
+
+  @media only screen and (max-width: 351px) {
+    .ds-icon-app {
+      width: 140px;
+      height: 40px;
+    }
+
+    .ds-icons-networks {
+      height: 20px;
+      width: 20px;
+      margin: 10px;
+    }
+
+    .ds-container-icons-footer {
+      justify-content: center;
+    }
+
+    .ds-icon-cvm-grey {
+      width: 45px;
+      height: 30px;
+      margin-right: 15px;
+    }
+
+    .ds-icon-bacen-grey {
+      width: 92px;
+      height: 20px;
+      margin-right: 15px;
+    }
+
+    .ds-icon-b3-grey {
+      width: 58px;
+      height: 27px;
+      margin-right: 15px;
+    }
+
+    .ds-icon-bsm-grey {
+      width: 58px;
+      height: 28px;
+    }
+
+    .ds-icons-anbima {
+      margin-right: 15px;
+      margin-left: 0px;
+    }
+
+    .ds-icons-anbima-distribuicao {
+      margin-left: 0px;
+    }
+
+    .ds-separator-app {
+      padding-left: 10px;
+    }
+  }
+}

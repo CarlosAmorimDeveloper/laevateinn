@@ -1,0 +1,46 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`AssetDistributionCard Should render tree of snapshot test in component 1`] = `
+<div
+  className="AssetDistributionCard"
+  data-component="AssetDistributionCard"
+>
+  <div
+    className="ds-container"
+    data-component="Box"
+  >
+    <div
+      className="ds-header"
+      data-component="Box"
+    >
+      <p
+        className="ds-title"
+        data-component="Text"
+      >
+        Ações
+      </p>
+      <p
+        className="ds-value"
+        data-component="Text"
+      >
+        35%
+      </p>
+    </div>
+    <div
+      className="ds-index-container"
+      data-component="Box"
+    >
+      <div
+        className="ds-index"
+        data-component="Box"
+        style={
+          {
+            "maxWidth": "100%",
+            "width": "35%",
+          }
+        }
+      />
+    </div>
+  </div>
+</div>
+`;

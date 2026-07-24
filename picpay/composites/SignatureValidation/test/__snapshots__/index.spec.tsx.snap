@@ -1,0 +1,28 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`SignatureValidation Should render tree of snapshot test in component 1`] = `
+<div
+  className="SignatureValidation approved"
+  data-component="SignatureValidation"
+>
+  <svg
+    className="ds-check"
+    fill="none"
+    height={20}
+    viewBox="0 0 16 12"
+    width={20}
+    xmlns="http://www.w3.org/2000/svg"
+  >
+    <path
+      d="M13.8.372L5.687 8.42 2.27 5.035a1.288 1.288 0 00-.93-.446 1.3 1.3 0 00-.961.374A1.277 1.277 0 000 5.915a1.268 1.268 0 00.45.922l4.32 4.293a1.29 1.29 0 00.916.37c.339-.001.663-.134.903-.37l9.028-8.944A1.277 1.277 0 0016 1.279a1.267 1.267 0 00-.382-.907 1.296 1.296 0 00-1.818 0z"
+      fill="#238662"
+    />
+  </svg>
+  <p
+    className="ds-title"
+    data-component="Text"
+  >
+    No mínimo 8 caracteres
+  </p>
+</div>
+`;

@@ -1,0 +1,31 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`ProgressBar should render tree of test in component 1`] = `
+<div
+  className="ProgressBar light"
+  data-component="ProgressBar"
+>
+  <div
+    className="ds-container"
+    data-component="Box"
+  >
+    <div
+      className="ds-progressLine"
+      data-component="BoxAnimated"
+      style={
+        {
+          "backgroundColor": "#238662",
+          "width": "0px",
+        }
+      }
+    />
+  </div>
+  <p
+    className="ds-percentage"
+    data-component="Text"
+  >
+    80
+    %
+  </p>
+</div>
+`;

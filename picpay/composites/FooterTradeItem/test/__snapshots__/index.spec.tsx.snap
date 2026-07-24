@@ -1,0 +1,53 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`FooterTradeItem Should render tree of snapshot test in component 1`] = `
+<div
+  className="FooterTradeItem"
+  data-component="FooterTradeItem"
+>
+  <div
+    className="ds-container"
+    data-component="Box"
+  >
+    <div
+      className="ds-footer-wrapper"
+      data-component="Box"
+    >
+      <p
+        className="ds-input-subtotal"
+        data-component="Text"
+      >
+        200
+      </p>
+      <p
+        className="ds-label-subtotal"
+        data-component="Text"
+      >
+        200
+      </p>
+    </div>
+    <div
+      className="ds-button-container"
+      data-component="Box"
+    >
+      <a
+        className="Link"
+        href="https://www.google.com/"
+      >
+        <button
+          className="ButtonPrimary light br"
+          data-component="Button"
+          disabled={false}
+          onClick={[Function]}
+        >
+          <p
+            data-component="Text"
+          >
+            Comprar
+          </p>
+        </button>
+      </a>
+    </div>
+  </div>
+</div>
+`;

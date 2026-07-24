@@ -1,0 +1,40 @@
+@import "../../../src/global.less";
+
+.BreadcrumbStepItem-Phoenix {
+  display: inline-flex;
+  align-items: flex-end;
+
+  .ds-breadcrumb-step-label {
+    font-size: var(--font-size-note);
+    font-weight: 500;
+    line-height: 24px;
+  }
+
+  &.hasBold {
+    .ds-breadcrumb-step-label {
+      font-weight: 700;
+    }
+  }
+
+  .ds-breadcrumb-step-line {
+    margin-top: 8px;
+    height: 5px;
+    border-top-left-radius: 16px;
+    border-top-right-radius: 16px;
+  }
+
+  .ds-breadcrumb-separator {
+    margin-left: 52px;
+    display: flex;
+  }
+
+  &.active {
+    .ds-breadcrumb-step-line {
+      margin-top: 8px;
+      height: 5px;
+      border-top-left-radius: 16px;
+      border-top-right-radius: 16px;
+      background-color: #00cb00;
+    }
+  }
+}

@@ -1,0 +1,56 @@
+@import "../../../src/picpay.less";
+
+.TextDayVariation-Picpay {
+  &.isNegative {
+    .ds-percentage {
+      color: var(--critical-500);
+    }
+  }
+
+  .ds-price {
+    font-size: var(--font-size-body);
+    font-weight: 700;
+    color: var(--scale-900);
+    margin-bottom: 8px;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    overflow: hidden;
+  }
+
+  .ds-percentage {
+    color: var(--primary-500);
+    font-size: var(--font-size-note);
+    margin-left: 8px;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    overflow: hidden;
+
+    &.value {
+      color: var(--critical-500);
+    }
+  }
+
+  .ds-percentage-container {
+    display: flex;
+    align-items: center;
+  }
+
+  .ds-loading-percentage {
+    width: 70px;
+    height: 17px;
+    margin-top: 12px;
+    border-radius: 4px;
+  }
+
+  .ds-sensitive-info-box {
+    width: 70px;
+    height: 24px;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+  }
+
+  .ds-sensitive-info {
+    margin-top: 8px;
+  }
+}

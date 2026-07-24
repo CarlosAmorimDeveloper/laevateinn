@@ -1,0 +1,96 @@
+@import "../../../src/global.less";
+
+.DocumentCard-Institutional {
+  width: 100%;
+  background-color: #f0f0f0;
+  padding: 32px 24px;
+  border: 1px solid #e4e4e4;
+  border-radius: 16px;
+  box-sizing: border-box;
+
+  .ds-header {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+  }
+
+  .ds-title {
+    font-size: 20px;
+    line-height: 24px;
+    font-weight: 700;
+    color: var(--BASE_0);
+    margin-left: 16px;
+  }
+
+  .ds-icon-container {
+    background-color: var(--BASE_100);
+    padding: 14px 16px 13px 16px;
+    box-shadow: 0px 20px 40px rgba(0, 0, 0, 0.1);
+    border-radius: 12px;
+  }
+
+  .ds-links-container {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    margin-top: 25px;
+    row-gap: 25px;
+  }
+
+  .ds-link-wrapper {
+    width: 45%;
+  }
+
+  .ds-link-anchor {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+    text-decoration: none;
+    width: fit-content;
+  }
+
+  .ds-link-name {
+    font-size: 16px;
+    line-height: 20px;
+    font-weight: 400;
+    color: var(--neutral-900);
+    margin-right: 8px;
+    white-space: nowrap;
+  }
+
+  .ds-link-icon {
+    padding-right: 24px;
+  }
+
+  @media (min-width: 900px) {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    padding: 38px 64px;
+
+    .ds-links-container {
+      display: flex;
+      flex-direction: row;
+      margin-top: 0;
+      flex: 1;
+      max-width: 50%;
+    }
+
+    .ds-link-wrapper {
+      max-width: 25%;
+    }
+
+    .ds-link-wrapper {
+      display: flex;
+      justify-content: flex-end;
+    }
+
+    .ds-link-anchor {
+      padding-right: 0px;
+    }
+  }
+}

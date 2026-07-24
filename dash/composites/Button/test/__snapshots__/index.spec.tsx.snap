@@ -1,0 +1,19 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Button Should render tree of snapshot test in component 1`] = `
+<a
+  className="Link"
+  href="://"
+>
+  <button
+    className="Button primary"
+    data-component="ButtonReact"
+  >
+    <div
+      data-component="Box"
+    >
+      Button
+    </div>
+  </button>
+</a>
+`;

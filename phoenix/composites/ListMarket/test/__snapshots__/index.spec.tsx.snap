@@ -1,0 +1,39 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`ListMarket Should render tree of snapshot test in component 1`] = `
+<a
+  className="Link ListMarket"
+  data-component="ListMarket"
+  href="://"
+  onClick={[Function]}
+>
+  <div
+    className="ds-icon-listmarket"
+    data-component="Box"
+  >
+    <img
+      data-component="Image"
+      height={100}
+      src="outline.webp"
+      width={120}
+    />
+  </div>
+  <div
+    className="ds-text-information"
+    data-component="Box"
+  >
+    <p
+      className="ds-title"
+      data-component="Text"
+    >
+      Flls
+    </p>
+    <p
+      className="ds-description"
+      data-component="Text"
+    >
+      Fundos imobiliarios
+    </p>
+  </div>
+</a>
+`;

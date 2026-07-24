@@ -1,0 +1,86 @@
+@import "../../../src/picpay.less";
+
+.ButtonDropdown-Picpay {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+
+  .ButtonDropdown-container {
+    .ButtonDropdown__control {
+      border-radius: 0px;
+      border: none;
+      border-bottom: 1px solid var(--scale-500);
+    }
+
+    .ButtonDropdown__placeholder,
+    .ButtonDropdown.error__placeholder {
+      font-size: var(--font-size-body);
+      color: var(--scale-900);
+    }
+
+    .ButtonDropdown__single-value,
+    .ButtonDropdown.error__single-value {
+      font-size: var(--font-size-body);
+      color: var(--scale-900);
+    }
+
+    .ButtonDropdown__control--is-focused.ButtonDropdown__control--menu-is-open {
+      border-bottom: 2px solid var(--primary-500);
+    }
+
+    .error__control--is-focused.error__control--menu-is-open {
+      border-bottom: 1px solid var(--critical-500);
+    }
+
+    .error__control {
+      border-radius: 0px;
+      border: none;
+      border-bottom: 1px solid var(--critical-500);
+    }
+
+    .ButtonDropdown__menu,
+    .ButtonDropdown.error__menu {
+      border: none;
+      box-shadow: 0px 7px 32px rgba(0, 0, 0, 0.06);
+      margin-top: 3px;
+      border-radius: 0px 0px 6px 6px;
+    }
+
+    .ButtonDropdown__menu-list,
+    .ButtonDropdown.error__menu-list {
+      padding-left: 20px;
+      padding-right: 20px;
+      background-color: white;
+    }
+
+    .ButtonDropdown__option,
+    .ButtonDropdown .error__option {
+      padding: 14px 0px;
+      margin-top: -5px;
+      border-top: 1px solid var(--scale-50);
+      font-size: var(--font-size-body);
+      color: var(--scale-900);
+    }
+  }
+
+  .ds-dropdown-box-title {
+    margin-left: 10px;
+    font-size: var(--font-size-label);
+    font-weight: 700;
+    color: var(--scale-900);
+  }
+
+  .ds-box-error {
+    flex-direction: row;
+    display: flex;
+    align-items: center;
+    margin-top: 4px;
+  }
+
+  .ds-assistivetext {
+    font-size: var(--font-size-label);
+    color: var(--scale-900);
+    line-height: 15px;
+    margin-left: 5px;
+  }
+}

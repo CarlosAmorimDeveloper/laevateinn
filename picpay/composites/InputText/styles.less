@@ -1,0 +1,59 @@
+@import "../../../src/picpay.less";
+
+.InputText-Picpay {
+  position: relative;
+
+  .placeholder {
+    pointer-events: none;
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    left: 12px;
+    font-size: var(--font-size-lg);
+    transition: all ease-out 0.15s;
+    color: var(--color-black);
+  }
+
+  &.isFocused,
+  &.withText {
+    .placeholder {
+      top: 6px;
+      transform: translateY(0);
+      font-weight: 700;
+      font-size: var(--font-size-sm);
+    }
+  }
+
+  &.withPlaceholder {
+    > input {
+      padding-top: 22px;
+      padding-bottom: 5px;
+    }
+  }
+
+  > input {
+    width: 100%;
+    padding-top: 14px;
+    padding-right: 12px;
+    padding-bottom: 14px;
+    padding-left: 12px;
+    font-size: var(--font-size-lg);
+    border-radius: var(--spacing-sm);
+    border: 1px solid var(--scale-500);
+
+    &:focus,
+    &:active {
+      border: 2px solid var(--color-primary);
+      box-shadow: 0px 0px 0px 1px var(--color-primary);
+      outline: none;
+    }
+
+    &:-webkit-autofill,
+    &:-webkit-autofill:hover,
+    &:-webkit-autofill:focus,
+    &:-webkit-autofill:active {
+      transition-delay: 9999s;
+      transition-property: background-color, color;
+    }
+  }
+}

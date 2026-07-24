@@ -1,0 +1,148 @@
+@import "../../../src/picpay.less";
+
+.GeneralInformation-Picpay {
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 8px;
+  display: inline-flex;
+  width: 100%;
+
+  .ds-favorite-wrapper {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+  }
+
+  .ds-image-ticker-wrapper {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+  }
+
+  .ds-image-wrapper {
+    padding: 8px;
+    border-radius: 8px;
+    background-color: var(--secondary-day);
+    height: 40px;
+    width: 40px;
+  }
+
+  .ds-image {
+    object-fit: contain;
+  }
+
+  .ds-name {
+    padding-top: 8px;
+    font-size: var(--font-size-small);
+    font-weight: 600;
+    line-height: 25px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    max-width: 90%;
+    color: var(--scale-900);
+  }
+
+  .ds-ticker-wrapper {
+    margin-top: 8px;
+    background-color: var(--success-50);
+    padding: 4px;
+    border-radius: 4px;
+    display: inline-block;
+    max-width: 90%;
+  }
+
+  .ds-ticker {
+    font-size: var(--font-size-note);
+    line-height: 18px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    color: var(--primary-500);
+  }
+
+  &.us .ds-ticker-wrapper {
+    background-color: var(--solid-50);
+  }
+
+  &.us .ds-ticker {
+    color: var(--solid-500);
+  }
+
+  .ds-price {
+    padding-top: 8px;
+    font-size: var(--font-size-large);
+    font-weight: 600;
+    line-height: 41px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    max-width: 90%;
+    color: var(--scale-900);
+  }
+
+  .ds-variation-wrapper {
+    padding-top: 8px;
+    display: flex;
+    max-width: 90%;
+  }
+
+  .ds-variation {
+    padding-left: 8px;
+    font-size: var(--font-size-note);
+    line-height: 16px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    color: var(--primary-500);
+  }
+
+  .ds-icon-wrapper {
+    align-items: center;
+    background-color: var(--success-50);
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    height: 16px;
+    justify-content: center;
+    padding: 6px 4px 6px 4px;
+    width: 16px;
+  }
+
+  &.loading {
+    .ds-skeleton-logo {
+      width: 40px;
+      height: 40px;
+      border-radius: 8px;
+    }
+
+    .ds-skeleton-name {
+      width: 106px;
+      height: 24px;
+      border-radius: 4px;
+      margin-top: 8px;
+    }
+
+    .ds-skeleton-ticker {
+      width: 52px;
+      height: 26px;
+      border-radius: 4px;
+      margin-top: 8px;
+    }
+
+    .ds-skeleton-price {
+      width: 130px;
+      height: 43px;
+      border-radius: 4px;
+      margin-top: 8px;
+    }
+
+    .ds-skeleton-variation {
+      width: 80px;
+      height: 18px;
+      border-radius: 4px;
+      margin-top: 8px;
+    }
+  }
+}

@@ -1,0 +1,26 @@
+@import "../../../src/global.less";
+
+.ActiveBannerItemHeader-Phoenix {
+  border: 1px solid #e0edf2;
+  display: inline-flex;
+  border-radius: 16px;
+  position: relative;
+  flex-direction: column;
+
+  .ds-active-banner-logo-wrapper {
+    padding: 16px;
+  }
+
+  &.loading {
+    .ds-active-banner-top-skeleton-wrapper {
+      display: flex;
+      padding: 16px;
+    }
+
+    .ds-active-banner-top-skeleton-image {
+      height: 96px;
+      width: 150px;
+      border-radius: 8px;
+    }
+  }
+}

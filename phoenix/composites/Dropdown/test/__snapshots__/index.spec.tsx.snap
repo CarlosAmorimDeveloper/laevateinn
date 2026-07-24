@@ -1,0 +1,41 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Dropdown Should render tree of snapshot test in component 1`] = `
+<div
+  className="Dropdown"
+  data-component="Dropdown"
+>
+  <div
+    className="rs-dropdown rs-dropdown-placement-bottom-start"
+    onBlur={[Function]}
+  >
+    <button
+      aria-controls="menu-:r1:"
+      aria-haspopup="menu"
+      className="ds-select filled"
+      id="menubutton-:r0:"
+      onClick={[Function]}
+      onKeyDown={[Function]}
+      role="button"
+    >
+      <p
+        data-component="Text"
+      />
+      <img
+        data-component="Image"
+        src="chevron_down_black.svg"
+      />
+    </button>
+    <ul
+      aria-labelledby="menubutton-:r0:"
+      className="rs-dropdown-menu"
+      hidden={true}
+      id="menu-:r1:"
+      onClick={[Function]}
+      onKeyDown={[Function]}
+      role="menu"
+      tabIndex={0}
+    />
+  </div>
+</div>
+`;

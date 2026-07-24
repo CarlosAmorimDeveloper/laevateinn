@@ -1,0 +1,97 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`BannerProducts Should render tree of snapshot test in component 1`] = `
+<div
+  className="BannerProducts"
+  data-component="BannerProducts"
+>
+  <div
+    className="ds-svg-line"
+    data-component="Box"
+  >
+    <img
+      className="ds-line-banner"
+      data-component="Image"
+      loading="eager"
+      src="line_banner.svg"
+    />
+    <img
+      className="ds-line-banner-mobile"
+      data-component="Image"
+      loading="eager"
+      src="line_banner_mobile.svg"
+    />
+  </div>
+  <div
+    className="ds-container"
+    data-component="Box"
+  >
+    <img
+      alt=""
+      className="ds-phone-banner"
+      data-component="Image"
+      loading="eager"
+      src="phone_banner.svg"
+    />
+    <img
+      alt=""
+      className="ds-phone-banner-mobile"
+      data-component="Image"
+      loading="eager"
+      src="phone_banner_mobile.svg"
+    />
+    <div
+      data-component="Box"
+      style={
+        {
+          "alignSelf": "center",
+          "paddingRight": 112,
+          "zIndex": 99,
+        }
+      }
+    >
+      <div
+        className="Heading dark"
+        data-component="Heading"
+      >
+        <p
+          className="ds-title-heading"
+          data-component="Text"
+          style={
+            {
+              "fontSize": undefined,
+              "textAlign": undefined,
+            }
+          }
+        >
+          Os melhores produtos.
+       Bora investir?
+        </p>
+        <p
+          className="ds-description-heading"
+          data-component="Text"
+          style={
+            {
+              "fontSize": undefined,
+              "marginTop": 24,
+              "textAlign": undefined,
+            }
+          }
+        >
+          De ações brazucas aos melhores CDBs, de fundos imobiliários a ações gringas, de ETF e BDR ao Tesouro Direto. Temos tudo para você.
+        </p>
+      </div>
+      <div
+        data-component="Box"
+        style={
+          {
+            "alignItems": "center",
+            "display": "flex",
+            "justifyContent": "center",
+          }
+        }
+      />
+    </div>
+  </div>
+</div>
+`;

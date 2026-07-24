@@ -1,0 +1,41 @@
+@import "../../../src/global.less";
+
+.CopyAccount-Phoenix {
+  height: 92px;
+  display: inline-flex;
+  align-items: flex-start;
+  flex-direction: column;
+  gap: 0px;
+  padding: 15px 10px;
+  border-radius: 12px;
+  border: 1px solid #e0edf2;
+
+  .ds-copy-account-title {
+    min-width: 49px;
+    margin-top: 8px;
+    font-size: var(--font-size-note);
+    font-weight: 700;
+    line-height: 16px;
+    white-space: nowrap;
+    color: var(--BASE_0);
+  }
+
+  .ds-copy-account-description {
+    font-weight: 500;
+    font-size: var(--font-size-label);
+    white-space: nowrap;
+    margin-top: 4px;
+    color: var(--BASE_0);
+  }
+
+  &.loading {
+    border: none;
+    padding: 0px;
+
+    .ds-copy-account-skeleton {
+      width: 72px;
+      height: 92px;
+      border-radius: 12px;
+    }
+  }
+}

@@ -1,0 +1,41 @@
+@import "../../../src/global.less";
+
+.ItemMenu-Phoenix {
+  padding: 0px 20px;
+  min-width: max-content;
+
+  p {
+    font-weight: 700;
+    font-size: var(--font-size-body);
+    text-align: center;
+    line-height: 19px;
+    margin-bottom: 23px;
+  }
+
+  .ds-item-menu-indicator {
+    border-radius: 16px 16px 0px 0px;
+    height: 4px;
+
+    &.selected {
+      &.br {
+        background-color: #00cb00;
+      }
+
+      &.us {
+        background-color: #486de8;
+      }
+    }
+  }
+
+  &.loading {
+    align-items: center;
+    display: flex;
+    justify-content: center;
+
+    .ds-item-menu-skeleton {
+      height: 20px;
+      width: 80px;
+      border-radius: 4px;
+    }
+  }
+}

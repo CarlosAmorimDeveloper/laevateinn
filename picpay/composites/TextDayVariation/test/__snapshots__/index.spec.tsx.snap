@@ -1,0 +1,33 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`TextDayVariation Should render tree of snapshot test in component 1`] = `
+<div
+  className="TextDayVariation"
+  data-component="Box"
+>
+  <p
+    className="ds-price"
+    data-component="Text"
+  >
+    2
+  </p>
+  <div
+    className="ds-percentage-container"
+    data-component="Box"
+  >
+    <img
+      data-component="Image"
+      height={16}
+      src="up.webp"
+      width={16}
+    />
+    <p
+      className="ds-percentage"
+      data-component="Text"
+    >
+      10
+      %
+    </p>
+  </div>
+</div>
+`;

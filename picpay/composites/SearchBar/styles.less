@@ -1,0 +1,48 @@
+@import "../../../src/picpay.less";
+
+.SearchBar-Picpay {
+  background-color: var(--scale-50);
+  border-radius: 12px;
+  padding: 10px 10px 10px 14px;
+  display: flex;
+  align-items: center;
+
+  .ds-search-icon {
+    margin-right: 10px;
+  }
+
+  .ds-input {
+    border: none;
+    background-color: transparent;
+    display: flex;
+    width: 100%;
+    outline: none;
+    padding-right: var(--spacing-md);
+    font-size: var(--font-size-lg);
+    line-height: 19px;
+    font-weight: 400;
+    color: var(--scale-900);
+  }
+
+  .input::-ms-reveal {
+    display: none;
+  }
+
+  .input::placeholder {
+    color: var(--scale-900);
+    opacity: 1;
+    font-size: var(--font-size-lg);
+    line-height: 19px;
+    font-weight: 400;
+  }
+
+  &.loading {
+    padding: 0px;
+
+    .ds-skeleton {
+      height: 40px;
+      width: 100%;
+      border-radius: 16px;
+    }
+  }
+}

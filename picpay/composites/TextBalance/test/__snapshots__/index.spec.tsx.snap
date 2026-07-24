@@ -1,0 +1,23 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`TextBalance Should render tree of snapshot test in component 1`] = `
+<div
+  className="TextBalance"
+  data-component="Box"
+>
+  <div
+    data-component="Box"
+  >
+    <p
+      className="ds-sub-title"
+      data-component="Text"
+    >
+      Text Balance
+    </p>
+    <p
+      className="ds-value"
+      data-component="Text"
+    />
+  </div>
+</div>
+`;

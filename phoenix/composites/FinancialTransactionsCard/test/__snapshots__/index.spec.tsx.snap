@@ -1,0 +1,38 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`FinancialTransactionsCard Should render tree of snapshot test in component 1`] = `
+<div
+  className="Card FinancialTransactionsCard"
+  data-component="Card"
+>
+  <div
+    className="ds-container"
+    data-component="Box"
+  >
+    <a
+      className="Link ds-button-icon"
+      data-testid="financial-transactions-card-click"
+      href="://"
+      onClick={[Function]}
+    >
+      <img
+        className="ds-icon"
+        data-component="Image"
+        src="floating_action_button.svg"
+      />
+    </a>
+    <p
+      className="ds-number"
+      data-component="Text"
+    >
+      15
+    </p>
+    <p
+      className="ds-title"
+      data-component="Text"
+    >
+      Ativo BR
+    </p>
+  </div>
+</div>
+`;

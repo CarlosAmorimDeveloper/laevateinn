@@ -1,0 +1,379 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Header Should render tree of snapshot test in component 1`] = `
+<div
+  data-component="Box"
+  style={
+    {
+      "height": "120vh",
+      "width": "95vw",
+    }
+  }
+>
+  <div
+    data-component="Box"
+    style={
+      {
+        "position": "fixed",
+        "top": 0,
+        "width": "95vw",
+        "zIndex": 99,
+      }
+    }
+  >
+    <div
+      className="Header"
+      data-component="Header"
+    >
+      <div
+        className="menu-toggle"
+        data-component="Box"
+      >
+        <img
+          data-component="Image"
+          src="logo_green.svg"
+        />
+        <div
+          className="icon-toggle"
+          data-component="Box"
+          onClick={[Function]}
+        >
+          <div
+            className="ds-toggle-one"
+            style={{}}
+          />
+          <div
+            className="ds-toggle-one"
+            style={{}}
+          />
+          <div
+            className="ds-toggle-one"
+            style={{}}
+          />
+        </div>
+      </div>
+      <div
+        className="ds-menu-absolute-background"
+        onClick={[Function]}
+        style={{}}
+      />
+      <div
+        className="menu-section animation"
+        data-component="Box"
+      >
+        <nav
+          className="ds-navigation"
+        >
+          <ul
+            className="ds-navigation-ul"
+          >
+            <li
+              className="ds-li"
+              onClick={[Function]}
+              onMouseOver={[Function]}
+            >
+              <div
+                className="ds-image-logo"
+                data-component="Box"
+              >
+                <a
+                  className="Link ds-link-logo"
+                  href="://"
+                >
+                  <img
+                    data-component="Image"
+                    src="logo_green.svg"
+                  />
+                </a>
+                <div
+                  className="ds-section-logo"
+                  data-component="Box"
+                >
+                  <a
+                    className="Link"
+                    href="://"
+                  >
+                    <button
+                      className="Button tertiary ds-button-selected"
+                      data-component="ButtonReact"
+                    >
+                      <div
+                        data-component="Box"
+                      >
+                        Home
+                      </div>
+                    </button>
+                  </a>
+                  <div
+                    className="selected"
+                    style={{}}
+                  />
+                </div>
+              </div>
+            </li>
+            <li
+              className="ds-li"
+              onClick={[Function]}
+              onMouseOver={[Function]}
+            >
+              <a
+                className="Link"
+                href="://"
+              >
+                <button
+                  className="Button tertiary ds-button"
+                  data-component="ButtonReact"
+                >
+                  <div
+                    data-component="Box"
+                  >
+                    A liga
+                  </div>
+                </button>
+              </a>
+            </li>
+            <li
+              className="ds-li"
+              onClick={[Function]}
+              onMouseOver={[Function]}
+            >
+              <div
+                className="ds-menu-hover-closed"
+                onClick={[Function]}
+                style={{}}
+              >
+                <a
+                  className="Link"
+                  href="://"
+                >
+                  <button
+                    className="Button tertiary ds-button"
+                    data-component="ButtonReact"
+                  >
+                    <div
+                      data-component="Box"
+                    >
+                      Investimentos
+                      <img
+                        className="ds-icon-dropdown"
+                        data-component="Image"
+                        src="pointer_down_white.svg"
+                      />
+                    </div>
+                  </button>
+                </a>
+                <div
+                  className="ds-animated-box"
+                  style={{}}
+                >
+                  <div
+                    className="ds-container-children"
+                    data-component="Box"
+                  />
+                </div>
+              </div>
+            </li>
+            <li
+              className="ds-li"
+              onClick={[Function]}
+              onMouseOver={[Function]}
+            >
+              <div
+                className="ds-menu-hover-closed"
+                onClick={[Function]}
+                style={{}}
+              >
+                <a
+                  className="Link"
+                  href="://"
+                >
+                  <button
+                    className="Button tertiary ds-button"
+                    data-component="ButtonReact"
+                  >
+                    <div
+                      data-component="Box"
+                    >
+                      Como investir
+                      <img
+                        className="ds-icon-dropdown"
+                        data-component="Image"
+                        src="pointer_down_white.svg"
+                      />
+                    </div>
+                  </button>
+                </a>
+                <div
+                  className="ds-animated-box"
+                  style={{}}
+                >
+                  <div
+                    className="ds-container-children"
+                    data-component="Box"
+                  />
+                </div>
+              </div>
+            </li>
+            <li
+              className="ds-li"
+              onClick={[Function]}
+              onMouseOver={[Function]}
+            >
+              <a
+                className="Link"
+                href="://"
+              >
+                <button
+                  className="Button tertiary ds-button"
+                  data-component="ButtonReact"
+                >
+                  <div
+                    data-component="Box"
+                  >
+                    Quanto custa
+                  </div>
+                </button>
+              </a>
+            </li>
+            <li
+              className="ds-li"
+              onClick={[Function]}
+              onMouseOver={[Function]}
+            >
+              <a
+                className="Link"
+                href="://"
+              >
+                <button
+                  className="Button tertiary ds-button"
+                  data-component="ButtonReact"
+                >
+                  <div
+                    data-component="Box"
+                  >
+                    Simulador
+                  </div>
+                </button>
+              </a>
+            </li>
+            <li
+              className="ds-li"
+              onClick={[Function]}
+              onMouseOver={[Function]}
+            >
+              <a
+                className="Link"
+                href="://"
+              >
+                <button
+                  className="Button tertiary ds-button"
+                  data-component="ButtonReact"
+                >
+                  <div
+                    data-component="Box"
+                  >
+                    Ajuda
+                  </div>
+                </button>
+              </a>
+            </li>
+          </ul>
+          <div
+            className="ds-button-account"
+            data-component="Box"
+          >
+            <a
+              className="Link"
+              href="://"
+            >
+              <button
+                className="Button primary"
+                data-component="ButtonReact"
+              >
+                <div
+                  data-component="Box"
+                >
+                  Seja um dos primeiros
+                </div>
+              </button>
+            </a>
+          </div>
+        </nav>
+      </div>
+    </div>
+  </div>
+  <div
+    className="HeaderImage hasOpacity"
+    data-component="HeaderImage"
+  >
+    <img
+      className="ds-header-image"
+      data-component="Image"
+      loading="eager"
+      src="teste-fullbanner.png"
+    />
+    <div
+      data-component="Box"
+      style={
+        {
+          "marginLeft": 135,
+          "marginTop": 250,
+          "width": 578,
+        }
+      }
+    >
+      <div
+        className="Heading light"
+        data-component="Heading"
+      >
+        <p
+          className="ds-title-heading"
+          data-component="Text"
+          style={
+            {
+              "fontSize": undefined,
+              "textAlign": undefined,
+            }
+          }
+        >
+          É diferente, e vai mudar seu jeito de investir
+        </p>
+        <p
+          className="ds-description-heading"
+          data-component="Text"
+          style={
+            {
+              "fontSize": undefined,
+              "marginTop": 24,
+              "textAlign": "left",
+            }
+          }
+        >
+          A Liga é uma plataforma de investimentos feita todos, simples e que vai te ajudar a lidar melhor com seu dinheiro.
+        </p>
+      </div>
+      <a
+        className="Link"
+        href="://"
+      >
+        <button
+          className="Button primary"
+          data-component="ButtonReact"
+          style={
+            {
+              "marginTop": 40,
+              "maxWidth": 250,
+            }
+          }
+        >
+          <div
+            data-component="Box"
+          >
+            Seja um dos primeiros
+          </div>
+        </button>
+      </a>
+    </div>
+  </div>
+</div>
+`;

@@ -1,0 +1,79 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`ExtractItem Should render tree of snapshot test in component 1`] = `
+<div
+  className="ExtractItem"
+  data-component="ExtractItem"
+>
+  <div
+    className="ds-icon"
+    data-component="Box"
+  >
+    <svg
+      fill="none"
+      height={25}
+      viewBox="0 0 24 24"
+      width={25}
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <path
+        d="M12 2a10 10 0 00-6.88 2.77V3a1 1 0 00-2 0v4.5a1 1 0 001 1H7.5a1 1 0 000-2H6.22A8 8 0 114 12a1 1 0 10-2 0A10 10 0 1012 2z"
+        fill="#000"
+      />
+      <path
+        d="M11.125 9.429h3.5c.232 0 .455-.09.619-.251a.848.848 0 000-1.213.884.884 0 00-.619-.25h-1.75v-.858a.848.848 0 00-.256-.606.884.884 0 00-1.238 0 .848.848 0 00-.256.606v.857c-.696 0-1.364.271-1.856.753a2.545 2.545 0 00-.769 1.819c0 .682.277 1.336.769 1.818s1.16.753 1.856.753h1.75c.232 0 .455.09.619.251a.848.848 0 010 1.212.884.884 0 01-.619.251h-3.5a.884.884 0 00-.619.252.848.848 0 000 1.212c.164.16.387.25.619.25h1.75v.858c0 .227.092.445.256.606a.884.884 0 001.238 0 .848.848 0 00.256-.606v-.857c.696 0 1.364-.271 1.856-.753a2.546 2.546 0 00.769-1.819c0-.682-.277-1.336-.769-1.818a2.653 2.653 0 00-1.856-.753h-1.75a.884.884 0 01-.619-.251.848.848 0 010-1.212.884.884 0 01.619-.251z"
+        fill="#000"
+      />
+    </svg>
+  </div>
+  <div
+    className="ds-container"
+    data-component="Box"
+  >
+    <div
+      className="ds-header"
+      data-component="Box"
+    >
+      <p
+        className="ds-title"
+        data-component="Text"
+      >
+        Câmbio real pra dólar
+      </p>
+      <p
+        className="ds-date"
+        data-component="Text"
+      >
+        18h34
+      </p>
+    </div>
+    <div
+      className="ds-footer"
+      data-component="Box"
+    >
+      <p
+        className="ds-label"
+        data-component="Text"
+      >
+        Total
+      </p>
+      <div
+        className="TextPercentVariation ds-value"
+        data-component="TextPercentVariation"
+      >
+        <div
+          className="ds-percentage-container"
+          data-component="Box"
+        >
+          <p
+            className="ds-percentage ds-value"
+            data-component="Text"
+          >
+            +354,98
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;

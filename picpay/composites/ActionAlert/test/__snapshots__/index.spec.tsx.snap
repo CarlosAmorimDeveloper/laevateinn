@@ -1,0 +1,47 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`ActionAlert Should render tree of snapshot test in component 1`] = `
+<div
+  className="ActionAlert"
+  data-component="ActionAlert"
+>
+  <div
+    data-component="Box"
+    style={
+      {
+        "alignSelf": "center",
+      }
+    }
+  >
+    <svg
+      fill="none"
+      height={16}
+      viewBox="0 0 16 16"
+      width={16}
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <path
+        d="M8 10.667A.667.667 0 108 12a.667.667 0 000-1.334zm0-5.334A.667.667 0 007.333 6v2.667a.667.667 0 001.334 0V6A.667.667 0 008 5.333z"
+        fill="#F7B228"
+      />
+      <path
+        d="M15.114 11.647L9.747 2.314a2 2 0 00-3.493 0L.92 11.647a2 2 0 001.707 3.02h10.747a2.002 2.002 0 002.02-2.013 1.999 1.999 0 00-.28-1.007zM13.96 12.98a.666.666 0 01-.586.34H2.627a.667.667 0 01-.587-.34.667.667 0 010-.667L7.374 2.98a.667.667 0 011.186 0l5.367 9.333a.668.668 0 01.033.68v-.013z"
+        fill="#F7B228"
+      />
+    </svg>
+  </div>
+  <p
+    className="ds-title"
+    data-component="Text"
+    style={
+      {
+        "fontSize": 14,
+        "fontWeight": "700",
+        "textDecoration": "underline",
+      }
+    }
+  >
+    Essa é uma operação de risco
+  </p>
+</div>
+`;

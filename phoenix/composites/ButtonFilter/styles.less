@@ -1,0 +1,31 @@
+@import "../../../src/global.less";
+
+.ButtonFilter-Phoenix {
+  background-color: var(--BASE_100);
+  color: #5c6e75;
+  border: 1px solid #e2ebee;
+  padding: 8px 16px;
+  border-radius: 12px;
+  font-size: var(--font-size-note);
+  line-height: 16px;
+  font-weight: 500;
+  display: inline-flex;
+
+  &.isSelected {
+    background-color: var(--BASE_0);
+    color: var(--BASE_100);
+    border: 1px solid var(--BASE_0);
+  }
+
+  &.loading {
+    background-color: transparent;
+    padding: 0px;
+    border: none;
+
+    .ds-button-filter-skeleton {
+      height: 33px;
+      width: 123px;
+      border-radius: 12px;
+    }
+  }
+}

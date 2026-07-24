@@ -1,0 +1,58 @@
+@import "../../../src/global.less";
+
+.TextPercentVariation-Phoenix {
+  .ds-percentage-value {
+    color: #007800;
+    font-size: var(--font-size-body);
+    line-height: 16px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    max-width: 90%;
+
+    &.value {
+      color: #8a1b08;
+    }
+
+    .us:not(&.value) {
+      color: #486de8;
+    }
+  }
+
+  .ds-percent-positive-wrapper {
+    background-color: #e5f3e2;
+    height: 17px;
+    width: 17px;
+    align-items: center;
+    border-radius: 8.5px;
+    justify-content: center;
+    display: flex;
+  }
+
+  .ds-percent-negative-wrapper {
+    align-items: center;
+    justify-content: center;
+    display: flex;
+  }
+
+  &.hasRightIcon .ds-percentage-value {
+    margin-left: 0px;
+    margin-right: 8px;
+  }
+
+  &.hasLeftIcon .ds-percentage-value {
+    margin-left: 8px;
+  }
+
+  .ds-percentage-container {
+    display: flex;
+  }
+
+  &.loading {
+    .ds-skeleton {
+      width: 74px;
+      height: 18px;
+      border-radius: 4px;
+    }
+  }
+}

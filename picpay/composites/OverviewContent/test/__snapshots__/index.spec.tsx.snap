@@ -1,0 +1,168 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`OverviewContent Should render tree of snapshot test in component 1`] = `
+<div
+  className="OverviewContent br white"
+  data-component="OverviewContent"
+>
+  <div
+    className="ds-provider"
+    data-component="Box"
+  >
+    <p
+      data-component="Text"
+    >
+      Plataforma
+    </p>
+    <svg
+      fill="none"
+      height={14}
+      viewBox="0 0 16 16"
+      width={15}
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <path
+        d="M8 7.333A.667.667 0 007.333 8v2.667a.667.667 0 101.334 0V8A.667.667 0 008 7.333zm.253-2.613a.667.667 0 00-.506 0 .667.667 0 00-.22.14.767.767 0 00-.14.22.667.667 0 00.14.727c.064.059.139.106.22.14a.667.667 0 00.92-.614.7.7 0 00-.194-.473.667.667 0 00-.22-.14zM8 1.333a6.667 6.667 0 100 13.334A6.667 6.667 0 008 1.333zm0 12A5.334 5.334 0 118 2.666a5.334 5.334 0 010 10.667z"
+        fill="#B0C2FF"
+      />
+    </svg>
+  </div>
+  <div
+    className="ds-header"
+    data-component="Box"
+  >
+    <div
+      className="ds-header-flag"
+      data-component="Box"
+    >
+      <p
+        data-component="Text"
+      >
+        Total carteira Brazuca 
+      </p>
+    </div>
+    <div
+      className="ds-box-progress"
+      data-component="Box"
+    >
+      <div
+        className="ProgressBar ds-progress light"
+        data-component="ProgressBar"
+      >
+        <div
+          className="ds-container"
+          data-component="Box"
+        >
+          <div
+            className="ds-progressLine"
+            data-component="BoxAnimated"
+            style={
+              {
+                "backgroundColor": "",
+                "width": "0px",
+              }
+            }
+          />
+        </div>
+      </div>
+      <p
+        data-component="Text"
+      >
+        30%
+      </p>
+    </div>
+  </div>
+  <div
+    className="ds-box-amount"
+    data-component="Box"
+  >
+    <div
+      className="Skeleton ds-loading"
+      data-component="Skeleton"
+      style={{}}
+    />
+    <svg
+      data-testid="overview-content-sensitive-info-click"
+      fill="none"
+      height={22}
+      onClick={[Function]}
+      viewBox="0 0 22 22"
+      width={22}
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <path
+        d="M9.94 5.08c.35-.054.705-.08 1.06-.08 3.18 0 6.17 2.29 7.91 6a15.213 15.213 0 01-.9 1.64 1 1 0 00.05 1.152 1 1 0 001.65-.102 15.76 15.76 0 001.21-2.3 1 1 0 000-.79C18.9 5.91 15.1 3 11 3a7.768 7.768 0 00-1.4.12 1.014 1.014 0 10.34 2v-.04zM2.71 1.29a1.004 1.004 0 10-1.42 1.42l3.1 3.09a14.62 14.62 0 00-3.31 4.8 1 1 0 000 .8C3.1 16.09 6.9 19 11 19a9.26 9.26 0 005.05-1.54l3.24 3.25a1.001 1.001 0 001.639-.325 1 1 0 00-.22-1.095l-18-18zm6.36 9.19l2.45 2.45a2 2 0 01-2.45-2.45zM11 17c-3.18 0-6.17-2.29-7.9-6a12.09 12.09 0 012.7-3.79L7.57 9A4 4 0 0013 14.43L14.59 16A7.24 7.24 0 0111 17z"
+        fill="#F5F5F5"
+      />
+    </svg>
+  </div>
+  <div
+    className="ds-diviser"
+    data-component="Box"
+  />
+  <div
+    className="ds-box-values"
+    data-component="Box"
+  >
+    <div
+      className="ds-section-amount"
+      data-component="Box"
+    >
+      <p
+        className="ds-label"
+        data-component="Text"
+      >
+        Valor investido
+      </p>
+      <div
+        className="Skeleton ds-loading"
+        data-component="Skeleton"
+        style={{}}
+      />
+    </div>
+    <div
+      className="ds-section-balance"
+      data-component="Box"
+    >
+      <p
+        className="ds-label"
+        data-component="Text"
+      >
+        Saldo em conta
+      </p>
+      <div
+        className="Skeleton ds-loading"
+        data-component="Skeleton"
+        style={{}}
+      />
+    </div>
+  </div>
+  <div
+    className="ds-convertion-value"
+    data-component="Box"
+  >
+    <p
+      data-component="Text"
+    >
+      U$ 1.00
+    </p>
+    <svg
+      fill="none"
+      height={14}
+      viewBox="0 0 14 14"
+      width={14}
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <path
+        d="M12.274 9.34h-3.02a.667.667 0 000 1.334h1.6a5.333 5.333 0 01-9.187-3.673.667.667 0 00-1.334 0 6.667 6.667 0 0011.254 4.82V13a.667.667 0 001.333 0v-3a.667.667 0 00-.646-.66zM7 .335a6.667 6.667 0 00-4.587 1.847V1A.667.667 0 001.08 1v3a.667.667 0 00.667.666h3a.667.667 0 000-1.333h-1.6a5.333 5.333 0 019.187 3.667.666.666 0 101.333 0A6.667 6.667 0 007 .334z"
+        fill="#333"
+      />
+    </svg>
+    <div
+      className="Skeleton ds-converted-skeleton"
+      data-component="Skeleton"
+      style={{}}
+    />
+  </div>
+</div>
+`;

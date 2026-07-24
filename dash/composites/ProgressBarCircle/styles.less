@@ -1,0 +1,34 @@
+@import "../../../src/global.less";
+
+.ProgressBarCircle-Dash {
+  .ds-circle-background,
+  .ds-circle-progress {
+    fill: none;
+  }
+
+  .ds-circle-background {
+    stroke: #e5e7eb;
+  }
+
+  .ds-circle-progress {
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    stroke: #00cb00;
+  }
+
+  .ds-circle-text {
+    fill: var(--BASE_0);
+    font-size: var(--font-size-note);
+    font-weight: 400;
+    letter-spacing: 0em;
+    line-height: 20px;
+  }
+
+  &.loading {
+    .ds-progress-circle-skeleton {
+      height: 80px;
+      width: 80px;
+      border-radius: 40px;
+    }
+  }
+}

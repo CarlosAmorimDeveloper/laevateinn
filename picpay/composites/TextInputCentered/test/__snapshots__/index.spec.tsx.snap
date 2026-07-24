@@ -1,0 +1,71 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`TextInputCentered Should render tree of snapshot test in component 1`] = `
+<div
+  className="TextInputCentered-Picpay withText"
+  data-component="TextInputCentered"
+>
+  <div
+    className="ds-head"
+    data-component="Box"
+  >
+    <button
+      className="ds-button"
+      data-component="Button"
+      data-testid="text-input-click-left-icon"
+      onClick={[Function]}
+    >
+      <svg
+        fill="none"
+        height={29}
+        viewBox="0 0 9 4"
+        width={12}
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <path
+          d="M8.605.392v2.88H.645V.393h7.96z"
+          fill="#333333"
+        />
+      </svg>
+    </button>
+    <div
+      className="ds-container"
+      data-component="Box"
+    >
+      <div
+        className="ds-input-container"
+        data-component="Box"
+      >
+        <input
+          className="ds-input"
+          data-component="Input"
+          onBlur={[Function]}
+          onChange={[Function]}
+          onFocus={[Function]}
+          type="text"
+          value="R$ 50,00"
+        />
+      </div>
+    </div>
+    <button
+      className="ds-button"
+      data-component="Button"
+      data-testid="text-input-click-right-icon"
+      onClick={[Function]}
+    >
+      <svg
+        fill="none"
+        height={29}
+        viewBox="0 0 17 16"
+        width={17}
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <path
+          d="M15.5 7h-6V1a1 1 0 00-2 0v6h-6a1 1 0 000 2h6v6a1 1 0 102 0V9h6a1 1 0 100-2z"
+          fill="#238662"
+        />
+      </svg>
+    </button>
+  </div>
+</div>
+`;

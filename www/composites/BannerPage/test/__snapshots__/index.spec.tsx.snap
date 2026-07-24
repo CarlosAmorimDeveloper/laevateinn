@@ -1,0 +1,58 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`BannerPage Should render tree of snapshot test in component 1`] = `
+<section
+  className="BannerPage ds-bannerpage-container ds-content-to-right"
+  data-component="BannerPage"
+  data-testid="banner-page"
+>
+  <picture>
+    <img
+      alt=""
+      aria-label="Imagem"
+      data-component="Image"
+      loading="eager"
+      src="image.png"
+    />
+    <img
+      alt=""
+      className="ds-bannerpage-float-image"
+      data-component="Image"
+      loading="eager"
+      src="floatImage.png"
+    />
+  </picture>
+  <aside>
+    <div
+      className="Heading dark"
+      data-component="Heading"
+    >
+      <p
+        className="ds-title-heading"
+        data-component="Text"
+        style={
+          {
+            "fontSize": 48,
+            "textAlign": "start",
+          }
+        }
+      >
+        Aqui não tem complicação
+      </p>
+      <p
+        className="ds-description-heading"
+        data-component="Text"
+        style={
+          {
+            "fontSize": 20,
+            "marginTop": 24,
+            "textAlign": "start",
+          }
+        }
+      >
+        Investir pode ser mais simples do que você imagina e estamos aqui para te ajudar nesta jornada
+      </p>
+    </div>
+  </aside>
+</section>
+`;

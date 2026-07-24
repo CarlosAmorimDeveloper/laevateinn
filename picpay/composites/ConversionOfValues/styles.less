@@ -1,0 +1,51 @@
+@import "../../../src/picpay.less";
+
+.ConversionOfValues-Picpay {
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 16px 0px 16px 0px;
+  flex-direction: row;
+
+  .ds-container {
+    display: flex;
+    flex-direction: column;
+    padding-left: 9px;
+    align-items: center;
+  }
+
+  .ds-icon-flag {
+    align-items: flex-start;
+    display: flex;
+  }
+
+  .ds-label {
+    font-size: var(--font-size-small);
+    font-weight: 700;
+    line-height: 25px;
+  }
+
+  .ds-value {
+    font-size: var(--font-size-note);
+    font-weight: 400;
+    line-height: 18px;
+  }
+
+  .ds-icon-arrow {
+    margin-left: 22px;
+    margin-right: 22px;
+    align-self: center;
+    display: flex;
+  }
+
+  &.loading {
+    border: none;
+    padding: 0;
+
+    .ds-skeleton {
+      height: 77px;
+      width: 100%;
+      border-radius: 12px;
+    }
+  }
+}

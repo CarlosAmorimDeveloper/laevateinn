@@ -1,0 +1,38 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`SelectionButton Should render tree of snapshot test in component 1`] = `
+<div
+  className="SelectionButton"
+  data-component="SelectionButton"
+  onClick={[Function]}
+>
+  <div
+    className="CheckboxCircle"
+    data-component="CheckboxCircle"
+  >
+    <div
+      className="ds-container"
+    >
+      <div
+        className="ds-round"
+      >
+        <input
+          checked={false}
+          disabled={true}
+          id="checkbox"
+          onChange={[Function]}
+          type="checkbox"
+        />
+        <label
+          htmlFor="checkbox"
+        />
+      </div>
+    </div>
+  </div>
+  <p
+    data-component="Text"
+  >
+    Pessoa solteira
+  </p>
+</div>
+`;

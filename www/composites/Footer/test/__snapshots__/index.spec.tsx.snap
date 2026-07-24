@@ -1,0 +1,361 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Footer Should render tree of snapshot test in component 1`] = `
+<div
+  className="Footer"
+  data-component="Footer"
+>
+  <div
+    className="ds-container"
+    data-component="Box"
+  >
+    <div
+      className="ds-box"
+      data-component="Box"
+    >
+      <p
+        className="ds-title"
+        data-component="Text"
+      >
+        A Liga
+      </p>
+      <div
+        className="ds-description"
+        data-component="Box"
+      >
+        <p
+          className="ds-description"
+          data-component="Text"
+        >
+          Sobre
+        </p>
+        <p
+          className="ds-description"
+          data-component="Text"
+        >
+          Investimentos
+        </p>
+        <p
+          className="ds-description"
+          data-component="Text"
+        >
+          Tarifas e Custos
+        </p>
+        <p
+          className="ds-description"
+          data-component="Text"
+        >
+          Simulador
+        </p>
+        <p
+          className="ds-description"
+          data-component="Text"
+        >
+          Imprensa
+        </p>
+        <p
+          className="ds-description"
+          data-component="Text"
+        >
+          Canal de denúncias
+        </p>
+      </div>
+    </div>
+    <div
+      className="ds-box"
+      data-component="Box"
+    >
+      <p
+        className="ds-title"
+        data-component="Text"
+      >
+        Documentos importantes
+      </p>
+      <div
+        className="ds-description"
+        data-component="Box"
+      >
+        <p
+          className="ds-description"
+          data-component="Text"
+        >
+          Termos e Condições
+        </p>
+        <p
+          className="ds-description"
+          data-component="Text"
+        >
+          Políticas de Privacidade
+        </p>
+        <p
+          className="ds-description"
+          data-component="Text"
+        >
+          Transparência
+        </p>
+        <p
+          className="ds-description"
+          data-component="Text"
+        >
+          Código de Conduta
+        </p>
+        <p
+          className="ds-description"
+          data-component="Text"
+        >
+          Termos de RPA
+        </p>
+        <p
+          className="ds-description"
+          data-component="Text"
+        >
+          Canal de Ética
+        </p>
+      </div>
+    </div>
+    <div
+      className="ds-box"
+      data-component="Box"
+    >
+      <p
+        className="ds-title"
+        data-component="Text"
+      >
+        Ajuda
+      </p>
+      <div
+        className="ds-description"
+        data-component="Box"
+      >
+        <p
+          className="ds-description"
+          data-component="Text"
+        >
+          Segunda a sexta-feira
+          <br />
+          9h às 18h (Brasília)
+          <br />
+          exceto feriados
+        </p>
+        <br />
+        <p
+          className="ds-description"
+          data-component="Text"
+        >
+          Ouvidoria
+        </p>
+        <p
+          className="ds-description"
+          data-component="Text"
+        >
+          0800 591 2784
+        </p>
+        <br />
+        <p
+          className="ds-description"
+          data-component="Text"
+        >
+          Perguntas frequentes
+          <br />
+          Whatsapp
+        </p>
+      </div>
+    </div>
+  </div>
+  <div
+    className="ds-container-logo"
+    data-component="Box"
+  >
+    <img
+      className="ds-icon-logo"
+      data-component="Image"
+      src="logo_green.svg"
+    />
+    <div
+      data-component="Box"
+    >
+      <svg
+        className="ds-icons-networks"
+        fill="none"
+        height={20}
+        viewBox="0 0 22 22"
+        width={20}
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <g
+          clipPath="url(#clip0_736_6854)"
+        >
+          <path
+            d="M4.03 0c-2.217 0-4 1.766-4 3.96v13.765c0 2.194 1.783 3.96 4 3.96h7.536v-8.478H9.3v-3.052h2.265V7.548c0-2.049 1.338-3.93 4.42-3.93 1.248 0 2.17.119 2.17.119l-.072 2.85s-.941-.009-1.968-.009c-1.111 0-1.29.507-1.29 1.348v2.23h3.346l-.145 3.051h-3.2v8.478h3.108c2.216 0 4-1.766 4-3.96V3.96c0-2.194-1.784-3.96-4-3.96H4.029z"
+            fill="#000"
+          />
+        </g>
+        <defs>
+          <clipPath
+            id="clip0_736_6854"
+          >
+            <path
+              d="M0 0H21.9053V21.6847H0z"
+              fill="#fff"
+              transform="translate(.03)"
+            />
+          </clipPath>
+        </defs>
+      </svg>
+      <svg
+        className="ds-icons-networks"
+        fill="none"
+        height={20}
+        viewBox="0 0 23 22"
+        width={20}
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <path
+          d="M14.644 10.982c0 .695-.208 1.375-.598 1.953a3.542 3.542 0 01-1.594 1.294 3.583 3.583 0 01-3.868-.762 3.481 3.481 0 01-.77-3.83A3.522 3.522 0 019.122 8.06a3.576 3.576 0 011.972-.592A3.58 3.58 0 0113.6 8.5a3.508 3.508 0 011.043 2.482zm7.544-4.832v9.664a6.119 6.119 0 01-1.82 4.349 6.245 6.245 0 01-4.393 1.801H6.213a6.245 6.245 0 01-4.393-1.801A6.119 6.119 0 010 15.814V6.15c0-1.631.655-3.195 1.82-4.349A6.245 6.245 0 016.213 0h9.762c1.648 0 3.228.648 4.393 1.801a6.12 6.12 0 011.82 4.349zm-5.769 4.832a5.234 5.234 0 00-.898-2.928 5.314 5.314 0 00-2.39-1.942 5.375 5.375 0 00-3.076-.3 5.342 5.342 0 00-2.726 1.443A5.255 5.255 0 005.87 9.954a5.222 5.222 0 00.303 3.045 5.283 5.283 0 001.961 2.366 5.364 5.364 0 006.724-.655 5.245 5.245 0 001.56-3.728zm1.775-5.71c0-.261-.078-.516-.224-.733a1.344 1.344 0 00-2.048-.2 1.314 1.314 0 00-.29 1.437 1.34 1.34 0 002.171.428c.25-.248.391-.583.391-.933z"
+          fill="#000"
+        />
+      </svg>
+      <svg
+        className="ds-icons-networks"
+        fill="none"
+        height={20}
+        viewBox="0 0 23 22"
+        width={20}
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <g
+          clipPath="url(#clip0_736_6858)"
+        >
+          <path
+            d="M4.45.006C2.09.006.16 1.918.16 4.253v13.181c0 2.336 1.93 4.247 4.29 4.247h13.315c2.36 0 4.29-1.91 4.29-4.247V4.254c0-2.336-1.93-4.248-4.29-4.248H4.45zm1.08 3.577c1.131 0 1.828.735 1.85 1.701 0 .946-.72 1.701-1.872 1.701h-.021c-1.11 0-1.828-.755-1.828-1.7 0-.967.74-1.702 1.87-1.702zM15.28 8.1c2.175 0 3.806 1.408 3.806 4.433v5.648H15.78v-5.27c0-1.323-.48-2.227-1.676-2.227-.913 0-1.458.61-1.697 1.197-.087.21-.109.505-.109.799v5.5H8.992s.043-8.925 0-9.85h3.307v1.396c.44-.671 1.225-1.626 2.98-1.626zm-11.426.232h3.307v9.849H3.854V8.33z"
+            fill="#000"
+          />
+        </g>
+        <defs>
+          <clipPath
+            id="clip0_736_6858"
+          >
+            <path
+              d="M0 0H21.9053V21.6847H0z"
+              fill="#fff"
+              transform="translate(.156)"
+            />
+          </clipPath>
+        </defs>
+      </svg>
+      <svg
+        className="ds-icons-networks"
+        fill="none"
+        height={20}
+        viewBox="0 0 22 22"
+        width={20}
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <g
+          clipPath="url(#clip0_736_6856)"
+        >
+          <path
+            d="M18.35 6.805a6.394 6.394 0 01-1.726.48 2.887 2.887 0 001.326-1.652 5.993 5.993 0 01-1.911.72c-.58-.621-1.307-.932-2.182-.932a2.9 2.9 0 00-2.118.868 2.842 2.842 0 00-.877 2.097c0 .273.024.499.071.678a8.546 8.546 0 01-3.45-.918 8.474 8.474 0 01-2.74-2.188c-.275.47-.413.97-.413 1.496 0 1.073.433 1.897 1.298 2.47-.447-.009-.922-.131-1.426-.366v.028c0 .706.238 1.334.713 1.885.475.55 1.06.891 1.754 1.023a2.808 2.808 0 01-.727.113c-.124 0-.31-.019-.556-.056.2.592.553 1.082 1.062 1.468a2.864 2.864 0 001.733.593 5.956 5.956 0 01-3.722 1.27c-.248 0-.485-.014-.713-.042a8.464 8.464 0 004.592 1.327 8.807 8.807 0 002.995-.501c.931-.334 1.73-.781 2.396-1.341a8.933 8.933 0 001.718-1.934 8.483 8.483 0 001.419-4.666c0-.17-.005-.297-.014-.381a5.788 5.788 0 001.497-1.54zM22 4.065V17.62c0 1.12-.402 2.078-1.205 2.873-.803.795-1.77 1.193-2.902 1.193H4.202c-1.131 0-2.099-.398-2.902-1.193-.804-.796-1.205-1.753-1.205-2.873V4.066c0-1.12.401-2.078 1.205-2.873C2.103.398 3.07 0 4.202 0h13.69c1.132 0 2.1.398 2.903 1.193C21.598 1.988 22 2.946 22 4.066z"
+            fill="#000"
+          />
+        </g>
+        <defs>
+          <clipPath
+            id="clip0_736_6856"
+          >
+            <path
+              d="M0 0H21.9053V21.6847H0z"
+              fill="#fff"
+              transform="translate(.095)"
+            />
+          </clipPath>
+        </defs>
+      </svg>
+      <svg
+        className="ds-icons-networks"
+        fill="none"
+        height={20}
+        viewBox="0 0 24 22"
+        width={20}
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <path
+          clipRule="evenodd"
+          d="M5.903 0a5 5 0 00-5 5v12a5 5 0 005 5h12.224a5 5 0 005-5V5a5 5 0 00-5-5H5.903zM9.34 14.881l6.79-3.88-6.79-3.882v7.762z"
+          fill="#000"
+          fillRule="evenodd"
+        />
+      </svg>
+    </div>
+  </div>
+  <div
+    className="ds-title-footer"
+    data-component="Box"
+  >
+    A Liga Invest Distribuidora de Títulos e Valores Mobiliários LTDA.,CNPJ/ME n. 07.138.049/0001-54... TEXTO RODAPÉ
+  </div>
+  <div
+    className="ds-container-icons-footer"
+    data-component="Box"
+  >
+    <div
+      className="ds-box-footer"
+      data-component="Box"
+    >
+      <img
+        className="ds-icon-cvm"
+        data-component="Image"
+        height={40}
+        src="br.webp"
+        width={60}
+      />
+      <img
+        className="ds-icon-bacen"
+        data-component="Image"
+        height={32}
+        src="br.webp"
+        width={142}
+      />
+      <img
+        className="ds-icon-b3"
+        data-component="Image"
+        height={41}
+        src="br.webp"
+        width={90}
+      />
+      <img
+        data-component="Image"
+        height={40}
+        src="br.webp"
+        width={82}
+      />
+    </div>
+    <div
+      className="ds-box-footer-anbima"
+      data-component="Box"
+    >
+      <img
+        className="ds-icons-anbima"
+        data-component="Image"
+        height={50}
+        src="br.webp"
+        width={80}
+      />
+      <img
+        className="ds-icons-anbima"
+        data-component="Image"
+        height={50}
+        src="br.webp"
+        width={80}
+      />
+      <img
+        className="ds-icons-anbima-distribuicao"
+        data-component="Image"
+        height={50}
+        src="br.webp"
+        width={88}
+      />
+    </div>
+  </div>
+</div>
+`;

@@ -1,0 +1,31 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Navbar Should render tree of snapshot test in component 1`] = `
+<nav
+  aria-label="Main"
+  className="Navbar"
+  data-component="Navbar"
+  data-orientation="horizontal"
+  dir="ltr"
+>
+  <div
+    style={
+      {
+        "position": "relative",
+      }
+    }
+  >
+    <ul
+      className="ds-navbar-list"
+      data-orientation="horizontal"
+      dir="ltr"
+    >
+      <div
+        data-component="Box"
+      >
+        Navbar
+      </div>
+    </ul>
+  </div>
+</nav>
+`;

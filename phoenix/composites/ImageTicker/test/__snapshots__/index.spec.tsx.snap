@@ -1,0 +1,23 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`ImageTicker Should render tree of snapshot test in component 1`] = `
+<div
+  className="ImageTicker"
+  data-component="ImageTicker"
+  style={
+    {
+      "height": 40,
+      "width": 40,
+    }
+  }
+>
+  <img
+    className="ds-image"
+    data-component="Image"
+    height={40}
+    onError={[Function]}
+    src="https://www.logotypes101.com/logos/801/E2011EFEC4B8F8284AEEF42D27BB95E0/jbs_.png"
+    width={40}
+  />
+</div>
+`;

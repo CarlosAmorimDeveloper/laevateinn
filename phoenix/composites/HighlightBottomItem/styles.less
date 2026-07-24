@@ -1,0 +1,141 @@
+@import "../../../src/global.less";
+
+.HighlightBottomItem-Phoenix {
+  display: inline-flex;
+  border-bottom-left-radius: 16px;
+  border-bottom-right-radius: 16px;
+  padding: 25px 16px 31px 16px;
+  flex-direction: column;
+  width: 221px;
+  position: relative;
+
+  .ds-highlight-currency-icon {
+    align-self: flex-start;
+    margin-left: -2.5px;
+  }
+
+  .ds-highlight-arrow-icon-wrapper {
+    display: flex;
+  }
+
+  .ds-highlight-arrow-icon {
+    margin-left: 8px;
+  }
+
+  .ds-highlight-ticker-wrapper {
+    position: absolute;
+    background-color: var(--BASE_100);
+    padding: 8px;
+    border-radius: 4px;
+    border: 1px solid #e2ebee;
+    left: 16px;
+    top: -16px;
+    max-width: 100px;
+  }
+
+  .ds-highlight-ticker {
+    font-size: var(--font-size-label);
+    font-weight: 700;
+    line-height: 16px;
+    letter-spacing: 0em;
+    color: var(--BASE_0);
+    margin: 0px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  .ds-highlight-bottom-company {
+    font-size: var(--font-size-body);
+    font-weight: bold;
+    line-height: 24px;
+    letter-spacing: 0em;
+    color: var(--BASE_0);
+    margin: 0px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  .ds-highlight-bottom-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .ds-highlight-bottom-value {
+    font-size: var(--font-size-small);
+    font-weight: bold;
+    line-height: 32px;
+    letter-spacing: 0em;
+    color: var(--BASE_0);
+    margin: 0px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  .ds-highlight-bottom-values-wrapper {
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  .ds-highlight-bottom-percentage-wrapper {
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  .ds-highlight-bottom-percentage {
+    margin: 0px;
+    font-size: var(--font-size-label);
+    font-weight: 500;
+    line-height: 16px;
+    letter-spacing: 0em;
+    color: var(--BASE_0);
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  &.isNegative {
+    .ds-highlight-bottom-percentage {
+      color: #8a1b08;
+    }
+  }
+
+  &.isPositive {
+    .ds-highlight-bottom-percentage {
+      color: #007800;
+    }
+  }
+
+  .variation {
+    margin-right: 2px;
+  }
+
+  &.loading {
+    height: 128px;
+
+    .ds-highlight-bottom-skeleton-name {
+      height: 24px;
+      width: 75px;
+      border-radius: 8px;
+    }
+
+    .ds-highlight-bottom-skeleton-values-wrapper {
+      margin-top: 9px;
+    }
+
+    .ds-highlight-bottom-skeleton-values {
+      height: 42px;
+      width: 100px;
+      border-radius: 8px;
+    }
+  }
+}

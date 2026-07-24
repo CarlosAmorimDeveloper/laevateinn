@@ -1,0 +1,101 @@
+@import "../../../src/global.less";
+
+.ContactCard-Institutional {
+  display: flex;
+  flex: 1;
+  background: #f0f0f0;
+  border: 1px solid #e4e4e4;
+  border-radius: 16px;
+  justify-content: center;
+
+  .ds-container-center {
+    display: flex;
+  }
+
+  .ds-header {
+    padding: 82px 21px 82px 72px;
+  }
+
+  .ds-title {
+    font-size: 48px;
+    line-height: 57px;
+    font-weight: 600;
+  }
+
+  .ds-label {
+    font-size: 20px;
+    line-height: 32px;
+    font-weight: 400;
+    margin-top: 24px;
+  }
+
+  .ds-footer {
+    padding: 82px 72px 82px 21px;
+  }
+
+  .ds-container-icon {
+    width: 50px;
+    height: 50px;
+    background: #ffffff;
+    border-radius: 12px;
+    margin-bottom: 16px;
+  }
+
+  .ds-icon {
+    margin: 13px;
+    width: 24px;
+    height: 24px;
+  }
+
+  .ds-title-contact {
+    font-size: 20px;
+    line-height: 23px;
+    font-weight: 700;
+  }
+
+  .ds-label-contact {
+    margin-top: 8px;
+    font-size: 16px;
+    line-height: 25px;
+    font-weight: 400;
+  }
+
+  @media only screen and (max-width: 834px) {
+    flex-direction: column;
+    align-items: center;
+
+    .ds-header {
+      padding: 32px 24px 20px 24px;
+    }
+
+    .ds-title {
+      font-size: 36px;
+      line-height: 43px;
+    }
+
+    .ds-label {
+      width: 617px;
+    }
+
+    .ds-footer {
+      padding: 20px 24px 32px 24px;
+    }
+  }
+
+  @media only screen and (max-width: 690px) {
+    flex-direction: column;
+    align-items: center;
+
+    .ds-header {
+      padding: 32px 24px 20px 24px;
+    }
+
+    .ds-label {
+      width: auto;
+    }
+
+    .ds-footer {
+      padding: 20px 24px 32px 24px;
+    }
+  }
+}

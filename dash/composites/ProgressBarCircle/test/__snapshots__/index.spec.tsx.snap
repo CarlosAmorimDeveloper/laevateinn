@@ -1,0 +1,48 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`ProgressBarCircle Should render tree of snapshot test in component 1`] = `
+<svg
+  className="ProgressBarCircle"
+  data-component="ProgressBarCircle"
+  height={80}
+  viewBox="0 0 80 80"
+  width={80}
+>
+  <circle
+    className="ds-circle-background"
+    cx={40}
+    cy={40}
+    r={35}
+    strokeWidth={10}
+  />
+  <circle
+    className="ds-circle-progress"
+    cx={40}
+    cy={40}
+    r={35}
+    strokeWidth={10}
+    style={
+      {
+        "strokeDasharray": 219.9114857512855,
+        "strokeDashoffset": 0,
+      }
+    }
+    transform="rotate(-90 40 40)"
+  />
+  <text
+    className="ds-circle-text"
+    dy=".3em"
+    style={
+      {
+        "fontSize": undefined,
+      }
+    }
+    textAnchor="middle"
+    x="50%"
+    y="50%"
+  >
+    100
+    %
+  </text>
+</svg>
+`;

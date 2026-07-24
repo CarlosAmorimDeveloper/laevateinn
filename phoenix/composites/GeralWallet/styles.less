@@ -1,0 +1,144 @@
+@import "../../../src/global.less";
+
+.GeralWallet-Phoenix {
+  display: flex;
+  flex-direction: column;
+  padding: 16px 16px 20px 16px;
+  background-color: var(--BASE_100);
+  border: 1px solid #e0edf2;
+  border-radius: 12px;
+
+  .ds-wallet-bar {
+    position: absolute;
+    width: 3px;
+    height: 108px;
+    left: 12px;
+    top: 24px;
+
+    border-radius: 8px;
+  }
+
+  .ds-wallet-container {
+    display: flex;
+    align-items: center;
+    padding-bottom: 8px;
+    border-bottom: 1px solid #e0edf2;
+  }
+
+  .ds-wallet-content {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+  }
+
+  .ds-wallet-label {
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 16px;
+    color: #ababab;
+  }
+
+  .ds-wallet-value {
+    font-weight: 700;
+    font-size: 18px;
+    line-height: 24px;
+    color: #262626;
+  }
+
+  .ds-wallet-percentage-content {
+    min-height: 40px;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+  }
+
+  .ds-wallet-percentage-value {
+    margin-top: 20px;
+    font-weight: 700;
+    font-size: 12px;
+    line-height: 16px;
+    color: #262626;
+  }
+
+  .ds-wallet-percentage-bar {
+    width: 4px;
+    min-height: 16px;
+    border-radius: 8px;
+    transform: rotate(90deg);
+    position: absolute;
+    right: 36px;
+    top: 58px;
+  }
+
+  .ds-invest-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 8px;
+  }
+
+  .ds-invest-content {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .ds-invest-label {
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 16px;
+    color: #ababab;
+  }
+
+  .ds-invest-value {
+    font-weight: 700;
+    font-size: 14px;
+    line-height: 16px;
+    color: #262626;
+  }
+
+  .ds-account-balance-value {
+    font-weight: 700;
+    font-size: 14px;
+    line-height: 16px;
+    color: #262626;
+    text-align: right;
+  }
+
+  .ds-exchange-content {
+    display: flex;
+    align-items: center;
+    margin-top: 8px;
+    gap: 8px;
+  }
+
+  .ds-exchange-value {
+    font-weight: 300;
+    font-size: 12px;
+    line-height: 16px;
+    color: #5c6e75;
+  }
+
+  &.loading {
+    .ds-wallet-loading {
+      width: 130px;
+      height: 40px;
+    }
+
+    .ds-wallet-percentage-loading {
+      width: 26px;
+      height: 16px;
+      margin-top: 24px;
+    }
+
+    .ds-invest-loading {
+      width: 130px;
+      height: 32px;
+    }
+
+    .ds-account-balance-loading {
+      width: 130px;
+      height: 32px;
+    }
+  }
+}

@@ -1,0 +1,31 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`ProductNegotiation Should render tree of snapshot test in component 1`] = `
+<div
+  className="ProductNegotiation"
+  data-component="ProductNegotiation"
+>
+  <button
+    className="ButtonSecondary"
+    data-component="Button"
+    onClick={[Function]}
+  >
+    <p
+      data-component="Text"
+    >
+      Vender
+    </p>
+  </button>
+  <button
+    className="ButtonPrimary light br"
+    data-component="Button"
+    onClick={[Function]}
+  >
+    <p
+      data-component="Text"
+    >
+      Comprar
+    </p>
+  </button>
+</div>
+`;

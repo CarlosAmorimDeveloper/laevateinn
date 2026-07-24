@@ -1,0 +1,32 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`FinancialInformationItemWithOutImage Should render tree of snapshot test in component 1`] = `
+<div
+  className="FinancialInformationItemWithOutImage"
+  data-component="FinancialInformationItemWithOutImage"
+>
+  <div
+    className="ds-container"
+    data-component="Box"
+  >
+    <p
+      className="ds-title"
+      data-component="Text"
+    >
+      Faturamento
+    </p>
+    <p
+      className="ds-value"
+      data-component="Text"
+    >
+      R$ 80,4 Mi
+    </p>
+    <p
+      className="ds-label"
+      data-component="Text"
+    >
+      fev 2022
+    </p>
+  </div>
+</div>
+`;

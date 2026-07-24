@@ -1,0 +1,24 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`ButtonSuitability Should render tree of snapshot test in component 1`] = `
+<button
+  className="ButtonSuitability"
+  data-component="Button"
+>
+  <p
+    data-component="Text"
+  />
+  <svg
+    fill="none"
+    height={17}
+    viewBox="0 0 7 10"
+    width={16}
+    xmlns="http://www.w3.org/2000/svg"
+  >
+    <path
+      d="M5.86 4.527L2.087.76a.667.667 0 10-.947.94l3.3 3.333-3.3 3.3a.667.667 0 00.217 1.088.667.667 0 00.513 0 .667.667 0 00.217-.148L5.86 5.507a.667.667 0 000-.98z"
+      fill="#238662"
+    />
+  </svg>
+</button>
+`;

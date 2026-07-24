@@ -1,0 +1,33 @@
+.TariffText-Institutional {
+  overflow: hidden;
+
+  .ds-tariff-image {
+    display: none;
+  }
+
+  .ds-tariff-black-image {
+    display: flex;
+  }
+
+  @media (max-width: 1310px) {
+    .ds-tariff-image {
+      display: flex;
+      width: 327px;
+    }
+
+    .ds-tariff-black-image {
+      display: none;
+    }
+  }
+
+  @media (max-width: 375px) {
+    .ds-tariff-image {
+      display: flex;
+      width: 280px;
+    }
+
+    .ds-tariff-black-image {
+      display: none;
+    }
+  }
+}

@@ -1,0 +1,110 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`GeneralInformation Should render tree of snapshot test in component 1`] = `
+<div
+  className="GeneralInformation br"
+  data-component="GeneralInformation"
+>
+  <div
+    className="ds-favorite-wrapper"
+    data-component="Box"
+  >
+    <div
+      data-component="Box"
+      style={
+        {
+          "width": 20,
+        }
+      }
+    />
+    <div
+      className="ds-image-ticker-wrapper"
+      data-component="Box"
+    >
+      <div
+        className="ImageTicker"
+        data-component="ImageTicker"
+      >
+        <img
+          className="ds-image"
+          data-component="Image"
+          data-testid="image-ticker-on-error"
+          height={24}
+          onError={[Function]}
+          src="https://logodownload.org/wp-content/uploads/2019/10/alpargatas-logo.png"
+          width={24}
+        />
+      </div>
+    </div>
+    <svg
+      data-testid="general-information-heart-click"
+      fill="none"
+      height={20}
+      onClick={[Function]}
+      viewBox="0 0 18 17"
+      width={20}
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <path
+        d="M9.286 1.432A4.56 4.56 0 0112.682 0C15.668 0 18 2.414 18 5.85c0 2.045-1.023 3.764-2.864 5.6-.409.409-1.636 1.514-1.677 1.555-.164.164-.368.327-.573.532-.245.2-.532.45-.777.655-.573.491-1.186.941-1.8 1.391-.199.14-.39.29-.573.45-.085.05-.167.104-.245.164a.8.8 0 01-.941 0 2.414 2.414 0 00-.245-.164 25.475 25.475 0 01-.573-.45c-.614-.45-1.227-.941-1.8-1.391-.286-.245-.532-.45-.777-.655-.2-.164-.368-.368-.573-.532-.082-.041-1.309-1.145-1.718-1.555C.982 9.614 0 7.9 0 5.85 0 2.414 2.332 0 5.318 0a4.56 4.56 0 013.4 1.432c.104.085.198.18.282.286a1.89 1.89 0 01.286-.286zm.041 12.886c.573-.45 1.186-.9 1.718-1.35a5.95 5.95 0 00.736-.655c.187-.153.364-.317.532-.491.082-.082 1.309-1.186 1.677-1.555 1.555-1.555 2.373-2.9 2.373-4.418 0-2.536-1.636-4.214-3.682-4.214a3.223 3.223 0 00-2.25.941c-.201.198-.38.417-.532.655-.082.123-.123.245-.164.286a.83.83 0 01-1.514 0 3.176 3.176 0 00-.164-.286 4.13 4.13 0 00-.532-.655 3.055 3.055 0 00-2.209-.941c-2.045 0-3.682 1.677-3.682 4.214 0 1.514.818 2.864 2.373 4.459.368.368 1.6 1.473 1.677 1.555.168.174.345.338.532.491.245.2.491.409.736.655.532.45 1.145.9 1.718 1.35.123.082.2.164.327.245a1.1 1.1 0 01.327-.286h.003z"
+        fill="#000"
+      />
+    </svg>
+  </div>
+  <p
+    className="ds-name"
+    data-component="Text"
+  >
+    Alpargatas
+  </p>
+  <div
+    className="ds-ticker-wrapper"
+    data-component="Box"
+  >
+    <p
+      className="ds-ticker"
+      data-component="Text"
+    >
+      ALPA4
+    </p>
+  </div>
+  <p
+    className="ds-price"
+    data-component="Text"
+  >
+    R$ 62,35
+  </p>
+  <div
+    className="ds-variation-wrapper"
+    data-component="Box"
+  >
+    <div
+      className="TextPercentVariation hasLeftIcon"
+      data-component="TextPercentVariation"
+    >
+      <div
+        className="ds-percentage-container"
+        data-component="Box"
+      >
+        <div
+          className="ds-percent-variation-pointer-wrapper"
+          data-component="Box"
+        >
+          <img
+            data-component="Image"
+            height={16}
+            src="up.webp"
+            width={16}
+          />
+        </div>
+        <p
+          className="ds-percentage"
+          data-component="Text"
+        >
+          +0,41%
+        </p>
+      </div>
+    </div>
+  </div>
+</div>
+`;

@@ -1,0 +1,43 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`ActiveBannerItem Should render tree of snapshot test in component 1`] = `
+<div
+  className="ActiveBannerItem"
+  data-component="ActiveBannerItem"
+  data-testid="active-banner-item-loading"
+>
+  <div
+    data-component="Box"
+  >
+    <div
+      className="ds-highlight-icon-container"
+      data-component="Box"
+    >
+      <div
+        className="ImageTicker"
+        data-component="ImageTicker"
+      >
+        <img
+          className="ds-image"
+          data-component="Image"
+          data-testid="image-ticker-on-error"
+          onError={[Function]}
+          src="arrow_up.svg"
+        />
+      </div>
+    </div>
+    <p
+      className="ds-highlight-title"
+      data-component="Text"
+    >
+      title
+    </p>
+    <p
+      className="ds-tag-container br"
+      data-component="Text"
+    >
+      tag
+    </p>
+  </div>
+</div>
+`;

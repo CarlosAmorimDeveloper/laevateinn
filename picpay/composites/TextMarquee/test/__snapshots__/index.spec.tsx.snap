@@ -1,0 +1,10 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`TextMarquee Should render tree of snapshot test in component 1`] = `
+<p
+  className="TextMarquee"
+  data-component="TextMarquee"
+>
+  TextMarquee
+</p>
+`;

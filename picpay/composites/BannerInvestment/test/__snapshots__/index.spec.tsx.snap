@@ -1,0 +1,34 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`BannerInvestment Should render tree of snapshot test in component 1`] = `
+<div
+  className="BannerInvestment us"
+  data-component="BannerInvestment"
+  onClick={[Function]}
+>
+  <div
+    className="ds-labels"
+    data-component="Box"
+  >
+    <p
+      className="ds-title"
+      data-component="Text"
+    >
+      Vem investir na Bolsa Gringa!
+    </p>
+    <p
+      data-component="Text"
+    >
+      Compre ações de marcas internacionais.
+      <b>
+         Abra sua conta e aproveite!
+      </b>
+    </p>
+  </div>
+  <img
+    className="ds.icon"
+    data-component="Image"
+    src="come_invest_usd.svg"
+  />
+</div>
+`;

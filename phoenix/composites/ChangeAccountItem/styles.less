@@ -1,0 +1,103 @@
+@import "../../../src/global.less";
+
+.ChangeAccountItem-Phoenix {
+  border: 1px solid #c9dfd8;
+  border-radius: 16px;
+  padding: 16px 24px;
+  display: flex;
+  justify-content: space-between;
+
+  p {
+    margin: 0px;
+    font-weight: 500;
+    font-size: var(--font-size-note);
+    line-height: 20px;
+    color: var(--BASE_0);
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  .ds-change-account-logo-wrapper {
+    margin-top: 8px;
+  }
+
+  .ds-change-account-content {
+    display: flex;
+    overflow: hidden;
+  }
+
+  .ds-change-account-items-wrapper {
+    display: inline-flex;
+    flex-direction: column;
+    padding-left: 16px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .ds-change-account-bank-wrapper {
+    display: inline-flex;
+    align-items: center;
+    gap: 14px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .ds-change-account-container {
+    margin-top: 4px;
+    display: flex;
+    gap: 4px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .ds-change-account-agency-wrapper {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .ds-change-account-account-wrapper {
+    border-left-width: 2px;
+    border-left-style: solid;
+    border-left-color: #5c6e75;
+    padding-left: 4px;
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .ds-change-account-label {
+    color: #5c6e75;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    max-width: 224px;
+  }
+
+  .ds-change-account-edit {
+    color: #5c6e75;
+    font-size: --font-size-label;
+  }
+
+  &:not(&.loading) {
+
+    &.selected,
+    &:hover {
+      border-color: #00cb00;
+    }
+  }
+
+  &.loading {
+    .ds-change-account-skeleton-wrapper {
+      margin-top: 4px;
+    }
+
+    .ds-change-account-skeleton-container {
+      margin-top: 8px;
+    }
+  }
+}

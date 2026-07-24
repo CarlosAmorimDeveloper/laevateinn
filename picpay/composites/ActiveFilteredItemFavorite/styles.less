@@ -1,0 +1,99 @@
+@import "../../../src/picpay.less";
+
+.ActiveFilteredItemFavorite-Picpay {
+  border-radius: 12px;
+  padding: 16px 26px 16px 12px;
+  display: flex;
+  flex-direction: row;
+  min-height: 73px;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+  border: 1px solid transparent;
+  background-color: white;
+
+  &.bordered {
+    border: 1px solid var(--scale-200);
+  }
+
+  .ds-icon-container {
+    border-radius: 8px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .ds-query-part-container {
+    display: flex;
+    flex: 0.9;
+    max-width: 45%;
+  }
+
+  .ds-right-skeleton-wrapper {
+    margin-bottom: 4px;
+  }
+
+  .ds-right-editing-icon {
+    margin-left: 30px;
+    display: flex;
+    align-items: center;
+  }
+
+  .ds-favorite-icon {
+    display: flex;
+    align-items: center;
+  }
+
+  .ds-right-container {
+    flex-direction: column;
+    padding-right: 30px;
+    display: flex;
+    align-items: flex-end;
+  }
+
+  .ds-stack-card-value {
+    font-size: var(--font-size-body);
+    font-weight: 21px;
+    font-weight: 700;
+    margin-bottom: 8px;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    overflow: hidden;
+  }
+
+  .ds-left-stack-container {
+    margin-left: 16px;
+    display: flex;
+    flex-direction: column;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    overflow: hidden;
+
+    .ds-stack-card-title {
+      font-size: var(--font-size-body);
+      font-weight: 600;
+      max-width: 100%;
+      color: var(--color-dark);
+      text-overflow: ellipsis;
+      overflow: hidden;
+      margin-bottom: 4px;
+    }
+
+    .ds-tag-container-favorite {
+      border-radius: 4px;
+      padding: 4px;
+      max-width: min-content;
+      font-size: var(--font-size-note);
+
+      &.br {
+        background-color: var(--success-50);
+        color: var(--primary-500);
+      }
+
+      &.us {
+        background-color: var(--solid-50);
+        color: var(--solid-500);
+      }
+    }
+  }
+}

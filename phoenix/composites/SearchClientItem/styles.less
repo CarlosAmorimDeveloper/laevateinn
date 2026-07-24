@@ -1,0 +1,129 @@
+@import "../../../src/global.less";
+
+.SearchClientItem-Phoenix {
+  display: flex;
+  justify-content: space-between;
+  border: 1px solid rgba(48, 49, 51, 0.1);
+  border-radius: 16px;
+  padding: 16px 16px 16px 16px;
+
+  &:hover {
+    border: 1px solid #00cb00;
+    border-radius: 16px;
+  }
+
+  .ds-title-bold {
+    font-size: var(--font-size-body);
+    line-height: 20px;
+    font-weight: 500;
+    color: var(--BASE_0);
+    max-width: 183px;
+    min-width: 80px;
+    text-overflow: ellipsis;
+    overflow: hidden;
+    white-space: nowrap;
+  }
+
+  .ds-title-regular {
+    font-size: var(--font-size-body);
+    line-height: 20px;
+    font-weight: 400;
+    color: var(--BASE_0);
+    text-overflow: ellipsis;
+    overflow: hidden;
+    white-space: nowrap;
+    max-width: 183px;
+    min-width: 80px;
+  }
+
+  .ds-label-regular {
+    font-size: var(--font-size-note);
+    line-height: 16px;
+    font-weight: 400;
+    color: #4e4e4e;
+    text-overflow: ellipsis;
+    overflow: hidden;
+    white-space: nowrap;
+    max-width: 183px;
+    min-width: 80px;
+  }
+
+  .ds-box-name {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    min-width: 183px;
+  }
+
+  .ds-box-doc {
+    display: flex;
+    flex: 1;
+    min-width: 123px;
+  }
+
+  .ds-box-data-year {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    min-width: 130px;
+  }
+
+  .ds-box-account-bra-usd {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    min-width: 110px;
+  }
+
+  .ds-box-flag {
+    display: flex;
+  }
+
+  .ds-icon-flag {
+    height: 16px;
+    width: 16px;
+    margin-right: 2px;
+  }
+
+  .ds-box-note {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    min-width: 87px;
+  }
+
+  .ds-box-bank-origin {
+    display: flex;
+    flex: 1;
+    min-width: 80px;
+  }
+
+  .ds-box-tag-status {
+    display: flex;
+    flex: 1;
+    align-items: center;
+  }
+
+  .ds-box-option {
+    display: flex;
+    flex: 1;
+    justify-content: flex-end;
+    margin-left: 8px;
+  }
+
+  .ds-icon-option {
+    height: 24px;
+    width: 24px;
+  }
+
+  .ds-skeleton-container {
+    display: flex;
+    flex: 1;
+  }
+
+  .ds-skeleton {
+    width: 120px;
+    height: 30px;
+    border-radius: 8px;
+  }
+}

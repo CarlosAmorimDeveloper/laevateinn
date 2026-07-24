@@ -1,0 +1,67 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`AccountMenuItem Should render tree of snapshot test in component 1`] = `
+<div
+  className="AccountMenuItem"
+  data-component="AccountMenuItem"
+>
+  <div
+    className="ds-section-left"
+    data-component="Box"
+  >
+    <div
+      className="ds-icon-left"
+      data-component="Box"
+    >
+      <svg
+        fill="none"
+        height={20}
+        viewBox="0 0 25 24"
+        width={20}
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <path
+          clipRule="evenodd"
+          d="M7.5 2a1 1 0 011 1v1h1a1 1 0 010 2H7a.5.5 0 000 1h1a2.5 2.5 0 01.5 4.95V13a1 1 0 11-2 0v-1h-1a1 1 0 110-2H8a.5.5 0 000-1H7a2.5 2.5 0 01-.5-4.95V3a1 1 0 011-1zm9.365 9.64c-.223 0-.443.022-.658.065h-.003l-4.405.883c-1.19.238-1.979 1.26-2.013 2.527l-7.306.053.008 2.461c.004 1.035.607 2.183 1.766 2.445l6.771 1.535a8 8 0 003.461.017l6.45-1.396a2 2 0 001.576-1.964l-.018-3.926a1 1 0 00-.62-.921l-3.715-1.521-.002-.001a3.38 3.38 0 00-1.292-.258zm-.27 2.027a1.378 1.378 0 01.798.08h.005l2.481 1.017a1 1 0 01.621.92l.009 1.781a1 1 0 01-.789.982l-5.224 1.13a8 8 0 01-3.46-.017l-6.34-1.437c-.004-.001-.044-.016-.096-.094a.75.75 0 01-.112-.407l-.001-.468 6.31-.047a1 1 0 00.992-1.005l-.005-.894c0-.249.069-.404.136-.492a.441.441 0 01.272-.167l4.403-.882z"
+          fill="#238662"
+          fillRule="evenodd"
+        />
+      </svg>
+    </div>
+    <div
+      className="ds-texts"
+      data-component="Box"
+    >
+      <p
+        className="ds-title"
+        data-component="Text"
+      >
+        Perfil de investidor
+      </p>
+      <p
+        className="ds-description"
+        data-component="Text"
+        style={
+          {
+            "color": "#11C76F",
+          }
+        }
+      >
+        Arrojado
+      </p>
+    </div>
+  </div>
+  <svg
+    fill="none"
+    height={13}
+    viewBox="0 0 7 10"
+    width={8}
+    xmlns="http://www.w3.org/2000/svg"
+  >
+    <path
+      d="M5.86 4.527L2.087.76a.667.667 0 10-.947.94l3.3 3.333-3.3 3.3a.667.667 0 00.217 1.088.667.667 0 00.513 0 .667.667 0 00.217-.148L5.86 5.507a.667.667 0 000-.98z"
+      fill="#717171"
+    />
+  </svg>
+</div>
+`;

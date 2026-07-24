@@ -1,0 +1,82 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`GeneralInformation Should render tree of snapshot test in component 1`] = `
+<div
+  className="GeneralInformationFixedIncome-Picpay"
+  data-component="GeneralInformationFixedIncome"
+>
+  <div
+    className="ds-icon-wrapper"
+    data-component="Box"
+  >
+    <svg
+      fill="none"
+      height={20}
+      onClick={[Function]}
+      viewBox="0 0 14 14"
+      width={20}
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <path
+        d="M6.527 9.194a1.052 1.052 0 00-.08.1.506.506 0 00-.06.12.427.427 0 00-.04.12.907.907 0 000 .133.56.56 0 00.053.253.6.6 0 00.36.36.628.628 0 00.507 0 .6.6 0 00.36-.36.667.667 0 00.04-.253.667.667 0 00-1.14-.473zM7 .334a6.667 6.667 0 100 13.333A6.667 6.667 0 007 .333zm0 12A5.334 5.334 0 117 1.666a5.334 5.334 0 010 10.668zm0-8.667a2 2 0 00-1.733 1 .667.667 0 101.153.667.667.667 0 011.051-.139A.667.667 0 017 6.333.667.667 0 006.333 7v.667a.667.667 0 101.334 0v-.12A2 2 0 007 3.667z"
+        fill="#333333"
+      />
+    </svg>
+    <svg
+      data-testid="general-information-fixed-income-click"
+      fill="none"
+      height={20}
+      onClick={[Function]}
+      viewBox="0 0 18 17"
+      width={20}
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <path
+        d="M9.286 1.432A4.56 4.56 0 0112.682 0C15.668 0 18 2.414 18 5.85c0 2.045-1.023 3.764-2.864 5.6-.409.409-1.636 1.514-1.677 1.555-.164.164-.368.327-.573.532-.245.2-.532.45-.777.655-.573.491-1.186.941-1.8 1.391-.199.14-.39.29-.573.45-.085.05-.167.104-.245.164a.8.8 0 01-.941 0 2.414 2.414 0 00-.245-.164 25.475 25.475 0 01-.573-.45c-.614-.45-1.227-.941-1.8-1.391-.286-.245-.532-.45-.777-.655-.2-.164-.368-.368-.573-.532-.082-.041-1.309-1.145-1.718-1.555C.982 9.614 0 7.9 0 5.85 0 2.414 2.332 0 5.318 0a4.56 4.56 0 013.4 1.432c.104.085.198.18.282.286a1.89 1.89 0 01.286-.286zm.041 12.886c.573-.45 1.186-.9 1.718-1.35a5.95 5.95 0 00.736-.655c.187-.153.364-.317.532-.491.082-.082 1.309-1.186 1.677-1.555 1.555-1.555 2.373-2.9 2.373-4.418 0-2.536-1.636-4.214-3.682-4.214a3.223 3.223 0 00-2.25.941c-.201.198-.38.417-.532.655-.082.123-.123.245-.164.286a.83.83 0 01-1.514 0 3.176 3.176 0 00-.164-.286 4.13 4.13 0 00-.532-.655 3.055 3.055 0 00-2.209-.941c-2.045 0-3.682 1.677-3.682 4.214 0 1.514.818 2.864 2.373 4.459.368.368 1.6 1.473 1.677 1.555.168.174.345.338.532.491.245.2.491.409.736.655.532.45 1.145.9 1.718 1.35.123.082.2.164.327.245a1.1 1.1 0 01.327-.286h.003z"
+        fill="#000"
+      />
+    </svg>
+  </div>
+  <div
+    className="ds-income-fixed-wrapper"
+    data-component="Box"
+  >
+    <div
+      className="ImageTicker-Picpay ds-image"
+      data-component="ImageTicker"
+    >
+      <img
+        className="ds-image"
+        data-component="Image"
+        data-testid="image-ticker-on-error"
+        onError={[Function]}
+        src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQn92d2BEK-dbd5yy2LkGr5Co6TDWcOar-TyS_LQslnqVGkTdUzvuGVvLbF1qOMmDZnsKc&usqp=CAU"
+      />
+    </div>
+    <p
+      className="ds-price-title"
+      data-component="Text"
+    >
+      LCA Banco Original
+    </p>
+    <p
+      className="ds-fixed-income-percentage"
+      data-component="Text"
+    >
+      IPCA + 1395%
+    </p>
+    <p
+      className="ds-description"
+      data-component="Text"
+    >
+      Mínimo pra investir
+    </p>
+    <p
+      className="ds-price"
+      data-component="Text"
+    >
+      R$ 2.16509
+    </p>
+  </div>
+</div>
+`;

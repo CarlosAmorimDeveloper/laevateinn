@@ -1,0 +1,14 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`ActivityIndicator Should render tree of snapshot test in component 1`] = `
+<span
+  className="ActivityIndicator"
+  data-component="ActivityIndicator"
+  style={
+    {
+      "borderBottomColor": "transparent",
+      "borderColor": "#00cb00",
+    }
+  }
+/>
+`;

@@ -1,0 +1,1 @@
+export { GeneralInformationFixedIncome } from "./GeneralInformationFixedIncome";

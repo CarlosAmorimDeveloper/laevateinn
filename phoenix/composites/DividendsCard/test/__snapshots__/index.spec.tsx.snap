@@ -1,0 +1,160 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`DividendsCard Should render tree of snapshot test in component 1`] = `
+<div
+  className="DividendsCard"
+  data-component="DividendsCard"
+>
+  <div
+    className="ds-header"
+    data-component="Box"
+  >
+    <p
+      className="ds-title"
+      data-component="Text"
+    >
+      Próximos pagamentos
+    </p>
+    <a
+      className="Link"
+      data-testid="dividends-card-information-click"
+      href="://"
+      onClick={[Function]}
+    >
+      <svg
+        className="ds-icon-info"
+        fill="none"
+        height={16}
+        viewBox="0 0 32 32"
+        width={16}
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <circle
+          cx={16}
+          cy={16}
+          r={7.5}
+          stroke="#000000"
+        />
+        <path
+          d="M19.483 18.062v1.26c-.138.044-.28.075-.424.093-.214.034-.43.05-.647.05a3.856 3.856 0 01-1.897-.426 2.923 2.923 0 01-1.16-1.153 10.14 10.14 0 01-1.294 1.505h-1.86c.721-.795 1.248-1.385 1.58-1.77.276-.313.534-.64.773-.978.17-.235.303-.491.397-.76v-1.378h1.585v1.64c-.041.543.15 1.077.53 1.491.204.18.446.317.71.405.265.087.547.123.827.104.296 0 .59-.027.88-.083zM14.82 13.62a.836.836 0 01-.254-.307.77.77 0 01-.075-.379.772.772 0 01.074-.38.838.838 0 01.255-.31c.268-.175.594-.26.922-.241.33-.019.655.066.926.24.112.08.2.186.259.306.058.12.084.252.076.383a.76.76 0 01-.076.382.828.828 0 01-.26.307c-.278.156-.598.239-.924.239-.326 0-.646-.083-.924-.24z"
+          fill="#000000"
+        />
+      </svg>
+    </a>
+  </div>
+  <div
+    className="ds-box-description"
+    data-component="Box"
+  >
+    <p
+      className="ds-label"
+      data-component="Text"
+    >
+      Até agora você já recebeu=
+    </p>
+    <div
+      className="ds-box-value"
+      data-component="Box"
+    >
+      <svg
+        className="ds-icon-currency"
+        fill="none"
+        height={16}
+        viewBox="0 0 34 34"
+        width={16}
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <path
+          d="M14.848 5.46c.883-1.779 3.42-1.779 4.304 0l.113.228A3.402 3.402 0 0023.398 7.4l.24-.081c1.883-.634 3.677 1.16 3.043 3.043l.474.16-.474-.16-.08.24a3.402 3.402 0 001.711 4.133l.228.113c1.779.883 1.779 3.42 0 4.304l-.228.113a3.402 3.402 0 00-1.712 4.133l.081.24c.634 1.883-1.16 3.677-3.043 3.043l-.24-.08a3.402 3.402 0 00-4.133 1.711l-.113.228c-.883 1.779-3.42 1.779-4.304 0l-.113-.228a3.402 3.402 0 00-4.133-1.712l-.24.081.16.474-.16-.474c-1.883.634-3.677-1.16-3.043-3.043l.08-.24a3.402 3.402 0 00-1.711-4.133l-.228-.113c-1.779-.883-1.779-3.42 0-4.304l.228-.113A3.402 3.402 0 007.4 10.602l-.081-.24c-.634-1.883 1.16-3.677 3.043-3.043l.24.08a3.402 3.402 0 004.133-1.711l.113-.228z"
+          stroke="#000000"
+        />
+        <path
+          d="M11.21 21v-3.192h1.525c1.044 0 1.488.36 1.62 1.332l.252 1.86h1.944l-.348-2.016c-.216-1.248-.9-1.728-1.932-1.824 1.032-.18 2.136-.84 2.136-2.34 0-1.332-1.068-2.22-2.868-2.22H9.387V21h1.824zm0-6.888h1.98c.757 0 1.32.348 1.32 1.104 0 .768-.563 1.116-1.32 1.116h-1.98v-2.22zm10.256 8.076v-1.02c1.824-.18 2.652-1.296 2.652-2.58 0-1.572-1.152-2.256-2.34-2.532l-.312-.072V13.92c.6.192.948.708 1.128 1.284l1.44-.576c-.288-.984-1.056-1.968-2.568-2.184v-1.032h-1.092v1.02c-1.644.18-2.508 1.284-2.508 2.484 0 1.584.924 2.256 2.256 2.508l.252.048v2.232c-.828-.228-1.248-.96-1.38-1.656l-1.512.576c.288 1.224 1.2 2.34 2.892 2.532v1.032h1.092zm-1.092-6.408c-.54-.144-.852-.42-.852-.96 0-.384.24-.804.852-.948v1.908zm1.092 3.948v-2.064c.612.144.984.492.984 1.008 0 .504-.3.924-.984 1.056z"
+          fill="#000000"
+        />
+      </svg>
+      <p
+        className="ds-value"
+        data-component="Text"
+      >
+        1.549,16
+      </p>
+    </div>
+  </div>
+  <div
+    className="ds-box-data"
+    data-component="Box"
+  >
+    <p
+      className="ds-label-data"
+      data-component="Text"
+    >
+      Datas previstas
+    </p>
+  </div>
+  <div
+    className="ds-footer-data"
+    data-component="Box"
+  >
+    <p
+      className="ds-ticker-date"
+      data-component="Text"
+    >
+      22/02/22
+    </p>
+    <p
+      className="ds-ticker-name"
+      data-component="Text"
+    >
+      R$ 36,04
+    </p>
+  </div>
+  <div
+    className="ds-footer-data"
+    data-component="Box"
+  >
+    <p
+      className="ds-ticker-date"
+      data-component="Text"
+    >
+      15/06/22
+    </p>
+    <p
+      className="ds-ticker-name"
+      data-component="Text"
+    >
+      R$ 28,98
+    </p>
+  </div>
+  <div
+    className="ds-footer-data"
+    data-component="Box"
+  >
+    <p
+      className="ds-ticker-date"
+      data-component="Text"
+    >
+      09/08/22
+    </p>
+    <p
+      className="ds-ticker-name"
+      data-component="Text"
+    >
+      R$ 14,53
+    </p>
+  </div>
+  <a
+    className="Link"
+    data-testid="dividends-card-see-more-click"
+    href="://"
+    onClick={[Function]}
+  >
+    <p
+      className="ds-title-right"
+      data-component="Text"
+    >
+      Ver mais
+    </p>
+  </a>
+</div>
+`;

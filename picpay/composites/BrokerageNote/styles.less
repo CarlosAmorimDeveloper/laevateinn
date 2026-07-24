@@ -1,0 +1,64 @@
+@import "../../../src/picpay.less";
+
+.BrokerageNote-Picpay {
+  display: flex;
+  flex: 1;
+  padding: 16px 8px 16px 8px;
+  border-bottom-width: 1px;
+  border-bottom-style: solid;
+  border-bottom-color: var(--scale-50);
+
+  &.loading {
+    border: none;
+
+    .ds-skeleton {
+      width: 100%;
+      height: 50px;
+      border-radius: 8px;
+    }
+  }
+
+  .ds-container {
+    display: flex;
+    flex: 1;
+    padding-top: 8px;
+    padding-bottom: 8px;
+    width: 100%;
+  }
+
+  .ds-box-description {
+    display: flex;
+    flex: 1;
+    align-self: center;
+    margin-right: 25px;
+  }
+
+  .ds-description-date {
+    font-size: var(--font-size-label);
+    line-height: 16px;
+    font-weight: 400;
+    max-width: 20%;
+  }
+
+  .ds-separator {
+    display: flex;
+    flex: 1;
+    margin-right: 25px;
+  }
+
+  .ds-box-color {
+    background-color: var(--scale-50);
+    padding: 6px 12px 6px 12px;
+    border-radius: 4px;
+  }
+
+  .ds-icon {
+    width: 16px;
+    height: 16px;
+  }
+
+  p {
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+}

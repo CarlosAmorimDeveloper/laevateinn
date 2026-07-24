@@ -1,0 +1,149 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`ConversionOfValues Should render tree of snapshot test in component 1`] = `
+<a
+  className="Link ConversionOfValues"
+  data-component="ConversionOfValues"
+  href="https://www.google.com/"
+>
+  <div
+    className="ds-icon-flag"
+    data-component="Box"
+  >
+    <svg
+      fill="none"
+      height={20}
+      viewBox="0 0 24 24"
+      width={20}
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <path
+        d="M10.838 7.83a2 2 0 012.325 0l3.558 2.543a2 2 0 010 3.255l-3.559 2.542a2 2 0 01-2.325 0l-3.559-2.543a2 2 0 010-3.255l3.56-2.542z"
+        stroke="#000"
+        strokeWidth={2}
+      />
+      <circle
+        cx={12}
+        cy={12}
+        fill="#000"
+        r={1.25}
+        stroke="#000"
+        strokeWidth={1.5}
+      />
+      <rect
+        height={16}
+        rx={2}
+        stroke="#000"
+        strokeWidth={2}
+        width={22}
+        x={1}
+        y={4}
+      />
+    </svg>
+  </div>
+  <div
+    className="ds-container"
+    data-component="Box"
+  >
+    <p
+      className="ds-label"
+      data-component="Text"
+    >
+      BRL
+    </p>
+    <p
+      className="ds-value"
+      data-component="Text"
+    >
+      Real
+    </p>
+  </div>
+  <div
+    className="ds-icon-arrow"
+    data-component="Box"
+  >
+    <svg
+      fill="none"
+      height={20}
+      viewBox="0 0 24 24"
+      width={20}
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <path
+        d="M10.838 7.83a2 2 0 012.325 0l3.558 2.543a2 2 0 010 3.255l-3.559 2.542a2 2 0 01-2.325 0l-3.559-2.543a2 2 0 010-3.255l3.56-2.542z"
+        stroke="#000"
+        strokeWidth={2}
+      />
+      <circle
+        cx={12}
+        cy={12}
+        fill="#000"
+        r={1.25}
+        stroke="#000"
+        strokeWidth={1.5}
+      />
+      <rect
+        height={16}
+        rx={2}
+        stroke="#000"
+        strokeWidth={2}
+        width={22}
+        x={1}
+        y={4}
+      />
+    </svg>
+  </div>
+  <div
+    className="ds-icon-flag"
+    data-component="Box"
+  >
+    <svg
+      fill="none"
+      height={20}
+      viewBox="0 0 24 24"
+      width={20}
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <path
+        d="M10.838 7.83a2 2 0 012.325 0l3.558 2.543a2 2 0 010 3.255l-3.559 2.542a2 2 0 01-2.325 0l-3.559-2.543a2 2 0 010-3.255l3.56-2.542z"
+        stroke="#000"
+        strokeWidth={2}
+      />
+      <circle
+        cx={12}
+        cy={12}
+        fill="#000"
+        r={1.25}
+        stroke="#000"
+        strokeWidth={1.5}
+      />
+      <rect
+        height={16}
+        rx={2}
+        stroke="#000"
+        strokeWidth={2}
+        width={22}
+        x={1}
+        y={4}
+      />
+    </svg>
+  </div>
+  <div
+    className="ds-container"
+    data-component="Box"
+  >
+    <p
+      className="ds-label"
+      data-component="Text"
+    >
+      USD
+    </p>
+    <p
+      className="ds-value"
+      data-component="Text"
+    >
+      Dólar
+    </p>
+  </div>
+</a>
+`;

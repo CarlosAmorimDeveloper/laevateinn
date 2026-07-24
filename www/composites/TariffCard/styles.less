@@ -1,0 +1,129 @@
+@import "../../../src/global.less";
+
+.TariffCard-Institutional {
+  display: flex;
+  flex: 1;
+  position: relative;
+
+  .ds-section {
+    width: 50%;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    flex-direction: column;
+    border: 1px solid #e4e4e4;
+    border-right: none;
+    border-radius: 16px 0px 0px 16px;
+    padding: 20px;
+
+    p {
+      font-size: var(--font-size-small);
+      line-height: 24px;
+      font-weight: 600;
+      word-wrap: break-word;
+      text-align: start;
+      color: var(--BASE_0);
+      margin: 20px;
+    }
+  }
+
+  .color {
+    background-color: #00cb00;
+    border: 1px solid #00cb00;
+    border-radius: 0px 16px 16px 0px;
+
+    p {
+      text-align: center;
+      font-size: 3.1rem;
+      line-height: 48px;
+      font-weight: 700;
+      margin: 0px;
+    }
+  }
+
+  img {
+    position: absolute;
+    left: 42%;
+    bottom: -27%;
+    top: initial;
+  }
+
+  @media (min-width: 1400px) {
+    img {
+      position: absolute;
+      left: 45%;
+      bottom: -27%;
+      top: initial;
+    }
+  }
+
+  @media (max-width: 1000px) {
+    img {
+      position: absolute;
+      left: 37%;
+      bottom: -27%;
+      top: initial;
+    }
+  }
+
+  @media (max-width: 600px) {
+    display: block;
+
+    .ds-section {
+      border: 1px solid #e4e4e4;
+      border-bottom: none;
+      border-radius: 16px 16px 0px 0px;
+      padding: 16px 0px;
+      width: 100%;
+
+      p {
+        font-size: var(--font-size-title-sm);
+        line-height: 29px;
+        font-weight: 700;
+        margin: 16px;
+      }
+    }
+
+    .color {
+      border-radius: 0px 0px 16px 16px;
+
+      p {
+        font-size: var(--font-size-title-md);
+        line-height: 43px;
+        font-weight: 600;
+      }
+    }
+
+    img {
+      left: 0;
+      bottom: -19%;
+      top: initial;
+    }
+  }
+
+  @media (max-width: 560px) {
+    img {
+      left: 0%;
+      bottom: -16%;
+      top: initial;
+    }
+  }
+
+  @media (max-width: 490px) {
+    img {
+      left: 0%;
+      bottom: -15%;
+      top: initial;
+      width: 45%;
+    }
+  }
+
+  @media (max-width: 413px) {
+    img {
+      left: 0%;
+      bottom: -10%;
+      top: initial;
+      width: 45%;
+    }
+  }
+}

@@ -1,0 +1,115 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`ChangeAccountItem Should render tree of snapshot test in component 1`] = `
+<div
+  className="ChangeAccountItem"
+  data-component="ChangeAccountItem"
+>
+  <div
+    className="ds-change-account-content"
+    data-component="Box"
+  >
+    <div
+      className="ds-change-account-logo-wrapper"
+      data-component="Box"
+    >
+      <div
+        className="ImageTicker"
+        data-component="ImageTicker"
+        style={
+          {
+            "height": 32,
+            "width": 32,
+          }
+        }
+      >
+        <img
+          className="ds-image"
+          data-component="Image"
+          height={32}
+          onError={[Function]}
+          src="http://"
+          width={32}
+        />
+      </div>
+    </div>
+    <div
+      className="ds-change-account-items-wrapper"
+      data-component="Box"
+    >
+      <div
+        className="ds-change-account-bank-wrapper"
+        data-component="Box"
+      >
+        <p
+          data-component="Text"
+        >
+          Banco Original
+        </p>
+        <svg
+          fill="none"
+          height={12}
+          viewBox="0 0 16 15"
+          width={12}
+          xmlns="http://www.w3.org/2000/svg"
+        >
+          <path
+            d="M7.512 1.491c.116-.521.86-.521.976 0l.707 3.175a1.5 1.5 0 001.607 1.167l3.237-.308c.532-.051.762.656.302.928l-2.8 1.653a1.5 1.5 0 00-.614 1.889l1.293 2.984c.213.49-.389.927-.79.573L8.994 11.4a1.5 1.5 0 00-1.986 0L4.57 13.552c-.4.354-1.002-.083-.79-.573l1.295-2.984a1.5 1.5 0 00-.614-1.889l-2.8-1.653c-.461-.272-.231-.98.3-.928l3.239.308a1.5 1.5 0 001.606-1.167l.707-3.175z"
+            fill="#fff"
+            stroke="green"
+          />
+        </svg>
+      </div>
+      <div
+        className="ds-change-account-container"
+        data-component="Box"
+      >
+        <div
+          className="ds-change-account-agency-wrapper"
+          data-component="Box"
+        >
+          <p
+            className="ds-change-account-label"
+            data-component="Text"
+          >
+            Agência
+          </p>
+          <p
+            data-component="Text"
+          >
+            0001
+          </p>
+        </div>
+        <div
+          className="ds-change-account-account-wrapper"
+          data-component="Box"
+        >
+          <p
+            className="ds-change-account-label"
+            data-component="Text"
+          >
+            Conta
+          </p>
+          <p
+            data-component="Text"
+          >
+            12345-6
+          </p>
+        </div>
+      </div>
+      <p
+        data-component="Text"
+      >
+        Natasha Romanova
+      </p>
+    </div>
+  </div>
+  <p
+    className="ds-change-account-edit"
+    data-component="Text"
+    onClick={[Function]}
+  >
+    editar
+  </p>
+</div>
+`;

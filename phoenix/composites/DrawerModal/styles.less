@@ -1,0 +1,80 @@
+@import "../../../src/global.less";
+
+@keyframes opacityModalOpen {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes opacityModalClose {
+  from {
+    opacity: 1;
+  }
+
+  to {
+    opacity: 0;
+  }
+}
+
+@keyframes scaleLeft {
+  0% {
+    transform: translateX(1000px);
+    opacity: 0;
+  }
+
+  100% {
+    transform: translateX(0px);
+    opacity: 1;
+  }
+}
+
+@keyframes scaleRight {
+  0% {
+    transform: translateX(0px);
+    opacity: 1;
+  }
+
+  100% {
+    transform: translateX(1000px);
+    opacity: 0;
+  }
+}
+
+.DrawerModal-Phoenix {
+  position: absolute;
+  top: 0px;
+  right: 0px;
+  bottom: 0px;
+  background-color: var(--BASE_100);
+  border-top-left-radius: 16px;
+  border-bottom-left-radius: 16px;
+  padding: 24px;
+  min-width: 312px;
+
+  animation-duration: 2s;
+  animation-delay: 2s;
+  animation: scaleLeft 1s forwards;
+
+  &.close {
+    animation: scaleRight 1s forwards;
+  }
+}
+
+.Overlay-Phoenix {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.7);
+  animation-name: opacityModalOpen;
+  animation-duration: 0.5s;
+
+  &.close {
+    animation-name: opacityModalClose;
+  }
+}

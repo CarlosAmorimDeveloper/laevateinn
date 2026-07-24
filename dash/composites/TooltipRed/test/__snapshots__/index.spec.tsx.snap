@@ -1,0 +1,28 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`TooltipRed Should render tree of snapshot test in component 1`] = `
+<div
+  className="TooltipRed"
+  data-component="Box"
+  onMouseEnter={[Function]}
+  onMouseLeave={[Function]}
+>
+  <div
+    className="ds-tooltip-wrapper"
+    data-component="Box"
+  >
+    <svg
+      fill="none"
+      height={16}
+      viewBox="0 0 16 16"
+      width={16}
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <path
+        d="M7.2 5.6h1.6V4H7.2M8 14.4A6.408 6.408 0 011.6 8c0-3.528 2.872-6.4 6.4-6.4 3.528 0 6.4 2.872 6.4 6.4 0 3.528-2.872 6.4-6.4 6.4zM8 0a8 8 0 100 16A8 8 0 008 0zm-.8 12h1.6V7.2H7.2V12z"
+        fill="#ff4429"
+      />
+    </svg>
+  </div>
+</div>
+`;

@@ -1,0 +1,65 @@
+@import "../../../src/global.less";
+
+.BalanceWithdrawItem-Phoenix {
+  min-width: 196px;
+  display: inline-flex;
+  flex-direction: column;
+
+  .ds-balance-withdraw-title-wrapper {
+    display: flex;
+    align-items: center;
+  }
+
+  .ds-balance-withdraw-title {
+    font-weight: 700;
+    font-size: 12px;
+    line-height: 16px;
+    color: #5c6e75;
+    margin-right: 4px;
+  }
+
+  .ds-balance-withdraw-value-wrapper {
+    min-height: 36px;
+    display: flex;
+    align-items: center;
+  }
+
+  .ds-balance-withdraw-value-sensitive {
+    margin-left: 12px;
+  }
+
+  .ds-balance-withdraw-value {
+    font-weight: 700;
+    font-size: 28px;
+    line-height: 36px;
+    color: var(--BASE_0);
+    margin-left: 8px;
+  }
+
+  &.isNegative {
+    .ds-balance-withdraw-value {
+      color: #8a1b08;
+    }
+  }
+
+  &.isPositive {
+    .ds-balance-withdraw-value {
+      color: #007800;
+    }
+  }
+
+  &.loading {
+    padding: 0px;
+    border: none;
+    background: transparent;
+    box-shadow: none;
+    backdrop-filter: none;
+    border-radius: 16px;
+
+    .ds-balance-withdraw-skeleton {
+      width: 196px;
+      height: 72px;
+      border-radius: 16px;
+    }
+  }
+}

@@ -1,0 +1,68 @@
+@import "../../../src/picpay.less";
+
+.TextProfitability-Picpay {
+  display: flex;
+  flex-direction: column;
+
+  .ds-sub-title {
+    font-size: var(--font-size-label);
+    color: var(--scale-900);
+  }
+
+  .ds-value {
+    font-size: var(--font-size-body);
+    font-weight: 600;
+    color: var(--scale-900);
+  }
+
+  .ds-sensitive-info-box {
+    width: 70px;
+    height: 20px;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+  }
+
+  .ds-value-container {
+    margin-left: 12px;
+  }
+
+  .ds-value {
+    display: flex;
+    align-items: center;
+
+    .ds-profitability-value {
+      font-size: var(--font-size-body);
+      font-weight: 600;
+    }
+
+    color: var(--critical-500);
+
+    .ds-icon-content {
+      margin-left: 8px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      width: 16px;
+      height: 16px;
+      background-color: var(--critical-50);
+      padding: 6px 4px;
+      border-radius: 100px;
+    }
+  }
+
+  &.up {
+    .ds-value {
+      color: var(--primary-500);
+    }
+
+    .ds-icon-content {
+      background-color: var(--success-50);
+    }
+  }
+
+  .ds-sensitive-info {
+    height: 12px;
+    width: 100px;
+  }
+}

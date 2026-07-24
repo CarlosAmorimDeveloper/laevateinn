@@ -1,0 +1,15 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`CardShadow Should render tree of snapshot test in component 1`] = `
+<div
+  className="CardShadow"
+  data-component="CardShadow"
+  style={
+    {
+      "boxShadow": undefined,
+      "height": undefined,
+      "width": undefined,
+    }
+  }
+/>
+`;

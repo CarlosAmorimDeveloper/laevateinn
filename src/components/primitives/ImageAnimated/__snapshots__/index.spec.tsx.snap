@@ -1,0 +1,9 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`ImageAnimated Should render tree of snapshot test in component 1`] = `
+<img
+  data-component="ImageAnimated"
+  src="https://create-react-app.dev/img/logo.svg"
+  style={{}}
+/>
+`;

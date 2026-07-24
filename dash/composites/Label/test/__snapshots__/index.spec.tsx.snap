@@ -1,0 +1,26 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Label Should render tree of snapshot test in component 1`] = `
+<div
+  className="Label"
+  data-component="Label"
+>
+  <p
+    className="ds-title"
+    data-component="Text"
+  >
+    Juliana Almeida Santos
+  </p>
+  <p
+    className="ds-description"
+    data-component="Text"
+    style={
+      {
+        "fontSize": "1.05rem",
+      }
+    }
+  >
+    Não definido
+  </p>
+</div>
+`;

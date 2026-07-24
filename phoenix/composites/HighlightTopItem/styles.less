@@ -1,0 +1,42 @@
+@import "../../../src/global.less";
+
+.HighlightTopItem-Phoenix {
+  border: 1px solid #e0edf2;
+  display: inline-flex;
+  border-radius: 16px;
+  position: relative;
+  flex-direction: column;
+
+  .ds-highlight-top-image {
+    border-radius: 0px;
+    border-top-left-radius: 16px;
+    border-top-right-radius: 16px;
+
+    .ds-image {
+      border-radius: 0px;
+      border-top-left-radius: 15.3px;
+      border-top-right-radius: 15.3px;
+    }
+  }
+
+  .ds-highlight-upside-icon {
+    position: absolute;
+    left: 8px;
+    top: -8px;
+  }
+
+  &.loading {
+    .ds-highlight-top-skeleton-wrapper {
+      display: flex;
+      height: 176px;
+    }
+
+    .ds-highlight-top-skeleton-image {
+      height: 176px;
+      width: 221px;
+      border-radius: 0px;
+      border-top-left-radius: 16px;
+      border-top-right-radius: 16px;
+    }
+  }
+}

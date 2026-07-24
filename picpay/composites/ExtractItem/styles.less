@@ -1,0 +1,101 @@
+@import "../../../src/picpay.less";
+
+.ExtractItem-Picpay {
+  display: flex;
+  flex: 1;
+  max-width: 100%;
+
+  .ds-icon {
+    margin-right: 10px;
+    align-self: flex-start;
+  }
+
+  .ds-container {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+  }
+
+  .ds-header {
+    display: flex;
+    flex: 1;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .ds-title {
+    font-size: var(--font-size-body);
+    font-weight: 700;
+    line-height: 21px;
+    margin-bottom: 17px;
+    max-width: 70%;
+    color: var(--scale-900);
+  }
+
+  .ds-date {
+    font-size: var(--font-size-note);
+    font-weight: 400;
+    line-height: 17px;
+    margin-bottom: 19px;
+    max-width: 30%;
+    color: var(--scale-900);
+  }
+
+  .ds-footer {
+    display: flex;
+    flex: 1;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .ds-label {
+    max-width: 30%;
+    font-size: var(--font-size-note);
+    font-weight: 500;
+    line-height: 18px;
+    color: var(--color-black);
+  }
+
+  .ds-value {
+    font-size: var(--font-size-note);
+    font-weight: 700;
+    line-height: 18px;
+    max-width: 70%;
+
+    .ds-percentage {
+      max-width: 100%;
+    }
+  }
+
+  &.loading {
+    width: none;
+    flex-direction: row;
+
+    .ds-skeleton-icon {
+      height: 25px;
+      width: 25px;
+      border-radius: 25px;
+      margin-right: 10px;
+    }
+
+    .ds-skeleton-container {
+      display: flex;
+      flex: 1;
+      justify-content: space-between;
+      width: 80%;
+    }
+
+    .ds-skeleton-title {
+      height: 56px;
+      width: 200px;
+      margin-right: 5px;
+      border-radius: 8px;
+    }
+
+    .ds-skeleton-date {
+      height: 56px;
+      width: 100px;
+      border-radius: 8px;
+    }
+  }
+}

@@ -1,0 +1,8 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`BoxAnimated Should render tree of snapshot test in component 1`] = `
+<div
+  data-component="BoxAnimated"
+  style={{}}
+/>
+`;

@@ -1,0 +1,1 @@
+export { AboutCompanyDescription } from "./AboutCompanyDescription";

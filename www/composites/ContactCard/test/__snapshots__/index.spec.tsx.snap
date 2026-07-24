@@ -1,0 +1,52 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`ContactCard Should render tree of snapshot test in component 1`] = `
+<div
+  className="ContactCard"
+  data-component="ContactCard"
+>
+  <div
+    className="ds-header"
+    data-component="Box"
+  >
+    <h2
+      className="ds-title"
+    >
+      Imprensa
+    </h2>
+    <p
+      className="ds-label"
+      data-component="Text"
+    >
+      Cupcake danish tiramisu powder soda ginger cake. Dessert carrot cake tartsweet marzipan.
+    </p>
+  </div>
+  <div
+    className="ds-footer"
+    data-component="Box"
+  >
+    <div
+      className="ds-container-icon"
+      data-component="Box"
+    >
+      <img
+        className="ds-icon"
+        data-component="Image"
+        src="email_outline_black.svg"
+      />
+    </div>
+    <p
+      className="ds-title-contact"
+      data-component="Text"
+    >
+      Contato
+    </p>
+    <div
+      className="ds-label-contact"
+      data-component="Box"
+    >
+      Para solicitações de imprensa, entre em contato com: comunicacao@ligainvest.com.br
+    </div>
+  </div>
+</div>
+`;

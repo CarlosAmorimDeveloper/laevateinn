@@ -1,0 +1,112 @@
+@import "../../../src/picpay.less";
+
+.Highlights-Picpay {
+  background-color: var(--color-white);
+  border: 1px solid var(--scale-200);
+  border-radius: 12px;
+  margin-right: 8px;
+  padding: 8px 8px 16px 8px;
+  display: inline-flex;
+  flex-direction: column;
+  justify-content: space-between;
+  max-width: 136px;
+  height: 258px;
+
+  .ds-highlight-icon-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .ds-highlight-title {
+    font-size: var(--font-size-body);
+    font-weight: 700;
+    color: var(--color-black);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    line-height: 21px;
+    margin: 8px 0px 4px 0px;
+    max-width: 120px;
+  }
+
+  .ds-highlights-image {
+    width: 118px;
+    height: 110px;
+
+    .ds-image {
+      object-fit: cover;
+      width: 118px;
+      height: 110px;
+    }
+  }
+
+  .ds-price {
+    padding-top: 4px;
+    font-size: var(--font-size-body);
+    font-weight: 700;
+    line-height: 28px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    max-width: 90%;
+    color: var(--scale-900);
+  }
+
+  .ds-variation-wrapper {
+    padding-top: 6px;
+    display: block;
+    max-width: 100%;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  &.loading {
+    .ds-highlights-image-loading {
+      width: 120px;
+      height: 110px;
+      border-radius: 8px;
+    }
+
+    .ds-highlight-title-loading {
+      margin-top: 8px;
+      height: 21px;
+      width: 90px;
+      border-radius: 4px;
+    }
+
+    .ds-highlight-tag-loading {
+      margin-top: 4px;
+      height: 26px;
+      width: 52px;
+      border-radius: 4px;
+    }
+
+    .ds-price-loading {
+      height: 28px;
+      width: 74px;
+      border-radius: 4px;
+    }
+  }
+
+  .ds-tag-container {
+    border-radius: 4px;
+    padding: 4px;
+    max-width: 120px;
+    overflow: hidden;
+    font-size: var(--font-size-note);
+    font-weight: 400;
+    line-height: 18px;
+    display: inline-flex;
+
+    &.br {
+      background-color: var(--success-50);
+      color: var(--primary-500);
+    }
+
+    &.us {
+      background-color: var(--solid-50);
+      color: var(--solid-500);
+    }
+  }
+}

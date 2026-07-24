@@ -1,0 +1,44 @@
+@import "../../../src/picpay.less";
+
+.BannerInvestment-Picpay {
+  width: 320px;
+  height: 140px;
+  border-radius: 12px;
+  display: flex;
+  margin-right: 12px;
+
+  .ds-labels {
+    padding: var(--spacing-lg) var(--spacing-lg);
+    padding-right: 0px;
+  }
+
+  .ds-title {
+    font-size: var(--font-size-body);
+    font-weight: 700;
+    color: var(--color-white);
+    max-width: 160px;
+    margin-bottom: 8px;
+  }
+
+  .ds.icon {
+    width: 134px;
+    height: 134px;
+  }
+
+  &.br {
+    background-color: var(--primary-500);
+  }
+
+  &.us {
+    background-color: var(--solid-500);
+  }
+
+  &.loading {
+    .ds-banner-loading {
+      width: 325px;
+      height: 140px;
+      border-radius: 12px;
+      display: flex;
+    }
+  }
+}

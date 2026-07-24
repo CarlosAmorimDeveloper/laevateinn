@@ -1,0 +1,90 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`ButtonDropdown Should render tree of snapshot test in component 1`] = `
+<div
+  className="ButtonDropdown"
+  data-component="Box"
+>
+  <div
+    className="ButtonDropdown-container css-b62m3t-container"
+    onKeyDown={[Function]}
+  >
+    <span
+      className="css-1f43avz-a11yText-A11yText"
+      id="react-select-2-live-region"
+    />
+    <span
+      aria-atomic="false"
+      aria-live="polite"
+      aria-relevant="additions text"
+      className="css-1f43avz-a11yText-A11yText"
+    />
+    <div
+      className="ButtonDropdown__control css-x19aeh-control"
+      onMouseDown={[Function]}
+      onTouchEnd={[Function]}
+    >
+      <div
+        className="ButtonDropdown__value-container css-319lph-ValueContainer"
+      >
+        <div
+          className="ButtonDropdown__placeholder css-14el2xx-placeholder"
+          id="react-select-2-placeholder"
+        >
+          Select...
+        </div>
+        <input
+          aria-autocomplete="list"
+          aria-describedby="react-select-2-placeholder"
+          aria-expanded={false}
+          aria-haspopup={true}
+          aria-readonly={true}
+          className="css-mohuvp-dummyInput-DummyInput"
+          disabled={false}
+          id="react-select-2-input"
+          inputMode="none"
+          onBlur={[Function]}
+          onChange={[Function]}
+          onFocus={[Function]}
+          role="combobox"
+          tabIndex={0}
+          value=""
+        />
+      </div>
+      <div
+        className="ButtonDropdown__indicators css-1hb7zxy-IndicatorsContainer"
+      >
+        <span />
+        <div
+          aria-hidden="true"
+          className="ButtonDropdown__indicator ButtonDropdown__dropdown-indicator css-tlfecz-indicatorContainer"
+          onMouseDown={[Function]}
+          onTouchEnd={[Function]}
+        >
+          <svg
+            fill="none"
+            height={10}
+            viewBox="0 0 10 6"
+            width={10}
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <path
+              d="M4.293 5.293L.707 1.707C.077 1.077.523 0 1.414 0h7.172c.89 0 1.337 1.077.707 1.707L5.707 5.293a1 1 0 01-1.414 0z"
+              fill="#000"
+            />
+          </svg>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div
+    className="ds-box"
+    data-component="Box"
+  >
+    <p
+      className="ds-assistivetext"
+      data-component="Text"
+    />
+  </div>
+</div>
+`;

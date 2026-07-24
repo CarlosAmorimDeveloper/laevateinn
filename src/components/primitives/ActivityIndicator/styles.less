@@ -1,0 +1,29 @@
+.ActivityIndicator {
+  width: 45px;
+  height: 45px;
+  border: 5px solid;
+  display: inline-block;
+  box-sizing: border-box;
+  border-radius: 50%;
+  animation: rotation 1.2s linear infinite;
+  -webkit-animation: rotation 1.2s linear infinite;
+
+}
+
+@-webkit-keyframes rotation {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes rotation {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}

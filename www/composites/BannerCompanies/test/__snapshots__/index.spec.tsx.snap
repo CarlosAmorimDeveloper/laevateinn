@@ -1,0 +1,86 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`BannerCompanies Should render tree of snapshot test in component 1`] = `
+<div
+  className="BannerCompanies"
+  data-component="BannerCompanies"
+>
+  <div
+    className="ds-banner-render-logos-wrapper"
+    data-component="Box"
+  >
+    <div
+      data-component="Box"
+    >
+      <div
+        className="ds-banner-companies-logo-wrapper"
+        data-component="Box"
+        onMouseOut={[Function]}
+        onMouseOver={[Function]}
+      >
+        <img
+          className="ds-banner-companies-logo-image "
+          data-component="Image"
+          src="logo_holding.svg"
+        />
+      </div>
+      <div
+        className="ds-banner-companies-logo-wrapper topBorder"
+        data-component="Box"
+        onMouseOut={[Function]}
+        onMouseOver={[Function]}
+      >
+        <img
+          className="ds-banner-companies-logo-image "
+          data-component="Image"
+          src="picpay_logo.svg"
+        />
+      </div>
+    </div>
+    <div
+      data-component="Box"
+    >
+      <div
+        className="ds-banner-companies-logo-wrapper leftBorder"
+        data-component="Box"
+        onMouseOut={[Function]}
+        onMouseOver={[Function]}
+      >
+        <img
+          className="ds-banner-companies-logo-image "
+          data-component="Image"
+          src="banco_original_logo.svg"
+        />
+      </div>
+      <div
+        className="ds-banner-companies-logo-wrapper bordered"
+        data-component="Box"
+        onMouseOut={[Function]}
+        onMouseOver={[Function]}
+      >
+        <img
+          className="ds-banner-companies-logo-image "
+          data-component="Image"
+          src="liga_logo.svg"
+        />
+      </div>
+    </div>
+  </div>
+  <div
+    className="ds-banner-companies-downside"
+    data-component="Box"
+  >
+    <h2
+      className="ds-banner-companies-title"
+    >
+      Estamos juntos com os maiores!
+    </h2>
+    <p
+      className="ds-banner-companies-description"
+      data-component="Text"
+    >
+      Fazemos parte da J&F Participações S/A – maior grupo privado não financeiro do país e detentor de empresas como PicPay, Banco Original e JBS.
+    </p>
+  </div>
+</div>
+`;

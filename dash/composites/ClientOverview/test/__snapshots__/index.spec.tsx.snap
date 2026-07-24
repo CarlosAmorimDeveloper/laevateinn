@@ -1,0 +1,325 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`ClientOverview Should render tree of snapshot test in component 1`] = `
+<div
+  className="ClientOverview"
+  data-component="ClientOverview"
+>
+  <div
+    className="Card ds-card"
+    data-component="Card"
+  >
+    <div
+      className="Title space-between ds-title-overcome"
+      data-component="Title"
+    >
+      <p
+        className="ds-title"
+        data-component="Text"
+      >
+        Overview
+      </p>
+      <img
+        data-component="Image"
+        data-testid="client-overview-click"
+        onClick={[Function]}
+        src="edit.svg"
+      />
+    </div>
+    <div
+      className="ds-section-personal-data"
+      data-component="Box"
+    >
+      <div
+        className="ds-avatar-name"
+        data-component="Box"
+      >
+        <div
+          className="ds-section-avatar"
+          data-component="Box"
+        >
+          <div
+            className="Avatar ds-avatar"
+            data-component="Avatar"
+          >
+            <img
+              alt=""
+              className="ds-avatar-image"
+              data-component="Image"
+              height={68}
+              onError={[Function]}
+              src="avatar_filled.webp"
+              style={
+                {
+                  "borderRadius": 12,
+                }
+              }
+              width={68}
+            />
+          </div>
+          <div
+            className="ScoreText ds-score"
+            data-component="ScoreText"
+          >
+            <svg
+              fill="none"
+              height={8}
+              viewBox="0 0 87 12"
+              width={58}
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                clipRule="evenodd"
+                d="M5.348.438l-1.46 3.1-3.272.499a.78.78 0 00-.582.526.75.75 0 00.186.752l2.37 2.411-.559 3.407a.696.696 0 00.262.718c.224.17.53.197.781.07L6 10.314l2.926 1.607a.746.746 0 00.78-.07.696.696 0 00.263-.718l-.56-3.407 2.371-2.411a.75.75 0 00.187-.752.78.78 0 00-.583-.526l-3.271-.5L6.65.439A.695.695 0 006 0c-.29 0-.55.175-.652.438zM24.349.437l-1.462 3.1-3.27.499a.78.78 0 00-.583.527.75.75 0 00.186.751l2.37 2.412-.559 3.407a.696.696 0 00.262.718c.224.17.529.197.781.07L25 10.314l2.926 1.607a.746.746 0 00.78-.07.696.696 0 00.263-.718l-.56-3.407 2.371-2.412a.75.75 0 00.188-.752.78.78 0 00-.584-.526l-3.27-.5L25.65.438A.695.695 0 0025 0a.695.695 0 00-.651.437zM43.349.44l-1.462 3.098-3.27.5a.78.78 0 00-.583.526.75.75 0 00.186.751l2.37 2.412-.559 3.406a.696.696 0 00.262.718c.224.17.53.197.781.07L44 10.314l2.926 1.607a.746.746 0 00.78-.07.696.696 0 00.263-.718l-.56-3.406 2.371-2.412a.75.75 0 00.186-.751.78.78 0 00-.582-.527l-3.271-.499L44.65.44A.695.695 0 0044 0c-.29 0-.55.175-.651.44z"
+                fill="#E5A640"
+                fillRule="evenodd"
+              />
+              <path
+                clipRule="evenodd"
+                d="M62.349.438l-1.462 3.1-3.27.499a.78.78 0 00-.583.526.75.75 0 00.186.752l2.37 2.411-.559 3.407a.696.696 0 00.262.718c.224.17.53.197.781.07L63 10.314l2.926 1.607a.746.746 0 00.78-.07.696.696 0 00.263-.718l-.56-3.407 2.371-2.411a.75.75 0 00.186-.752.78.78 0 00-.582-.526l-3.271-.5L63.65.439A.695.695 0 0063 0c-.29 0-.55.175-.651.438zM80.35.437l-1.463 3.1-3.27.499a.78.78 0 00-.583.527.75.75 0 00.186.751l2.37 2.412-.559 3.407a.696.696 0 00.262.718c.224.17.53.197.781.07L81 10.314l2.926 1.607a.746.746 0 00.78-.07.696.696 0 00.263-.718l-.56-3.407 2.371-2.412a.75.75 0 00.186-.751.78.78 0 00-.582-.527l-3.271-.5L81.65.438A.695.695 0 0081 0a.695.695 0 00-.65.437z"
+                fill="#E4E4E4"
+                fillRule="evenodd"
+              />
+            </svg>
+            <p
+              data-component="Text"
+            />
+          </div>
+          <p
+            data-component="Text"
+          >
+            US Person
+          </p>
+        </div>
+        <div
+          className="ds-section"
+          data-component="Box"
+        >
+          <p
+            className="ds-subtitle"
+            data-component="Text"
+          >
+            Juliana Almeida
+          </p>
+          <div
+            className="ds-label row"
+            data-component="Box"
+          >
+            34 Anos
+            <div
+              className="ds-diviser-circle"
+              data-component="Box"
+            />
+            Brasileira
+          </div>
+          <p
+            className="ds-profile"
+            data-component="Text"
+          >
+            Perfil Arrojado
+          </p>
+        </div>
+      </div>
+      <div
+        className="ds-diviser"
+        data-component="Box"
+      />
+      <div
+        className="ds-section"
+        data-component="Box"
+      >
+        <p
+          className="ds-subtitle"
+          data-component="Text"
+        >
+          Conta Liga
+        </p>
+        <div
+          className="AccountLabel"
+          data-component="AccountLabel"
+        >
+          <svg
+            fill="none"
+            height={16}
+            viewBox="0 0 16 16"
+            width={16}
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <g
+              clipPath="url(#clip0_494_6879)"
+            >
+              <path
+                d="M8 16A8 8 0 108 0a8 8 0 000 16z"
+                fill="#6DA544"
+              />
+              <path
+                d="M8 3.13L14.61 8 8 12.87 1.393 8 8 3.13z"
+                fill="#FFDA44"
+              />
+              <path
+                d="M8 10.783a2.783 2.783 0 100-5.566 2.783 2.783 0 000 5.566z"
+                fill="#F0F0F0"
+              />
+              <path
+                d="M6.61 7.826c-.485 0-.952.074-1.391.21a2.782 2.782 0 005.06 1.56 4.69 4.69 0 00-3.67-1.77zM10.732 8.533a2.783 2.783 0 00-5.288-1.631 5.74 5.74 0 015.288 1.631z"
+                fill="#0052B4"
+              />
+            </g>
+            <defs>
+              <clipPath
+                id="clip0_494_6879"
+              >
+                <path
+                  d="M0 0H16V16H0z"
+                  fill="#fff"
+                />
+              </clipPath>
+            </defs>
+          </svg>
+          <p
+            className="ds-title "
+            data-component="Text"
+          >
+            00025-1
+          </p>
+        </div>
+        <div
+          className="AccountLabel"
+          data-component="AccountLabel"
+        >
+          <svg
+            fill="none"
+            height={16}
+            viewBox="0 0 16 16"
+            width={16}
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <g
+              clipPath="url(#clip0_494_6907)"
+            >
+              <path
+                d="M8 16A8 8 0 108 0a8 8 0 000 16z"
+                fill="#F0F0F0"
+              />
+              <path
+                d="M1.828 2.91h12.343A8.043 8.043 0 0012.6 1.454H3.4a8.043 8.043 0 00-1.572 1.454zM0 8c0 .245.012.488.033.727h15.934a8.133 8.133 0 000-1.454H.033C.012 7.513 0 7.755 0 8zM.873 11.636h14.255c.236-.46.428-.947.572-1.454H.302c.143.507.336.993.571 1.454zM3.4 14.545h9.2a8.042 8.042 0 001.57-1.454H1.829A8.048 8.048 0 003.4 14.545zM.302 5.818H15.7a7.948 7.948 0 00-.572-1.454H.873c-.235.46-.428.947-.571 1.454z"
+                fill="#F0F0F0"
+              />
+              <path
+                d="M3.827 1.455H12.6A7.963 7.963 0 008 0C6.957 0 5.128.538 3.827 1.455zM7.654 4.364h7.475a8.008 8.008 0 00-.956-1.455h-6.52v1.455zM7.654 7.273h8.314a7.975 7.975 0 00-.268-1.455H7.654v1.455zM.302 10.182h15.397c.133-.469.223-.955.268-1.454H.034c.045.499.135.985.268 1.454zM1.829 13.09h12.343c.368-.446.69-.933.956-1.454H.873c.266.52.587 1.008.956 1.455zM8 16a7.963 7.963 0 004.6-1.455H3.4A7.963 7.963 0 008 16z"
+                fill="#D80027"
+              />
+              <path
+                d="M.302 5.818a7.97 7.97 0 00-.268 1.455H8V0A8.003 8.003 0 00.3 5.818z"
+                fill="#0052B4"
+              />
+              <path
+                d="M4.762 2.087L5.28 3.68h1.677L5.6 4.667l.518 1.594-1.356-.985-1.356.985.518-1.594-1.356-.986h1.676l.518-1.594z"
+                fill="#F0F0F0"
+              />
+            </g>
+            <defs>
+              <clipPath
+                id="clip0_494_6907"
+              >
+                <path
+                  d="M0 0H16V16H0z"
+                  fill="#fff"
+                />
+              </clipPath>
+            </defs>
+          </svg>
+          <p
+            className="ds-title "
+            data-component="Text"
+          >
+            10285-3
+          </p>
+        </div>
+      </div>
+      <div
+        className="ds-diviser"
+        data-component="Box"
+      />
+      <div
+        className="ds-section"
+        data-component="Box"
+      >
+        <p
+          className="ds-subtitle"
+          data-component="Text"
+        >
+          Cliente desde
+        </p>
+        <p
+          className="ds-label"
+          data-component="Text"
+        >
+          21/09/2021
+        </p>
+        <p
+          className="ds-label"
+          data-component="Text"
+        >
+          1.3 anos
+        </p>
+      </div>
+      <div
+        className="ds-diviser"
+        data-component="Box"
+      />
+      <div
+        className="ds-section"
+        data-component="Box"
+      >
+        <p
+          className="ds-subtitle"
+          data-component="Text"
+        >
+          Origem
+        </p>
+        <p
+          className="ds-label"
+          data-component="Text"
+        >
+          Picpay
+        </p>
+      </div>
+      <div
+        className="ds-diviser"
+        data-component="Box"
+      />
+      <div
+        className="ds-section last"
+        data-component="Box"
+      >
+        <p
+          className="ds-subtitle"
+          data-component="Text"
+        >
+          Status
+        </p>
+        <div
+          className="StatusTag active"
+          data-component="StatusTag"
+          style={
+            {
+              "borderRadius": 16,
+              "paddingBottom": 8,
+              "paddingLeft": 16,
+              "paddingRight": 16,
+              "paddingTop": 8,
+            }
+          }
+        >
+          <p
+            data-component="Text"
+          >
+            Ativo
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;

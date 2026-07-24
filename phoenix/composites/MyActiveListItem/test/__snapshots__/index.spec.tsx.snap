@@ -1,0 +1,227 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`MyActiveListItem Should render tree of snapshot test in component 1`] = `
+<div
+  className="MyActiveListItem"
+  data-component="Box"
+>
+  <div
+    className="ds-header"
+    data-component="Box"
+  >
+    <a
+      className="Link ds-header-ticker"
+      href="://"
+    >
+      <div
+        className="ImageTicker ds-image-ticker"
+        data-component="ImageTicker"
+        style={
+          {
+            "borderBottomLeftRadius": undefined,
+            "borderBottomRightRadius": undefined,
+            "borderRadius": 8,
+            "borderTopLeftRadius": undefined,
+            "borderTopRightRadius": undefined,
+            "height": 35,
+            "width": 35,
+          }
+        }
+      >
+        <p
+          data-component="Text"
+          style={
+            {
+              "fontSize": 18,
+              "fontWeight": "bold",
+            }
+          }
+        >
+          G
+        </p>
+      </div>
+      <div
+        className="ds-header-company"
+        data-component="Box"
+      >
+        <p
+          className="ds-company-name"
+          data-component="Text"
+        >
+          Gol Linhas Aéreas
+        </p>
+        <p
+          className="ds-ticker"
+          data-component="Text"
+        >
+          GOLL3
+        </p>
+      </div>
+    </a>
+    <div
+      className="ds-header-section"
+      data-component="Box"
+    >
+      <div
+        className="ds-header-ammount"
+        data-component="Box"
+      >
+        <p
+          className="ds-ammount-label"
+          data-component="Text"
+        >
+          Ações
+        </p>
+        <p
+          className="ds-ammount"
+          data-component="Text"
+        >
+          100
+        </p>
+      </div>
+      <div
+        className="ds-onclick-icon"
+        data-testid="my-active-list-item-click"
+        onClick={[Function]}
+        style={{}}
+      >
+        <svg
+          fill="none"
+          height={10}
+          onClick={[Function]}
+          viewBox="0 0 10 6"
+          width={10}
+          xmlns="http://www.w3.org/2000/svg"
+        >
+          <path
+            d="M4.293 5.293L.707 1.707C.077 1.077.523 0 1.414 0h7.172c.89 0 1.337 1.077.707 1.707L5.707 5.293a1 1 0 01-1.414 0z"
+            fill="#000"
+          />
+        </svg>
+      </div>
+    </div>
+  </div>
+  <div
+    className="ds-body-line"
+    data-component="Box"
+  >
+    <div
+      className="ds-line-value"
+      data-component="Box"
+    >
+      <div
+        className="ds-props-labels"
+        data-component="Box"
+      >
+        <p
+          className="ds-label"
+          data-component="Text"
+        >
+          Rentabilidade
+        </p>
+        <p
+          className="ds-sublabel"
+          data-component="Text"
+        />
+      </div>
+      <div
+        className="ds-variation"
+        data-component="Box"
+      >
+        <div
+          className="TextPercentVariation ds-percentage"
+          data-component="TextPercentVariation"
+        >
+          <div
+            className="ds-percentage-container"
+            data-component="Box"
+          >
+            <p
+              className="ds-percentage ds-percentage"
+              data-component="Text"
+            >
+              8,9
+            </p>
+          </div>
+        </div>
+        <p
+          className="ds-positive"
+          data-component="Text"
+        >
+          (R$ 0,20)
+        </p>
+      </div>
+    </div>
+    <div
+      className="ds-variation-border-bottom ds-line-value"
+      data-component="Box"
+    >
+      <p
+        className="ds-label"
+        data-component="Text"
+      >
+        Preço atual
+      </p>
+      <div
+        className="ds-box-value"
+        data-component="Box"
+      >
+        <p
+          className="ds-value"
+          data-component="Text"
+        >
+          R$ 26,02
+        </p>
+      </div>
+    </div>
+    <div
+      style={{}}
+    >
+      <div
+        className="ds-line-value"
+        data-component="Box"
+      >
+        <p
+          className="ds-label"
+          data-component="Text"
+        >
+          Preço médio
+        </p>
+        <div
+          className="ds-box-value"
+          data-component="Box"
+        >
+          <p
+            className="ds-value"
+            data-component="Text"
+          >
+            R$ 26,00
+          </p>
+        </div>
+      </div>
+      <div
+        className="ds-variation-border-bottom ds-line-value"
+        data-component="Box"
+      >
+        <p
+          className="ds-label"
+          data-component="Text"
+        >
+          Valor investido
+        </p>
+        <div
+          className="ds-box-value"
+          data-component="Box"
+        >
+          <p
+            className="ds-value"
+            data-component="Text"
+          >
+            R$2.600,02
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;

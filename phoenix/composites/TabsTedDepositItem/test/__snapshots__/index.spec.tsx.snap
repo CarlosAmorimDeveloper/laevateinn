@@ -1,0 +1,170 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`TabsTedDepositItem Should render tree of snapshot test in component 1`] = `
+<div
+  className="TabsTedDepositItem"
+  data-component="TabsTedDepositItem"
+>
+  <div
+    className="ds-color"
+    data-component="Box"
+  >
+    <svg
+      className="ds-icon-copy"
+      data-testid="search-client-item-bank-click"
+      fill="none"
+      height={16}
+      onClick={[Function]}
+      viewBox="0 0 15 17"
+      width={16}
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <path
+        d="M9.597 12.603H2.172A1.672 1.672 0 01.5 10.931V1.672A1.672 1.672 0 012.172 0h5.996a.45.45 0 110 .899H2.172a.764.764 0 00-.773.773v9.26a.773.773 0 00.773.772h7.425a.773.773 0 00.774-.773v-8.51a.45.45 0 11.898 0v8.51a1.672 1.672 0 01-1.672 1.672z"
+        fill="#00CB00"
+      />
+      <path
+        d="M12.818 17h-7.47a1.672 1.672 0 01-1.646-1.672v-1.537a.45.45 0 01.45-.45.458.458 0 01.45.45v1.537a.773.773 0 00.772.773h7.47a.782.782 0 00.783-.773V6.051a.782.782 0 00-.783-.782h-.418a.45.45 0 01-.45-.45.458.458 0 01.45-.45h.392a1.681 1.681 0 011.671 1.682v9.277A1.68 1.68 0 0112.819 17z"
+        fill="#00CB00"
+      />
+    </svg>
+    <div
+      className="ds-box"
+      data-component="Box"
+    >
+      <p
+        className="ds-title"
+        data-component="Text"
+      >
+        Banco
+      </p>
+      <p
+        className="ds-label"
+        data-component="Text"
+      >
+        368 - Liga invest
+      </p>
+    </div>
+  </div>
+  <div
+    className="ds-transparent"
+    data-component="Box"
+  >
+    <svg
+      className="ds-icon-copy"
+      data-testid="search-client-item-client-number-click"
+      fill="none"
+      height={16}
+      onClick={[Function]}
+      viewBox="0 0 15 17"
+      width={16}
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <path
+        d="M9.597 12.603H2.172A1.672 1.672 0 01.5 10.931V1.672A1.672 1.672 0 012.172 0h5.996a.45.45 0 110 .899H2.172a.764.764 0 00-.773.773v9.26a.773.773 0 00.773.772h7.425a.773.773 0 00.774-.773v-8.51a.45.45 0 11.898 0v8.51a1.672 1.672 0 01-1.672 1.672z"
+        fill="#00CB00"
+      />
+      <path
+        d="M12.818 17h-7.47a1.672 1.672 0 01-1.646-1.672v-1.537a.45.45 0 01.45-.45.458.458 0 01.45.45v1.537a.773.773 0 00.772.773h7.47a.782.782 0 00.783-.773V6.051a.782.782 0 00-.783-.782h-.418a.45.45 0 01-.45-.45.458.458 0 01.45-.45h.392a1.681 1.681 0 011.671 1.682v9.277A1.68 1.68 0 0112.819 17z"
+        fill="#00CB00"
+      />
+    </svg>
+    <div
+      data-component="Box"
+    >
+      <p
+        className="ds-title"
+        data-component="Text"
+      >
+        Número de cliente
+      </p>
+      <p
+        className="ds-label"
+        data-component="Text"
+      >
+        25316879
+      </p>
+    </div>
+  </div>
+  <div
+    className="ds-color"
+    data-component="Box"
+  >
+    <svg
+      className="ds-icon-copy"
+      data-testid="search-client-item-agency-click"
+      fill="none"
+      height={16}
+      onClick={[Function]}
+      viewBox="0 0 15 17"
+      width={16}
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <path
+        d="M9.597 12.603H2.172A1.672 1.672 0 01.5 10.931V1.672A1.672 1.672 0 012.172 0h5.996a.45.45 0 110 .899H2.172a.764.764 0 00-.773.773v9.26a.773.773 0 00.773.772h7.425a.773.773 0 00.774-.773v-8.51a.45.45 0 11.898 0v8.51a1.672 1.672 0 01-1.672 1.672z"
+        fill="#00CB00"
+      />
+      <path
+        d="M12.818 17h-7.47a1.672 1.672 0 01-1.646-1.672v-1.537a.45.45 0 01.45-.45.458.458 0 01.45.45v1.537a.773.773 0 00.772.773h7.47a.782.782 0 00.783-.773V6.051a.782.782 0 00-.783-.782h-.418a.45.45 0 01-.45-.45.458.458 0 01.45-.45h.392a1.681 1.681 0 011.671 1.682v9.277A1.68 1.68 0 0112.819 17z"
+        fill="#00CB00"
+      />
+    </svg>
+    <div
+      data-component="Box"
+    >
+      <p
+        className="ds-title"
+        data-component="Text"
+      >
+        Agência
+      </p>
+      <p
+        className="ds-label"
+        data-component="Text"
+      >
+        00001
+      </p>
+    </div>
+  </div>
+  <div
+    className="ds-transparent"
+    data-component="Box"
+  >
+    <svg
+      className="ds-icon-copy"
+      data-testid="search-client-item-account-click"
+      fill="none"
+      height={16}
+      onClick={[Function]}
+      viewBox="0 0 15 17"
+      width={16}
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <path
+        d="M9.597 12.603H2.172A1.672 1.672 0 01.5 10.931V1.672A1.672 1.672 0 012.172 0h5.996a.45.45 0 110 .899H2.172a.764.764 0 00-.773.773v9.26a.773.773 0 00.773.772h7.425a.773.773 0 00.774-.773v-8.51a.45.45 0 11.898 0v8.51a1.672 1.672 0 01-1.672 1.672z"
+        fill="#00CB00"
+      />
+      <path
+        d="M12.818 17h-7.47a1.672 1.672 0 01-1.646-1.672v-1.537a.45.45 0 01.45-.45.458.458 0 01.45.45v1.537a.773.773 0 00.772.773h7.47a.782.782 0 00.783-.773V6.051a.782.782 0 00-.783-.782h-.418a.45.45 0 01-.45-.45.458.458 0 01.45-.45h.392a1.681 1.681 0 011.671 1.682v9.277A1.68 1.68 0 0112.819 17z"
+        fill="#00CB00"
+      />
+    </svg>
+    <div
+      data-component="Box"
+    >
+      <p
+        className="ds-title"
+        data-component="Text"
+      >
+        Conta corrente
+      </p>
+      <p
+        className="ds-label"
+        data-component="Text"
+      >
+        1234567-8
+      </p>
+    </div>
+  </div>
+</div>
+`;

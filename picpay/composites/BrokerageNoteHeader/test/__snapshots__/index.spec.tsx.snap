@@ -1,0 +1,64 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`BrokerageNoteHeader Should render tree of snapshot test in component 1`] = `
+<div
+  className="BrokerageNoteHeader"
+  data-component="BrokerageNoteHeader"
+>
+  <div
+    className="ds-container"
+    data-component="Box"
+  >
+    <div
+      className="ds-box-title"
+      data-component="Box"
+    >
+      <p
+        className="ds-title-date"
+        data-component="Text"
+      >
+        Data
+      </p>
+      <div
+        className="ds-icon"
+        data-component="Box"
+      >
+        <svg
+          fill="none"
+          height={16}
+          viewBox="0 0 16 16"
+          width={16}
+          xmlns="http://www.w3.org/2000/svg"
+        >
+          <path
+            d="M13.797 4.86l-1.998-2a.666.666 0 00-.22-.14.665.665 0 00-.506 0 .666.666 0 00-.22.14l-1.997 2a.67.67 0 00.946.947l.859-.867v7.727a.667.667 0 101.331 0V4.94l.86.867a.666.666 0 001.09-.217.674.674 0 00.058-.257.675.675 0 00-.058-.256.667.667 0 00-.145-.217zM7.136 11.143l-1.997 2a.668.668 0 01-.22.14.666.666 0 01-.506 0 .668.668 0 01-.22-.14l-1.997-2A.67.67 0 012.669 10c.177 0 .347.071.472.197l.86.866V3.337a.667.667 0 011.136-.472.667.667 0 01.195.472v7.726l.859-.866a.665.665 0 01.945 0 .667.667 0 010 .946z"
+            fill="#333333"
+          />
+        </svg>
+      </div>
+    </div>
+    <div
+      className="ds-separator"
+      data-component="Box"
+    >
+      <p
+        className="ds-title-download"
+        data-component="Text"
+      >
+        Baixar em PDF
+      </p>
+    </div>
+    <div
+      className="ds-separator"
+      data-component="Box"
+    >
+      <p
+        className="ds-title-view"
+        data-component="Text"
+      >
+        Visualizar
+      </p>
+    </div>
+  </div>
+</div>
+`;

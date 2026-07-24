@@ -1,0 +1,226 @@
+@import "../../../src/picpay.less";
+
+.MyOrderListItem-Picpay {
+  display: flex;
+  flex-direction: column;
+  background-color: var(--scale-50);
+  padding: 16px;
+  border-radius: 12px;
+
+  .ds-container {
+    display: flex;
+    flex: 1;
+    justify-content: space-between;
+    padding-bottom: 20px;
+  }
+
+  .ds-card {
+    display: flex;
+    flex: 1;
+    max-width: 55%;
+  }
+
+  .ds-box-icon-ticker {
+    display: flex;
+    align-items: center;
+  }
+
+  .ds-icon-ticker {
+    margin-right: 16px;
+  }
+
+  .ds-box-description {
+    display: inline-flex;
+    flex-direction: column;
+    justify-content: space-between;
+    max-width: 70%;
+  }
+
+  .ds-title {
+    font-size: var(--font-size-body);
+    line-height: 19px;
+    font-weight: 700;
+    padding-bottom: 4px;
+  }
+
+  .ds-box-ticker {
+    display: inline-flex;
+    background-color: var(--success-50);
+    border-radius: 4px;
+    max-width: 70%;
+  }
+
+  .ds-ticker {
+    font-size: var(--font-size-note);
+    color: var(--primary-500);
+    line-height: 18px;
+    font-weight: 400;
+    padding: 4px;
+  }
+
+  .ds-tag-container {
+    display: flex;
+    max-width: 45%;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+
+  .ds-box-icon-tag {
+    display: flex;
+    flex: 1;
+    align-self: flex-end;
+    align-items: center;
+  }
+
+  .ds-icon {
+    width: 15px;
+    height: 15px;
+  }
+
+  .ds-tag {
+    display: flex;
+    border-radius: 4px;
+    padding: 4px;
+    background-color: var(--success-50);
+  }
+
+  &.canceled {
+    .ds-tag {
+      background-color: var(--critical-50);
+    }
+  }
+
+  &.opened {
+    .ds-tag {
+      background-color: var(--solid-50);
+    }
+  }
+
+  &.partial-executed {
+    .ds-tag {
+      background-color: var(--warning-50);
+    }
+  }
+
+  .ds-label {
+    font-size: var(--font-size-label);
+    line-height: 16px;
+    margin-left: 5px;
+  }
+
+  .ds-order-type {
+    display: flex;
+    justify-content: space-between;
+    background-color: var(--color-white);
+    padding: 16px;
+    border-top-left-radius: 12px;
+    border-top-right-radius: 12px;
+  }
+
+  .ds-order-type-label {
+    font-size: var(--font-size-note);
+    line-height: 17px;
+    font-weight: 400;
+    max-width: 50%;
+  }
+
+  .ds-order-type-value {
+    font-size: var(--font-size-note);
+    line-height: 17px;
+    font-weight: 700;
+    max-width: 50%;
+  }
+
+  .ds-quantity {
+    display: flex;
+    justify-content: space-between;
+    background-color: var(--color-white);
+    padding: 16px;
+    margin-top: 1px;
+    margin-bottom: 1px;
+  }
+
+  .ds-quantity-label {
+    font-size: var(--font-size-note);
+    line-height: 17px;
+    font-weight: 400;
+    max-width: 50%;
+  }
+
+  .ds-quantity-value {
+    font-size: var(--font-size-note);
+    line-height: 17px;
+    font-weight: 700;
+    max-width: 50%;
+  }
+
+  .ds-update {
+    display: flex;
+    justify-content: space-between;
+    background-color: var(--color-white);
+    padding: 16px;
+    border-bottom-left-radius: 12px;
+    border-bottom-right-radius: 12px;
+  }
+
+  .ds-update-label {
+    font-size: var(--font-size-note);
+    line-height: 17px;
+    font-weight: 400;
+    max-width: 50%;
+  }
+
+  .ds-update-value {
+    font-size: var(--font-size-note);
+    line-height: 17px;
+    font-weight: 700;
+    max-width: 50%;
+  }
+
+  p {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  &.loading {
+    .ds-skeleton-container {
+      display: flex;
+      flex: 1;
+      justify-content: space-between;
+    }
+
+    .ds-skeleton-ticker {
+      height: 45px;
+      width: 45px;
+      border-radius: 8px;
+      margin-right: 5px;
+    }
+
+    .ds-skeleton-title {
+      height: 45px;
+      width: 150px;
+      border-radius: 8px;
+    }
+
+    .ds-skeleton-footer {
+      display: flex;
+      flex: 1;
+      justify-content: flex-end;
+      margin-left: 5px;
+      margin-bottom: 16px;
+    }
+
+    .ds-skeleton-tag {
+      height: 45px;
+      width: 90px;
+      border-radius: 8px;
+    }
+
+    .ds-skeleton-descriptions {
+      width: 110px;
+      height: 20px;
+      border-radius: 6px;
+    }
+  }
+}

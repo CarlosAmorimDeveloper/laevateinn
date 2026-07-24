@@ -1,0 +1,46 @@
+@import "../../../src/global.less";
+
+.InvestValueItem-Phoenix {
+  display: flex;
+  flex-direction: column;
+  padding: 32px;
+  width: 182px;
+  height: 143px;
+  background: #edf4f3;
+  border-radius: 16px;
+  text-decoration: none !important;
+
+  .ds-label {
+    width: 19px;
+    height: 16px;
+    font-weight: 700;
+    font-size: var(--font-size-note);
+    color: var(--BASE_0);
+  }
+
+  .ds-price {
+    width: 118px;
+    height: 40px;
+    font-weight: 700;
+    font-size: var(--font-size-medium);
+    margin-top: 8px;
+    color: var(--BASE_0);
+  }
+
+  .ds-icon-arrow {
+    width: 100%;
+    display: flex;
+    justify-content: end;
+  }
+
+  &.loading {
+    border: none;
+    padding: 0px;
+
+    .ds-investvalue-skeleton {
+      width: 182px;
+      height: 143px;
+      border-radius: 16px;
+    }
+  }
+}

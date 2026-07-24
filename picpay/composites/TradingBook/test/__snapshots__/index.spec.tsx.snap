@@ -1,0 +1,68 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`TradingBook Should render tree of snapshot test in component 1`] = `
+<div
+  className="TradingBook"
+  data-component="TradingBook"
+>
+  <div
+    className="ds-percentage-wrapper"
+    data-component="Box"
+  >
+    <p
+      className="ds-percentage"
+      data-component="Text"
+    >
+      57,3
+      %
+    </p>
+    <p
+      className="ds-percentage"
+      data-component="Text"
+    >
+      42,7
+      %
+    </p>
+  </div>
+  <div
+    className="ds-container"
+    data-component="Box"
+  >
+    <div
+      className="ds-red-progress"
+      data-component="BoxAnimated"
+      style={
+        {
+          "borderRadius": undefined,
+        }
+      }
+    />
+    <div
+      className="ds-green-progress"
+      data-component="BoxAnimated"
+      style={
+        {
+          "borderRadius": undefined,
+        }
+      }
+    />
+  </div>
+  <div
+    className="ds-label-wrapper"
+    data-component="Box"
+  >
+    <p
+      className="ds-label"
+      data-component="Text"
+    >
+      Venda
+    </p>
+    <p
+      className="ds-label"
+      data-component="Text"
+    >
+      Compra
+    </p>
+  </div>
+</div>
+`;

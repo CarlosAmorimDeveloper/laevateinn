@@ -1,0 +1,18 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`ItemMenu Should render tree of snapshot test in component 1`] = `
+<div
+  className="ItemMenu"
+  data-component="ItemMenu"
+>
+  <p
+    data-component="Text"
+  >
+    title
+  </p>
+  <div
+    className="ds-item-menu-indicator"
+    data-component="Box"
+  />
+</div>
+`;

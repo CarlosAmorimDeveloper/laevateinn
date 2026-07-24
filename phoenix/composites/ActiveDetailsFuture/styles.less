@@ -1,0 +1,89 @@
+@import "../../../src/global.less";
+
+.ActiveDetailsFuture-Phoenix {
+  display: flex;
+  flex-direction: column;
+  padding: 16px;
+  border: 1px solid #e0edf2;
+  border-radius: 16px;
+  background-color: var(--BASE_100);
+  box-shadow: 0px 0px 16px rgba(0, 0, 0, 0.12);
+
+  p {
+    margin: 0px;
+  }
+
+  .ds-header {
+    display: flex;
+    max-width: 90%;
+  }
+
+  .ds-ticker {
+    margin-left: 8px;
+    font-size: var(--font-size-label);
+    line-height: 16px;
+    font-weight: 700;
+    color: var(--BASE_0);
+    text-overflow: ellipsis;
+    overflow: hidden;
+  }
+
+  .ds-container-cards {
+    display: flex;
+    margin-top: 8px;
+    gap: 8px;
+  }
+
+  .ds-card {
+    flex: 1;
+    background-color: #f9f9fa;
+    padding: 16px 24px;
+    border-radius: 12px;
+    border: 1px solid var(--scale-200);
+    min-width: 45%;
+  }
+
+  .ds-value {
+    font-size: var(--font-size-small);
+    color: var(--BASE_0);
+    line-height: 24px;
+    font-weight: 700;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  .ds-label {
+    font-size: var(--font-size-label);
+    line-height: 16px;
+    color: var(--BASE_0);
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    margin-top: 4px;
+  }
+
+  .ds-value-profitability {
+    font-weight: 700;
+    font-size: var(--font-size-small);
+    line-height: 21px;
+  }
+
+  &.loading {
+    .ds-header-loading {
+      width: 210px;
+      height: 16px;
+      border-radius: 12px;
+    }
+
+    .ds-box-loading {
+      display: flex;
+    }
+
+    .ds-card-loading {
+      flex: 1;
+      height: 76px;
+      border-radius: 12px;
+    }
+  }
+}

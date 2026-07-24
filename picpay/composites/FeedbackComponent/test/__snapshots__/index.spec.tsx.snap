@@ -1,0 +1,27 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`FeedbackComponent Should render tree of snapshot test in component 1`] = `
+<div
+  className="FeedbackComponent"
+  data-component="FeedbackComponent"
+>
+  <img
+    data-component="Image"
+    height={143}
+    src="feedback_error.svg"
+    width={176}
+  />
+  <p
+    className="ds-title"
+    data-component="Text"
+  >
+    Opa! Essa experiência ainda não está disponível
+  </p>
+  <p
+    className="ds-subtitle"
+    data-component="Text"
+  >
+    O investimento pela Liga Invest está sendo liberado aos poucos para a nossa base. Vamos te avisar assim que estiver disponível pra você.
+  </p>
+</div>
+`;

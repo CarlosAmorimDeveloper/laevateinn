@@ -1,0 +1,166 @@
+@import "../../../src/global.less";
+
+.BannerCompanies-Institutional {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+
+  .ds-banner-companies-logo-wrapper {
+    padding: 47px 92px;
+    display: flex;
+
+    &.leftBorder {
+      border-left-width: 1px;
+      border-left-style: solid;
+      border-left-color: #e4e4e4;
+    }
+
+    &.bordered {
+      border-top-width: 1px;
+      border-top-style: solid;
+      border-top-color: #e4e4e4;
+      border-left-width: 1px;
+      border-left-style: solid;
+      border-left-color: #e4e4e4;
+    }
+
+    &.topBorder {
+      border-top-width: 1px;
+      border-top-style: solid;
+      border-top-color: #e4e4e4;
+    }
+
+    &:hover {
+      background-color: #00cb00;
+    }
+  }
+
+  .ds-banner-companies-logo-image {
+    height: 80px;
+    width: 80px;
+  }
+
+  .ds-banner-render-logos-wrapper {
+    display: flex;
+  }
+
+  .ds-banner-companies-title {
+    font-size: var(--font-size-title-lg);
+    color: var(--BASE_0);
+    font-weight: 600;
+  }
+
+  .ds-banner-companies-description {
+    font-size: var(--font-size-small);
+    color: var(--BASE_0);
+    font-weight: 400;
+    margin-top: 24px;
+    white-space: pre-line;
+  }
+
+  .ds-banner-companies-button {
+    margin-top: 32px;
+    width: 180px;
+  }
+
+  .ds-banner-companies-downside {
+    margin-left: 115px;
+  }
+
+  .ds-banner-button-icon {
+    margin-left: 8px;
+  }
+
+  @media (max-width: 900px) {
+    flex-direction: column;
+    align-items: center;
+
+    .ds-banner-companies-logo-wrapper {
+      padding: 28px 50px;
+    }
+
+    .ds-banner-companies-downside {
+      margin-left: 0px;
+      margin-top: 40px;
+    }
+  }
+
+  @media (max-width: 600px) {
+    flex-direction: column;
+    align-items: center;
+
+    .ds-banner-companies-logo-wrapper {
+      padding: 28px 50px;
+    }
+
+    .ds-banner-companies-downside {
+      margin-left: 0px;
+      margin-top: 40px;
+    }
+  }
+
+  @media (max-width: 375px) {
+    flex-direction: column;
+    align-items: center;
+
+    .ds-banner-companies-logo-wrapper {
+      padding: 28px 50px;
+    }
+
+    .ds-banner-companies-downside {
+      margin-left: 0px;
+      margin-top: 40px;
+    }
+
+    .ds-banner-companies-title {
+      font-size: var(--font-size-title-md);
+      color: var(--BASE_0);
+      font-weight: 600;
+    }
+
+    .ds-banner-companies-description {
+      font-size: var(--font-size-body);
+      color: var(--BASE_0);
+      font-weight: 400;
+      margin-top: 24px;
+      white-space: pre-line;
+    }
+
+    .ds-banner-companies-logo-image {
+      height: 40px;
+      width: 40px;
+    }
+  }
+
+  &.loading {
+    .ds-banner-companies-skeleton {
+      height: 348px;
+      width: 100%;
+      border-radius: 16px;
+    }
+
+    @media (max-width: 900px) {
+      .ds-banner-companies-skeleton {
+        height: 348px;
+        width: 100%;
+        border-radius: 16px;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .ds-banner-companies-skeleton {
+        height: 630px;
+        width: 100%;
+        border-radius: 16px;
+      }
+    }
+
+    @media (max-width: 375px) {
+      .ds-banner-companies-skeleton {
+        height: 540px;
+        width: 100%;
+        border-radius: 16px;
+      }
+    }
+  }
+}

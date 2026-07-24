@@ -1,0 +1,51 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`AssetDistribution Should render tree of snapshot test in component 1`] = `
+<div
+  className="AssetDistribution"
+  data-component="AssetDistribution"
+>
+  <div
+    className="ds-title-asset"
+    data-component="Box"
+  >
+    <p
+      className="ds-title"
+      data-component="Text"
+    >
+      title
+    </p>
+    <p
+      className="ds-value"
+      data-component="Text"
+    >
+      value
+    </p>
+  </div>
+  <div
+    className="ds-progress-bar"
+    data-component="Box"
+  >
+    <div
+      className="ProgressBar light"
+      data-component="ProgressBar"
+    >
+      <div
+        className="ds-container"
+        data-component="Box"
+      >
+        <div
+          className="ds-progressLine"
+          data-component="BoxAnimated"
+          style={
+            {
+              "backgroundColor": "#00cb00",
+              "width": "0px",
+            }
+          }
+        />
+      </div>
+    </div>
+  </div>
+</div>
+`;

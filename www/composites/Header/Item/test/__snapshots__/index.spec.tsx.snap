@@ -1,0 +1,59 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`ItemHeader Should render tree of snapshot test in component 1`] = `
+<div
+  className="ItemHeader"
+  data-component="ItemHeader"
+>
+  <p
+    className="ds-header-title"
+    data-component="Text"
+  >
+    Bolsa Brazuca
+  </p>
+  <div
+    className="ds-diviser"
+    data-component="Box"
+  />
+  <div
+    data-component="Box"
+    style={
+      {
+        "color": "#000",
+      }
+    }
+  >
+    <p
+      data-component="Text"
+      style={
+        {
+          "fontWeight": 700,
+          "marginBottom": 24,
+        }
+      }
+    >
+      Renda fixa
+    </p>
+    <p
+      data-component="Text"
+    >
+      CDB
+    </p>
+    <p
+      data-component="Text"
+    >
+      LCI e LCA
+    </p>
+    <p
+      data-component="Text"
+    >
+      CRI e CRA
+    </p>
+    <p
+      data-component="Text"
+    >
+      Tesouro direto
+    </p>
+  </div>
+</div>
+`;

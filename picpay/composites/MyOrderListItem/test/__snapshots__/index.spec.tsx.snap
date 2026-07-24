@@ -1,0 +1,152 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`MyOrderListItem Should render tree of snapshot test in component 1`] = `
+<div
+  className="MyOrderListItem execute"
+  data-component="MyOrderListItem"
+>
+  <div
+    className="ds-container"
+    data-component="Box"
+  >
+    <div
+      className="ds-card"
+      data-component="Box"
+    >
+      <div
+        className="ds-box-icon-ticker"
+        data-component="Box"
+      />
+      <div
+        className="ds-box-description"
+        data-component="Box"
+      >
+        <div
+          data-component="Box"
+        >
+          <p
+            className="ds-title"
+            data-component="Text"
+          >
+            Petrobras
+          </p>
+        </div>
+        <div
+          className="ds-box-ticker"
+          data-component="Box"
+        >
+          <p
+            className="ds-ticker"
+            data-component="Text"
+          >
+            PETR4
+          </p>
+        </div>
+      </div>
+    </div>
+    <div
+      className="ds-tag-container"
+      data-component="Box"
+    >
+      <a
+        className="Link ds-box-icon-tag"
+        data-testid="my-order-list-item-click-arrow"
+        href="://"
+        onClick={[Function]}
+      >
+        <svg
+          fill="none"
+          height={24}
+          viewBox="0 0 24 24"
+          width={24}
+          xmlns="http://www.w3.org/2000/svg"
+        >
+          <path
+            d="M17.92 11.62a1 1 0 00-.21-.33l-5-5a1.003 1.003 0 10-1.42 1.42l3.3 3.29H7a1 1 0 100 2h7.59l-3.3 3.29a1 1 0 000 1.42 1.002 1.002 0 001.42 0l5-5c.091-.095.162-.207.21-.33a1 1 0 000-.76z"
+            fill="#333333"
+          />
+        </svg>
+      </a>
+      <div
+        className="TagStatus execute"
+        data-component="TagStatus"
+      >
+        <div
+          className="ds-tag"
+          data-component="Box"
+        >
+          <svg
+            fill="none"
+            height={16}
+            viewBox="0 0 16 16"
+            width={16}
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <path
+              d="M9.813 5.86l-2.86 2.867-1.1-1.1a.667.667 0 10-.94.94L6.48 10.14a.665.665 0 00.94 0l3.333-3.333a.668.668 0 10-.94-.947zM8 1.333a6.667 6.667 0 100 13.334A6.667 6.667 0 008 1.333zm0 12A5.334 5.334 0 118 2.666a5.334 5.334 0 010 10.667z"
+              fill="#318C6E"
+            />
+          </svg>
+          <p
+            className="ds-label"
+            data-component="Text"
+          >
+            Executado
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div
+    className="ds-order-type"
+    data-component="Box"
+  >
+    <p
+      className="ds-order-type-label"
+      data-component="Text"
+    >
+      Tipo de pedido
+    </p>
+    <p
+      className="ds-order-type-value"
+      data-component="Text"
+    >
+      Compra
+    </p>
+  </div>
+  <div
+    className="ds-quantity"
+    data-component="Box"
+  >
+    <p
+      className="ds-quantity-label"
+      data-component="Text"
+    >
+      Quantidade
+    </p>
+    <p
+      className="ds-quantity-value"
+      data-component="Text"
+    >
+      200
+    </p>
+  </div>
+  <div
+    className="ds-update"
+    data-component="Box"
+  >
+    <p
+      className="ds-update-label"
+      data-component="Text"
+    >
+      Atualização
+    </p>
+    <p
+      className="ds-update-value"
+      data-component="Text"
+    >
+      14/04/2022
+    </p>
+  </div>
+</div>
+`;

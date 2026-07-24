@@ -1,0 +1,23 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`StatusTag Should render tree of snapshot test in component 1`] = `
+<div
+  className="StatusTag"
+  data-component="StatusTag"
+  style={
+    {
+      "borderRadius": 16,
+      "paddingBottom": 8,
+      "paddingLeft": 16,
+      "paddingRight": 16,
+      "paddingTop": 8,
+    }
+  }
+>
+  <p
+    data-component="Text"
+  >
+    name
+  </p>
+</div>
+`;

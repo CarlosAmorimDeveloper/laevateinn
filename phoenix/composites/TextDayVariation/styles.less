@@ -1,0 +1,110 @@
+@import "../../../src/global.less";
+
+.TextDayVariation-Phoenix {
+  display: inline-flex;
+  flex-direction: column;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  overflow: hidden;
+
+  .ds-price {
+    font-size: var(--font-size-body);
+    font-weight: 700;
+    color: var(--BASE_0);
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    overflow: hidden;
+  }
+
+  .ds-day-variation-currency {
+    display: flex;
+    align-items: center;
+    height: 32px;
+    margin-bottom: -2px;
+    justify-content: center;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    overflow: hidden;
+  }
+
+  .ds-day-variation-currency-icon {
+    align-self: center;
+    margin-left: -2.5px;
+    margin-top: 2.5px;
+    margin-right: 4px;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    overflow: hidden;
+  }
+
+  .ds-sensitive-value-wrapper {
+    display: flex;
+    align-items: center;
+    height: 24px;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    overflow: hidden;
+  }
+
+  .ds-arrow-icon {
+    margin-right: 8px;
+  }
+
+  .ds-day-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    overflow: hidden;
+  }
+
+  .ds-variation-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 2px;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    overflow: hidden;
+  }
+
+  &.sensitiveInfo {
+    .ds-price {
+      width: 70px;
+      height: 2px;
+    }
+
+    .ds-variation-container {
+      margin-top: 8px;
+      width: 70px;
+      height: 2px;
+    }
+
+    &.isNegative {
+      .ds-variation-container {
+        background-color: #8a1b08;
+      }
+    }
+
+    &:not(&.isNegative) {
+      .ds-variation-container {
+        background-color: #007800;
+      }
+    }
+  }
+
+  .ds-day-variation {
+    color: #007800;
+    font-size: var(--font-size-label);
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    overflow: hidden;
+  }
+
+  &.isNegative {
+    .ds-day-variation {
+      color: #8a1b08;
+    }
+  }
+}

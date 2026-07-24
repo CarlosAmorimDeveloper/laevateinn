@@ -1,0 +1,83 @@
+@import "../../../src/picpay.less";
+
+.OverviewMenu-Picpay {
+  &.br {
+    background-color: var(--primary-500);
+  }
+
+  &.us {
+    background-color: var(--solid-500);
+  }
+
+  .ds-icon-circle-pointer {
+    display: flex;
+    justify-content: center;
+
+    div {
+      background: rgba(154, 219, 194, 0.25);
+      display: inline-flex;
+      border-radius: 40px;
+      padding: 12px 15px;
+    }
+  }
+
+  .ds-drag-container {
+    .ds-diviser {
+      height: 1px;
+      width: 100%;
+      background-color: rgba(204, 204, 204, 0.3);
+      margin-bottom: 16px;
+    }
+  }
+
+  .ds-box-drag-open {
+    display: flex;
+    justify-content: space-between;
+    padding: 0px 22px 16px 20px;
+
+    .Svg {
+      width: 15px;
+      height: 16px;
+      margin-right: 8px;
+    }
+
+    p {
+      font-size: var(--font-size-label);
+      line-height: 15px;
+      color: var(--color-white);
+    }
+
+    .ds-labels {
+      display: flex;
+      align-items: center;
+    }
+
+    .ds-value {
+      font-weight: 700;
+      margin-left: 3px;
+    }
+
+    .ds-date {
+      text-align: end;
+      color: var(--success-200);
+    }
+  }
+
+  .ds-text-drag-open {
+    margin-left: 10px;
+  }
+
+  .ds-sensitive-values {
+    width: 80px;
+    margin-left: 10px;
+  }
+
+  .ds-loading {
+    width: 70px;
+    height: 9px;
+    border-radius: 8px;
+    margin-top: 2px;
+    display: inline-flex;
+    margin-left: 10px;
+  }
+}

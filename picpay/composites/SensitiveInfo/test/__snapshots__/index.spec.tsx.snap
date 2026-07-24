@@ -1,0 +1,18 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`SensitiveInfo Should render tree of snapshot test in component 1`] = `
+<div
+  className="SensitiveInfo"
+  data-component="SensitiveInfo"
+  style={
+    {
+      "backgroundColor": "black",
+      "borderRadius": 0,
+      "display": "flex",
+      "flex": 1,
+      "height": 2,
+      "maxWidth": undefined,
+    }
+  }
+/>
+`;

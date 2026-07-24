@@ -1,0 +1,21 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Avatar Should render tree of snapshot test in component 1`] = `
+<div
+  className="Avatar"
+  data-component="Avatar"
+>
+  <img
+    alt=""
+    className="ds-avatar-image"
+    data-component="Image"
+    onError={[Function]}
+    src="https://www.logotypes101.com/logos/801/E2011EFEC4B8F8284AEEF42D27BB95E0/jbs_.png"
+    style={
+      {
+        "borderRadius": undefined,
+      }
+    }
+  />
+</div>
+`;

@@ -1,0 +1,32 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`BannerDocument Should render tree of snapshot test in component 1`] = `
+<div
+  className="BannerDocument"
+  data-component="BannerDocument"
+>
+  <div
+    className="ds-container"
+    data-component="Box"
+    style={
+      {
+        "backgroundImage": "url(help_box_green.svg)",
+      }
+    }
+  >
+    <div
+      className="ds-section"
+      data-component="Box"
+    >
+      <img
+        className="ds-icon-help"
+        data-component="Image"
+        src="help_box_green.svg"
+      />
+      <div
+        data-component="Box"
+      />
+    </div>
+  </div>
+</div>
+`;

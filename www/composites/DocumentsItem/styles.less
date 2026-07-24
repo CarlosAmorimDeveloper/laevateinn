@@ -1,0 +1,47 @@
+/** styles.less */
+@import "../../../src/global.less";
+
+.DocumentsItem-Institutional {
+  display: flex;
+  align-items: center;
+
+  .ds-container {
+    display: flex;
+    flex: 1;
+    align-items: center;
+    border-width: 0px;
+    border-color: #e4e4e4;
+    border-style: solid;
+    padding: 24px 0px 24px 0px;
+  }
+
+  &.hasTopLine {
+    .ds-container {
+      border-top-width: 1px;
+    }
+  }
+
+  &.hasBottomLine {
+    .ds-container {
+      border-bottom-width: 1px;
+    }
+  }
+
+  .ds-title {
+    font-size: var(--font-size-small);
+    line-height: 32px;
+    font-weight: 400;
+    padding-left: 16px;
+  }
+
+  .ds-icon {
+    width: 10px;
+    height: 15px;
+  }
+
+  .ds-skeleton {
+    width: 100%;
+    height: 32px;
+    border-radius: 8px;
+  }
+}

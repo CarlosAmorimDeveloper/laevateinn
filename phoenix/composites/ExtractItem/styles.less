@@ -1,0 +1,66 @@
+@import "../../../src/global.less";
+
+.ExtractItem-Phoenix {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0px 0px 16px;
+  border-bottom: 1px solid #e0edf2;
+
+  .ds-extract-item-content {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .ds-extract-item-title {
+    font-size: 14px;
+    line-height: 20px;
+    color: #5c6e75;
+    margin-bottom: 4px;
+  }
+
+  .ds-extract-item-description {
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 20px;
+    color: #5c6e75;
+    margin-top: 2px;
+  }
+
+  .ds-extract-item-date {
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 16px;
+    color: #5c6e75;
+  }
+
+  .ds-extract-item-value {
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 20px;
+    color: #5c6e75;
+    margin-top: 2px;
+  }
+
+  &.loading {
+    .ds-loading-icon {
+      width: 32px;
+      height: 32px;
+    }
+
+    .ds-loading-default {
+      width: 130px;
+      height: 20px;
+    }
+
+    .ds-loading-description {
+      width: 130px;
+      height: 44px;
+    }
+
+    .ds-loading-date {
+      width: 42px;
+      height: 16px;
+    }
+  }
+}

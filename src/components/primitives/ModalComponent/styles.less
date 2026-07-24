@@ -1,0 +1,83 @@
+@import "../../../global.less";
+
+@keyframes opacityModalOpen {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes opacityModalClose {
+  from {
+    opacity: 1;
+  }
+
+  to {
+    opacity: 0;
+  }
+}
+
+@keyframes scaleUp {
+  0% {
+    transform: translateY(1000px);
+    opacity: 0;
+  }
+
+  100% {
+    transform: translateY(0px);
+    opacity: 1;
+  }
+}
+
+@keyframes scaleDown {
+  0% {
+    transform: translateY(0px);
+    opacity: 1;
+  }
+
+  100% {
+    transform: translateY(1000px);
+    opacity: 0;
+  }
+}
+
+.ModalComponent {
+  position: absolute;
+  left: 0px;
+  right: 0px;
+  bottom: 0px;
+  background-color: var(--BASE_100);
+  border-top-left-radius: 16px;
+  border-top-right-radius: 16px;
+  padding-top: 24px;
+  padding-left: 20px;
+  padding-right: 20px;
+  padding-bottom: 16px;
+
+  animation-duration: 2s;
+  animation-delay: 2s;
+  animation: scaleUp 1s forwards;
+
+  &.close {
+    animation: scaleDown 1s forwards;
+  }
+}
+
+.Overlay {
+  overflow: hidden;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.7);
+  animation-name: opacityModalOpen;
+  animation-duration: 0.5s;
+
+  &.close {
+    animation-name: opacityModalClose;
+  }
+}

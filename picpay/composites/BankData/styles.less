@@ -1,0 +1,68 @@
+@import "../../../src/picpay.less";
+
+.BankData-Picpay {
+  border: 1px solid var(--scale-200);
+  display: flex;
+  flex-direction: column;
+  border-radius: 12px;
+
+  .ds-bank-data-up-container {
+    justify-content: space-between;
+    display: flex;
+    padding: 16px;
+    align-items: center;
+  }
+
+  .ds-bank-data-container {
+    justify-content: space-between;
+    display: flex;
+    padding: 16px;
+    align-items: center;
+    border-top: 1px solid var(--scale-200);
+  }
+
+  .ds-left-container {
+    flex-direction: column;
+    max-width: 90%;
+  }
+
+  .ds-left-title {
+    font-size: var(--font-size-body);
+    line-height: 19px;
+    color: var(--scale-900);
+    font-weight: 700;
+  }
+
+  .ds-left-description {
+    font-size: var(--font-size-note);
+    line-height: 18px;
+    color: var(--scale-900);
+    font-weight: 400;
+  }
+
+  svg {
+    &:hover {
+      .hover();
+    }
+  }
+
+  p {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  &.loading {
+    .ds-skeleton-label {
+      height: 37px;
+      width: 150px;
+      border-radius: 4px;
+    }
+
+    .ds-skeleton-value {
+      height: 20px;
+      width: 20px;
+      border-radius: 4px;
+    }
+  }
+}

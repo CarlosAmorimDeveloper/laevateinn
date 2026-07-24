@@ -1,0 +1,92 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`SelectionButtonPartner Should render tree of snapshot test in component 1`] = `
+<div
+  className="SelectionButtonPartner"
+  data-component="SelectionButtonPartner"
+  style={{}}
+>
+  <div
+    className="ds-select-container"
+    data-component="Box"
+    onClick={[Function]}
+  >
+    <div
+      className="CheckboxCircle"
+      data-component="CheckboxCircle"
+    >
+      <div
+        className="ds-container"
+      >
+        <div
+          className="ds-round"
+        >
+          <input
+            checked={false}
+            disabled={true}
+            id="checkbox"
+            onChange={[Function]}
+            type="checkbox"
+          />
+          <label
+            htmlFor="checkbox"
+          />
+        </div>
+      </div>
+    </div>
+    <p
+      data-component="Text"
+    >
+      Pessoa casada
+    </p>
+  </div>
+  <div
+    data-component="BoxAnimated"
+    style={
+      {
+        "display": "none",
+        "opacity": 0,
+      }
+    }
+  >
+    <div
+      data-component="Box"
+    >
+      <div
+        className="TextInput withPlaceholder"
+        data-component="Box"
+      >
+        <div
+          className="ds-head"
+          data-component="Box"
+        >
+          <div
+            className="ds-container"
+            data-component="Box"
+          >
+            <div
+              className="ds-input-container"
+              data-component="Box"
+            >
+              <p
+                className="placeholder"
+                data-component="Text"
+              >
+                Nome completo do cônjugue
+              </p>
+              <input
+                className="ds-input"
+                data-component="Input"
+                onBlur={[Function]}
+                onChange={[Function]}
+                onFocus={[Function]}
+                type="text"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;

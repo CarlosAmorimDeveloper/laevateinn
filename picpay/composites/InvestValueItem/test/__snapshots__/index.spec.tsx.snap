@@ -1,0 +1,14 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`InvestValueItem Should render tree of snapshot test in component 1`] = `
+<div
+  className="InvestValueItem"
+  data-component="Box"
+>
+  <p
+    data-component="Text"
+  >
+    title
+  </p>
+</div>
+`;

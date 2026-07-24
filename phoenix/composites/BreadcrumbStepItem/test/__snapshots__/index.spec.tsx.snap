@@ -1,0 +1,49 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`BreadcrumbStepItem Should render tree of snapshot test in component 1`] = `
+<div
+  className="BreadcrumbStepItem hasBold"
+  data-component="BreadcrumbStepItem"
+  data-testid="breadcrumb-step-item-click"
+  onClick={[Function]}
+>
+  <div
+    data-component="Box"
+  >
+    <p
+      className="ds-breadcrumb-step-label"
+      data-component="Text"
+      style={
+        {
+          "color": "#00CB00",
+        }
+      }
+    >
+      3. Resumo e senha
+    </p>
+    <div
+      className="ds-breadcrumb-step-line"
+      data-component="Box"
+    />
+  </div>
+  <div
+    className="ds-breadcrumb-separator"
+    data-component="Box"
+  >
+    <svg
+      fill="none"
+      height={50}
+      viewBox="0 0 32 32"
+      width={50}
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <path
+        clipRule="evenodd"
+        d="M11.057 7.057a1.334 1.334 0 011.76-.11l.126.11 8 8c.48.48.517 1.237.11 1.76l-.11.126-8 8a1.333 1.333 0 01-1.997-1.76l.111-.126L18.113 16l-7.056-7.057a1.334 1.334 0 01-.11-1.76l.11-.126z"
+        fill="#E4E4E4"
+        fillRule="evenodd"
+      />
+    </svg>
+  </div>
+</div>
+`;

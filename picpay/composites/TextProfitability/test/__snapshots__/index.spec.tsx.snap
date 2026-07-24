@@ -1,0 +1,41 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`TextProfitability Should render tree of snapshot test in component 1`] = `
+<div
+  className="TextProfitability up"
+  data-component="TextProfitability"
+>
+  <p
+    className="ds-sub-title"
+    data-component="Text"
+  >
+    Text Balance
+  </p>
+  <div
+    className="ds-value"
+    data-component="Box"
+  >
+    <p
+      className="ds-profitability-value"
+      data-component="Text"
+    />
+    <div
+      className="ds-icon-content"
+      data-component="Box"
+    >
+      <svg
+        fill="none"
+        height={4}
+        viewBox="0 0 8 5"
+        width={8}
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <path
+          d="M4.54496 0.853554L7.33785 3.64645C7.65284 3.96143 7.42975 4.5 6.9843 4.5L1.39851 4.5C0.953061 4.5 0.729977 3.96143 1.04496 3.64645L3.83785 0.853555C4.03312 0.658292 4.3497 0.658292 4.54496 0.853554Z"
+          fill="#238662"
+        />
+      </svg>
+    </div>
+  </div>
+</div>
+`;

@@ -1,0 +1,48 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`NavbarItembar Should render tree of snapshot test in component 1`] = `
+<nav
+  aria-label="Main"
+  data-orientation="horizontal"
+  dir="ltr"
+>
+  <li
+    className="NavbarItem"
+    data-component="NavbarItem"
+  >
+    <button
+      aria-controls="radix-:r0:-content-radix-:r1:"
+      aria-expanded={false}
+      className="ds-navbar-item-trigger"
+      data-radix-collection-item=""
+      data-state="closed"
+      id="radix-:r0:-trigger-radix-:r1:"
+      onClick={[Function]}
+      onKeyDown={[Function]}
+      onPointerEnter={[Function]}
+      onPointerLeave={[Function]}
+      onPointerMove={[Function]}
+      style={
+        {
+          "color": "#000",
+        }
+      }
+    >
+      Bolsa Brazuca
+      <svg
+        className="ds-navbar-icon"
+        fill="none"
+        height={20}
+        viewBox="0 0 10 6"
+        width={20}
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <path
+          d="M4.293 5.293L.707 1.707C.077 1.077.523 0 1.414 0h7.172c.89 0 1.337 1.077.707 1.707L5.707 5.293a1 1 0 01-1.414 0z"
+          fill="#fff"
+        />
+      </svg>
+    </button>
+  </li>
+</nav>
+`;

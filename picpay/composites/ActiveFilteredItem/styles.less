@@ -1,0 +1,77 @@
+@import "../../../src/picpay.less";
+
+.ActiveFilteredItem-Picpay {
+  border-radius: 12px;
+  padding: 16px 12px;
+  display: flex;
+  flex-direction: row;
+  min-height: 73px;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+  border: 1px solid transparent;
+  white-space: nowrap;
+  overflow: hidden;
+
+  .TextDayVariation {
+    .ds-percentage-container {
+      justify-content: flex-end;
+    }
+  }
+
+  &.bordered {
+    border: 1px solid var(--scale-200);
+  }
+
+  .ds-icon-container {
+    border-radius: 8px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .ds-query-part-container {
+    display: flex;
+    flex: 0.9;
+    max-width: 70%;
+  }
+
+  .ds-left-stack-container {
+    margin-left: 16px;
+    display: flex;
+    flex-direction: column;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    overflow: hidden;
+
+    .ds-stack-card-title {
+      font-size: 16px;
+      font-weight: 600;
+      max-width: 100%;
+      color: var(--scale-900);
+      text-overflow: ellipsis;
+      overflow: hidden;
+      margin-bottom: 4px;
+    }
+
+    .ds-tag-container {
+      border-radius: 4px;
+      padding: 4px;
+      max-width: min-content;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+      overflow: hidden;
+      font-weight: 500;
+
+      &.br {
+        background-color: var(--success-50);
+        color: var(--primary-500);
+      }
+
+      &.us {
+        background-color: var(--solid-50);
+        color: var(--solid-500);
+      }
+    }
+  }
+}

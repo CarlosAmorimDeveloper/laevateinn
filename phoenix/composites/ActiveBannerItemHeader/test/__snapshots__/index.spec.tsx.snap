@@ -1,0 +1,42 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`ActiveBannerItemHeader Should render tree of snapshot test in component 1`] = `
+<a
+  className="Link ActiveBannerItemHeader"
+  data-component="ActiveBannerItemHeader"
+  href="https://www.google.com/"
+  onClick={[Function]}
+  style={
+    {
+      "color": "inherit",
+      "fontSize": "inherit",
+      "textDecoration": "none",
+    }
+  }
+>
+  <div
+    className="ds-active-banner-logo-wrapper"
+    data-component="Box"
+  >
+    <div
+      className="ImageTicker ds-active-banner-top-image"
+      data-component="ImageTicker"
+      style={
+        {
+          "height": 96,
+          "width": 150,
+        }
+      }
+    >
+      <img
+        className="ds-image"
+        data-component="Image"
+        height={96}
+        onError={[Function]}
+        src="https://www.logotypes101.com/logos/801/E2011EFEC4B8F8284AEEF42D27BB95E0/jbs_.png"
+        width={150}
+      />
+    </div>
+  </div>
+</a>
+`;

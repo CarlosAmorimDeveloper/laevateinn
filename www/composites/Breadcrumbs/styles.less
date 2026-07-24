@@ -1,0 +1,58 @@
+@import ".././../../src/global.less";
+
+nav.ds-breadcrumbs-Institutional {
+  display: inline-block;
+
+  li.ds-breadcrumb {
+    font-size: 20px;
+    line-height: 160%;
+    letter-spacing: -0.03em;
+    list-style: none;
+    display: inline-block;
+
+    &:nth-child(n + 2) {
+      &::before {
+        content: " ";
+        display: inline-block;
+        font-weight: 900;
+        margin: 0px 8px;
+        width: 5px;
+        height: 10px;
+        background-size: 5px 10px;
+        background-image: url(../../Icons/ChevronRightGreen/chevron_right_green.svg);
+        background-repeat: no-repeat;
+      }
+    }
+
+    & > a {
+      color: #00cb00;
+      text-decoration: none;
+      font-weight: 400;
+    }
+  }
+
+  li.ds-breadcrumb:last-child > a {
+    font-weight: 700;
+  }
+
+  @media only screen and (max-width: 414px) {
+    li.ds-breadcrumb {
+      font-size: 1rem;
+      line-height: 120%;
+
+      &:nth-child(n + 2) {
+        &::before {
+          content: " ";
+          display: inline-block;
+          font-weight: 900;
+          margin: 0px 8px;
+          width: 5px;
+          height: 10px;
+          background-size: 5px 10px;
+          background-image: url(../../Icons/ChevronRightGreen/chevron_right_green.svg);
+          background-repeat: no-repeat;
+        }
+      }
+    }
+  }
+}

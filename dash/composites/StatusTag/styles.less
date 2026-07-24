@@ -1,0 +1,77 @@
+@import "../../../src/global.less";
+
+.StatusTag-Dash {
+  display: inline-flex;
+
+  &.active {
+    background-color: #ccf5cc;
+  }
+
+  &.blocked {
+    background-color: #ffdcd7;
+  }
+
+  &.canceled {
+    background-color: #ffdcd7;
+  }
+
+  &.inative {
+    background-color: #e4e4e4;
+  }
+
+  &.opened {
+    background-color: #e4e4e4;
+  }
+
+  &.resolved {
+    background-color: #d9e9cc;
+  }
+
+  &.in-progress {
+    background-color: #e0edf2;
+  }
+
+  p {
+    font-size: var(--font-size-note);
+    font-weight: 400;
+    line-height: 16px;
+  }
+
+  &.active p {
+    color: #00cb00;
+  }
+
+  &.blocked p {
+    color: #ff8177;
+  }
+
+  &.canceled p {
+    color: #992b1b;
+  }
+
+  &.inative p {
+    color: #ababab;
+  }
+
+  &.opened p {
+    color: #ababab;
+  }
+
+  &.resolved p {
+    color: #63a000;
+  }
+
+  &.in-progress {
+    color: var(#0078bb);
+  }
+
+  &.loading {
+    background-color: transparent;
+
+    .ds-status-tag-skeleton {
+      height: 32px;
+      width: 100px;
+      border-radius: 12px;
+    }
+  }
+}

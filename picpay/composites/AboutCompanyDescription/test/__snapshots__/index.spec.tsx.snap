@@ -1,0 +1,40 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`AboutCompanyDescription Should render tree of snapshot test in component 1`] = `
+<div
+  className="AboutCompanyDescription"
+  data-component="AboutCompanyDescription"
+>
+  <div>
+    <span
+      width={0}
+    >
+      <span />
+      <span>
+        O LCA Banco Original é ideal para investidores que querem resultados a médio e longo prazo e assim ficarem bem estabilizados financeiramente e felizes.
+      </span>
+      <span
+        style={
+          {
+            "left": 0,
+            "position": "fixed",
+            "top": 0,
+            "visibility": "hidden",
+          }
+        }
+      >
+        <span>
+          ... 
+          <a
+            className="ds-show-more-text"
+            href="#"
+            onClick={[Function]}
+          >
+            Mostrar mais
+          </a>
+        </span>
+      </span>
+    </span>
+  </div>
+</div>
+`;

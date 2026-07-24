@@ -1,0 +1,24 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`FixedIncomeItem Should render tree of snapshot test in component 1`] = `
+<div
+  className="Stripe-Picpay"
+  data-componenet="Stripe"
+  data-component="Box"
+  style={
+    {
+      "backgroundColor": "#9ADBC2",
+    }
+  }
+>
+  <p
+    className="ds-strip-description"
+    data-component="Text"
+  >
+    Este ativo está na sua 
+    <u>
+      Carteira
+    </u>
+  </p>
+</div>
+`;

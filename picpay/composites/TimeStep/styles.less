@@ -1,0 +1,66 @@
+@import "../../../src/picpay.less";
+
+.TimeStep-Picpay {
+  flex: 1;
+
+  &.loading {
+    .ds-timestep-skeleton {
+      height: 50px;
+    }
+  }
+
+  .ds-timeline-wrapper {
+    padding: 0px;
+    margin: 0px;
+  }
+
+  .ds-timeline-item::before {
+    content: none;
+  }
+
+  .ds-timelinedot-box {
+    width: 50px;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    border-radius: 50%;
+    margin: 6px 0px;
+    background: var(--success-50);
+  }
+
+  .ds-timelinedot-background {
+    background: var(--primary-500);
+    width: 29.07px;
+    height: var(--spacing-xl);
+  }
+
+  .ds-connector-background {
+    height: 57px;
+    background: var(--scale-200);
+  }
+
+  .ds-timeline-content {
+    display: flex;
+    align-items: center;
+    padding-right: 0px;
+    padding-top: 0px;
+    margin-top: -6px;
+  }
+
+  .ds-content {
+    flex: 1;
+    display: flex;
+    align-self: flex-start;
+    justify-content: space-between;
+  }
+
+  .ds-typography-label {
+    margin-top: 6px;
+    font-size: var(--font-size-note);
+    font-weight: 400;
+  }
+
+  .ds-image {
+    align-self: center;
+  }
+}

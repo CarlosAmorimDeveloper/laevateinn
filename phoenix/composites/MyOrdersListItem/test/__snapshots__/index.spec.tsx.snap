@@ -1,0 +1,120 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`MyOrdersListItem Should render tree of snapshot test in component 1`] = `
+<div
+  className="MyOrdersListItem execute"
+  data-component="MyOrdersListItem"
+>
+  <div
+    className="ds-container"
+    data-component="Box"
+  >
+    <div
+      className="ds-container-content"
+      data-component="Box"
+    >
+      <p
+        className="ds-ticker-name"
+        data-component="Text"
+      >
+        NIKE24
+      </p>
+      <div
+        className="ds-status-container"
+        data-component="Box"
+      >
+        <p
+          className="ds-status"
+          data-component="Text"
+          style={
+            {
+              "color": "execute",
+            }
+          }
+        >
+          Executada
+        </p>
+      </div>
+    </div>
+    <div
+      className="ds-list-item-container"
+      data-component="Box"
+    >
+      <p
+        className="ds-list-item-description"
+        data-component="Text"
+      >
+        Nike
+      </p>
+      <p
+        className="ds-list-item-value"
+        data-component="Text"
+      />
+    </div>
+    <div
+      className="ds-list-item-container"
+      data-component="Box"
+    >
+      <p
+        className="ds-list-item-description"
+        data-component="Text"
+      >
+        Tipo de pedido
+      </p>
+      <p
+        className="ds-list-item-value"
+        data-component="Text"
+      >
+        Compra
+      </p>
+    </div>
+    <div
+      className="ds-list-item-container"
+      data-component="Box"
+    >
+      <p
+        className="ds-list-item-description"
+        data-component="Text"
+      >
+        Quantidade
+      </p>
+      <p
+        className="ds-list-item-value"
+        data-component="Text"
+      >
+        200
+      </p>
+    </div>
+    <div
+      className="ds-list-item-container"
+      data-component="Box"
+    >
+      <p
+        className="ds-list-item-description"
+        data-component="Text"
+      >
+        Atualização
+      </p>
+      <p
+        className="ds-list-item-value"
+        data-component="Text"
+      >
+        11/04/2022 às 16:32
+      </p>
+    </div>
+  </div>
+  <div
+    className="ds-container-footer"
+    data-component="Box"
+    data-testid="my-orders-list-item-click"
+    onClick={[Function]}
+  >
+    <p
+      className="ds-text-footer"
+      data-component="Text"
+    >
+      Ver mais informações
+    </p>
+  </div>
+</div>
+`;

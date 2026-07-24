@@ -1,0 +1,110 @@
+@import "../../../src/picpay.less";
+
+.FixedIncomeItem-Picpay {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 16px;
+  background-color: var(--color-white);
+  max-width: 100%;
+  border: 1px solid var(--scale-200);
+  border-radius: 12px;
+
+  .ds-filter-buttons {
+    display: inline-flex;
+    flex-wrap: wrap;
+    margin-bottom: 8px;
+    gap: var(--spacing-sm);
+    .ds-buttons {
+      width: max-content;
+      padding: 4px 8px;
+      background: #e1faf0;
+      border-radius: 9px;
+      font-weight: 400;
+      font-size: var(--font-size-label);
+      line-height: 16px;
+      color: #136c4c;
+    }
+  }
+
+  .ds-title {
+    font-weight: 700;
+    font-size: var(--font-size-body);
+    line-height: 19px;
+    color: var(--scale-900);
+    margin-bottom: 6px;
+  }
+
+  .ds-description {
+    font-weight: 400;
+    color: #717171;
+    font-size: 12px;
+    line-height: 16px;
+    max-width: 200px;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+    overflow: hidden;
+    margin-bottom: 4px;
+  }
+
+  .ds-sub-description {
+    font-weight: 700;
+  }
+
+  .ds-info-icon {
+    position: absolute;
+    top: 32px;
+    align-self: flex-end;
+  }
+
+  .ds-values-container {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    margin-top: 14px;
+    padding-top: 16px;
+    border-top: 1px solid #ededed;
+    .ds-minimum-value {
+      display: flex;
+      flex-direction: column;
+      gap: var(--spacing-sm);
+      min-width: 80px;
+      flex: 0.8;
+      .ds-minimum-value-title {
+        font-weight: 400;
+        font-size: var(--font-size-note);
+        line-height: 17px;
+        color: var(--scale-900);
+      }
+      .ds-minimum-value-value {
+        font-weight: 700;
+        font-size: var(--font-size-body);
+        line-height: 19px;
+        color: var(--scale-900);
+        white-space: nowrap;
+        text-overflow: ellipsis;
+        overflow: hidden;
+      }
+    }
+
+    .ds-profitability-year {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      gap: var(--spacing-sm);
+      flex: 1;
+      .ds-profitability-year-title {
+        font-weight: 400;
+        font-size: var(--font-size-note);
+        line-height: 17px;
+        color: var(--scale-900);
+      }
+      .ds-profitability-year-percentage {
+        font-weight: 700;
+        font-size: var(--font-size-body);
+        line-height: 19px;
+        color: var(--primary-500);
+      }
+    }
+  }
+}

@@ -1,0 +1,108 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`AttendanceClientItem Should render tree of snapshot test in component 1`] = `
+<div
+  className="AttendanceClientItem"
+  data-component="AttendanceClientItem"
+>
+  <div
+    className="ds-attendance-item-container"
+    data-component="Box"
+  >
+    <div
+      className="ds-attendance-item-opening-box"
+      data-component="Box"
+    >
+      <p
+        data-component="Text"
+      >
+        10/09/2022
+      </p>
+    </div>
+    <div
+      className="ds-attendance-item-hour-box"
+      data-component="Box"
+    >
+      <p
+        data-component="Text"
+      >
+        13:15
+      </p>
+    </div>
+    <div
+      className="ds-attendance-item-box"
+      data-component="Box"
+    >
+      <p
+        data-component="Text"
+      >
+        Lady Gaga
+      </p>
+    </div>
+    <div
+      className="ds-attendance-item-type-box"
+      data-component="Box"
+    >
+      <p
+        data-component="Text"
+      >
+        Reclamação
+      </p>
+    </div>
+    <div
+      className="ds-attendance-item-what-box"
+      data-component="Box"
+    >
+      <p
+        data-component="Text"
+      >
+        Abertura de conta
+      </p>
+    </div>
+    <div
+      className="ds-attendance-item-problem-box"
+      data-component="Box"
+    >
+      <p
+        data-component="Text"
+      >
+        Erro no CPF que não apa...
+      </p>
+    </div>
+    <div
+      className="ds-attendance-item-solution-box"
+      data-component="Box"
+    >
+      <p
+        data-component="Text"
+      >
+        Logout/Login no App
+      </p>
+    </div>
+    <div
+      className="ds-attendance-item-status-box"
+      data-component="Box"
+    >
+      <div
+        className="StatusTag resolved"
+        data-component="StatusTag"
+        style={
+          {
+            "borderRadius": 16,
+            "paddingBottom": 8,
+            "paddingLeft": 16,
+            "paddingRight": 16,
+            "paddingTop": 8,
+          }
+        }
+      >
+        <p
+          data-component="Text"
+        >
+          Resolvido
+        </p>
+      </div>
+    </div>
+  </div>
+</div>
+`;

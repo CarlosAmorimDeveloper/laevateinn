@@ -1,0 +1,89 @@
+@import "../../../src/global.less";
+
+.InformCard-Phoenix {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  border: 1px solid #e0edf2;
+  border-radius: 16px;
+  padding-top: 20px;
+  padding-bottom: 27px;
+
+  .ds-header {
+    display: flex;
+    align-items: center;
+    padding-left: 24px;
+    margin-bottom: 4px;
+    justify-content: space-between;
+  }
+
+  .ds-title {
+    font-size: 20px;
+    line-height: 24px;
+    font-weight: 700;
+    color: var(--BASE_0);
+  }
+
+  .ds-icon-info {
+    margin-right: 18px;
+    height: 32px;
+    width: 32px;
+  }
+
+  .ds-box-description {
+    display: flex;
+    justify-content: space-between;
+    padding-bottom: 16px;
+  }
+
+  .ds-label {
+    font-size: var(--font-size-label);
+    line-height: 16px;
+    font-weight: 400;
+    color: #5c6e75;
+    padding-top: 24px;
+    padding-left: 24px;
+    max-width: 70%;
+  }
+
+  .ds-value {
+    font-size: var(--font-size-title-sm);
+    line-height: 32px;
+    font-weight: 700;
+    color: var(--BASE_0);
+    padding-left: 24px;
+    max-width: 70%;
+  }
+
+  .ds-title-right {
+    margin-right: 24px;
+    font-size: var(--font-size-label);
+    line-height: 16px;
+    font-weight: 400;
+    color: #0b3def;
+  }
+
+  p {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  &.loading {
+    .ds-skeleton-header {
+      height: 22px;
+      border-radius: 8px;
+      margin-bottom: 16px;
+      margin-right: 20px;
+      margin-left: 20px;
+    }
+
+    .ds-skeleton {
+      height: 62px;
+      border-radius: 8px;
+      margin-bottom: 16px;
+      margin-right: 20px;
+      margin-left: 20px;
+    }
+  }
+}

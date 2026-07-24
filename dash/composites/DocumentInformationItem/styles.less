@@ -1,0 +1,31 @@
+@import "../../../src/global.less";
+
+.DocumentInformationItem-Dash {
+  display: flex;
+  flex: 1;
+  align-items: center;
+  border: 1px solid #f9f9fa;
+  border-radius: 16px;
+  padding: 13px 16px;
+
+  p {
+    font-size: var(--font-size-body);
+    line-height: 16px;
+  }
+
+  .ds-document {
+    flex: 1;
+    min-width: 190px;
+  }
+
+  .ds-date {
+    flex: 1;
+  }
+
+  .ds-view,
+  .ds-upload {
+    flex: 1;
+    justify-content: center;
+    display: flex;
+  }
+}

@@ -1,0 +1,15 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`FilterButtonListItem Should render tree of snapshot test in component 1`] = `
+<div
+  className="FilterButtonListItem"
+  data-component="FilterButtonListItem"
+  onClick={[Function]}
+>
+  <p
+    data-component="Text"
+  >
+    title
+  </p>
+</div>
+`;

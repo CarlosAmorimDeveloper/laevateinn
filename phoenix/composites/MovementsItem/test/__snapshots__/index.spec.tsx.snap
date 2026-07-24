@@ -1,0 +1,113 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`MovementsItem Should render tree of snapshot test in component 1`] = `
+<div
+  className="MovementsItem"
+  data-component="MovementsItem"
+>
+  <div
+    className="ds-movements-box-date"
+    data-component="Box"
+  >
+    <p
+      data-component="Text"
+    >
+      10/09/2022
+    </p>
+  </div>
+  <div
+    className="ds-movements-box-hour"
+    data-component="Box"
+  >
+    <p
+      data-component="Text"
+    >
+      13:15
+    </p>
+  </div>
+  <div
+    className="ds-movements-box-type"
+    data-component="Box"
+  >
+    <p
+      data-component="Text"
+    >
+      Compra
+    </p>
+  </div>
+  <div
+    className="ds-movements-box-order-type"
+    data-component="Box"
+  >
+    <p
+      data-component="Text"
+    >
+      A mercado
+    </p>
+  </div>
+  <div
+    className="ds-movements-box-ticker"
+    data-component="Box"
+  >
+    <p
+      data-component="Text"
+    >
+      JBSS3
+    </p>
+  </div>
+  <div
+    className="ds-movements-box-ammount"
+    data-component="Box"
+  >
+    <p
+      data-component="Text"
+    >
+      100
+    </p>
+  </div>
+  <div
+    className="ds-movements-box-value"
+    data-component="Box"
+  >
+    <p
+      data-component="Text"
+    >
+      R$ 26,42
+    </p>
+  </div>
+  <div
+    className="ds-movements-box-total-value"
+    data-component="Box"
+  >
+    <p
+      data-component="Text"
+    >
+      R$ 100.000,00
+    </p>
+  </div>
+  <div
+    className="ds-movements-box-status"
+    data-component="Box"
+  >
+    <div
+      className="StatusTag in-progress"
+      data-component="StatusTag"
+      style={
+        {
+          "borderRadius": 16,
+          "paddingBottom": 8,
+          "paddingLeft": 16,
+          "paddingRight": 16,
+          "paddingTop": 8,
+        }
+      }
+    >
+      <p
+        data-component="Text"
+      >
+        Em andamento
+      </p>
+    </div>
+  </div>
+</div>
+`;

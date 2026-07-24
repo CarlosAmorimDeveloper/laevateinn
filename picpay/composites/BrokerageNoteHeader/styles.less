@@ -1,0 +1,89 @@
+@import "../../../src/picpay.less";
+
+.BrokerageNoteHeader-Picpay {
+  display: flex;
+  flex: 1;
+  padding: 8px 8px 16px 8px;
+  // justify-content: space-between;
+  // align-items: center;
+  border-bottom-width: 1px;
+  border-bottom-style: solid;
+  border-bottom-color: var(--scale-50);
+
+  &.loading {
+    .ds-skeleton {
+      width: 100%;
+      height: 50px;
+      border-radius: 8px;
+    }
+  }
+
+  .ds-container {
+    display: flex;
+    flex: 1;
+    justify-content: center;
+    width: 100%;
+  }
+
+  .ds-box-title {
+    display: flex;
+    flex: 1;
+    align-self: center;
+    margin-right: 25px;
+  }
+
+  .ds-title-date {
+    font-size: var(--font-size-label);
+    font-weight: 700;
+    line-height: 16px;
+  }
+
+  .ds-container-date {
+    display: flex;
+    flex: 1;
+    flex-direction: row;
+  }
+
+  .ds-icon {
+    margin-left: 8px;
+    margin-right: 8px;
+    margin-top: 2px;
+  }
+
+  .ds-text-container {
+    display: flex;
+    flex: 2;
+    justify-content: space-around;
+  }
+
+  .ds-separator {
+    display: flex;
+    flex: 1;
+    margin-right: 25px;
+  }
+
+  .ds-title-mail {
+    font-size: var(--font-size-label);
+    font-weight: 700;
+    line-height: 16px;
+  }
+
+  .ds-title-download {
+    font-size: var(--font-size-label);
+    font-weight: 700;
+    line-height: 16px;
+  }
+
+  .ds-box-text-view {
+    flex-wrap: wrap;
+    padding: 6px 0px 6px 8px;
+    align-items: center;
+    display: flex;
+  }
+
+  .ds-title-view {
+    font-size: var(--font-size-label);
+    font-weight: 700;
+    line-height: 16px;
+  }
+}

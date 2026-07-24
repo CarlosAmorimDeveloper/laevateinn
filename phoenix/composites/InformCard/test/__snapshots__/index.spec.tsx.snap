@@ -1,0 +1,136 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`InformCard Should render tree of snapshot test in component 1`] = `
+<div
+  className="InformCard"
+  data-component="InformCard"
+>
+  <div
+    className="ds-header"
+    data-component="Box"
+  >
+    <p
+      className="ds-title"
+      data-component="Text"
+    >
+      Atividades
+    </p>
+    <a
+      className="Link"
+      data-testid="inform-card-active-info-click"
+      href="://"
+      onClick={[Function]}
+    >
+      <svg
+        className="ds-icon-info"
+        fill="none"
+        height={16}
+        viewBox="0 0 32 32"
+        width={16}
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <circle
+          cx={16}
+          cy={16}
+          r={7.5}
+          stroke="#000000"
+        />
+        <path
+          d="M19.483 18.062v1.26c-.138.044-.28.075-.424.093-.214.034-.43.05-.647.05a3.856 3.856 0 01-1.897-.426 2.923 2.923 0 01-1.16-1.153 10.14 10.14 0 01-1.294 1.505h-1.86c.721-.795 1.248-1.385 1.58-1.77.276-.313.534-.64.773-.978.17-.235.303-.491.397-.76v-1.378h1.585v1.64c-.041.543.15 1.077.53 1.491.204.18.446.317.71.405.265.087.547.123.827.104.296 0 .59-.027.88-.083zM14.82 13.62a.836.836 0 01-.254-.307.77.77 0 01-.075-.379.772.772 0 01.074-.38.838.838 0 01.255-.31c.268-.175.594-.26.922-.241.33-.019.655.066.926.24.112.08.2.186.259.306.058.12.084.252.076.383a.76.76 0 01-.076.382.828.828 0 01-.26.307c-.278.156-.598.239-.924.239-.326 0-.646-.083-.924-.24z"
+          fill="#000000"
+        />
+      </svg>
+    </a>
+  </div>
+  <p
+    className="ds-label"
+    data-component="Text"
+  >
+    Ativos brazucas
+  </p>
+  <div
+    className="ds-box-description"
+    data-component="Box"
+  >
+    <p
+      className="ds-value"
+      data-component="Text"
+    >
+      12
+    </p>
+    <a
+      className="Link"
+      data-testid="inform-card-active-value-click"
+      href="://"
+      onClick={[Function]}
+    >
+      <p
+        className="ds-title-right"
+        data-component="Text"
+      >
+        Ver
+      </p>
+    </a>
+  </div>
+  <p
+    className="ds-label"
+    data-component="Text"
+  >
+    Ordens em aberto
+  </p>
+  <div
+    className="ds-box-description"
+    data-component="Box"
+  >
+    <p
+      className="ds-value"
+      data-component="Text"
+    >
+      3
+    </p>
+    <a
+      className="Link"
+      data-testid="inform-card-order-click"
+      href="://"
+      onClick={[Function]}
+    >
+      <p
+        className="ds-title-right"
+        data-component="Text"
+      >
+        Ver
+      </p>
+    </a>
+  </div>
+  <p
+    className="ds-label"
+    data-component="Text"
+  >
+    Lançamento futuros
+  </p>
+  <div
+    className="ds-box-description"
+    data-component="Box"
+  >
+    <p
+      className="ds-value"
+      data-component="Text"
+    >
+      R$ 0,00
+    </p>
+    <a
+      className="Link"
+      data-testid="inform-card-safe-off-click"
+      href="://"
+      onClick={[Function]}
+    >
+      <p
+        className="ds-title-right"
+        data-component="Text"
+      >
+        Ver
+      </p>
+    </a>
+  </div>
+</div>
+`;

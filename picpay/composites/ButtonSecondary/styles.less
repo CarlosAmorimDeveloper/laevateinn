@@ -1,0 +1,43 @@
+@import "../../../src/picpay.less";
+
+.ButtonSecondary-Picpay {
+  border: none;
+  border-radius: 12px;
+  background-color: var(--scale-50);
+  align-items: center;
+  justify-content: center;
+  display: inline-flex;
+  padding: 13px;
+  width: 100%;
+  color: var(--scale-900);
+  font-weight: 700;
+  font-size: var(--font-size-body);
+  line-height: 21px;
+
+  svg {
+    margin-left: 10px;
+    margin-right: 10px;
+  }
+
+  p {
+    max-width: 90%;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  &:hover {
+    background: linear-gradient(
+        0deg,
+        rgba(154, 219, 194, 0.25),
+        rgba(154, 219, 194, 0.25)
+      ),
+      var(--scale-50);
+  }
+
+  &.disabled {
+    background-color: var(--scale-200);
+    opacity: 0.32;
+    color: var(--scale-900);
+  }
+}

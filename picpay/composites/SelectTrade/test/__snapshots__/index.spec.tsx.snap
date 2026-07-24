@@ -1,0 +1,50 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`SelectTrade Should render tree of snapshot test in component 1`] = `
+<div
+  className="SelectTrade"
+  data-component="SelectTrade"
+  onClick={[Function]}
+>
+  <div
+    className="CheckboxCircle ds-checkbox"
+    data-component="CheckboxCircle"
+  >
+    <div
+      className="ds-container"
+    >
+      <div
+        className="ds-round"
+      >
+        <input
+          checked={false}
+          disabled={true}
+          id="checkbox"
+          onChange={[Function]}
+          type="checkbox"
+        />
+        <label
+          htmlFor="checkbox"
+        />
+      </div>
+    </div>
+  </div>
+  <div
+    className="ds-container"
+    data-component="Box"
+  >
+    <p
+      className="ds-title"
+      data-component="Text"
+    >
+      Limitada
+    </p>
+    <p
+      className="ds-description"
+      data-component="Text"
+    >
+      Para comprar esse ativo por um preço acima do atual
+    </p>
+  </div>
+</div>
+`;

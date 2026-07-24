@@ -1,0 +1,56 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`ExtractItem Should render tree of snapshot test in component 1`] = `
+<div
+  className="ExtractItem"
+  data-component="ExtractItem"
+>
+  <svg
+    fill="none"
+    height={26}
+    viewBox="0 0 28 27"
+    width={26}
+    xmlns="http://www.w3.org/2000/svg"
+  >
+    <path
+      d="M14 .6C6.64.6.667 6.428.667 13.606.667 20.783 6.64 26.609 14 26.609s13.333-5.826 13.333-13.004S21.36.6 14 .6zm0 23.408c-5.88 0-10.667-4.668-10.667-10.403S8.12 3.202 14 3.202 24.666 7.87 24.666 13.605 19.88 24.008 14 24.008zm1.187-11.573c-2.374-.768-3.52-1.249-3.52-2.471 0-1.327 1.48-1.808 2.413-1.808 1.746 0 2.386 1.288 2.533 1.743l2.107-.871a4.526 4.526 0 00-3.547-2.9V4.502H12.84v1.639c-3.467.728-3.493 3.706-3.493 3.849 0 2.952 3 3.784 4.466 4.304 2.107.728 3.04 1.392 3.04 2.64 0 1.47-1.4 2.094-2.64 2.094-2.426 0-3.12-2.432-3.2-2.718L8.8 17.18c.84 2.848 3.04 3.615 4.026 3.85v1.677h2.334v-1.613c.693-.117 4.026-.767 4.026-4.187.014-1.808-.8-3.394-4-4.473z"
+      fill="#00CC00"
+    />
+  </svg>
+  <p
+    className="ds-extract-item-title"
+    data-component="Text"
+  >
+    Grana recebida | TED
+  </p>
+  <div
+    className="ds-extract-item-content"
+    data-component="Box"
+  >
+    <p
+      className="ds-extract-item-description"
+      data-component="Text"
+    >
+      Natasha Romanova
+    </p>
+    <p
+      className="ds-extract-item-description"
+      data-component="Text"
+    >
+      Banco original
+    </p>
+  </div>
+  <p
+    className="ds-extract-item-date"
+    data-component="Text"
+  >
+    11 Mar
+  </p>
+  <p
+    className="ds-extract-item-value"
+    data-component="Text"
+  >
+    R$ 12.000,00
+  </p>
+</div>
+`;

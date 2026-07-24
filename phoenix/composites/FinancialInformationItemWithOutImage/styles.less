@@ -1,0 +1,46 @@
+@import "../../../src/global.less";
+
+.FinancialInformationItemWithOutImage-Phoenix {
+  border-radius: 12px;
+  border: 1px solid #e0edf2;
+  padding: 16px 31px 16px 31px;
+  background-color: var(--BASE_100);
+  display: inline-flex;
+  flex-direction: column;
+  justify-content: center;
+  max-width: 85%;
+
+  .ds-skeleton-container {
+    width: 150px;
+    height: 32px;
+    border-radius: 12px;
+  }
+
+  .ds-container {
+    border-left-style: solid;
+    border-left-width: 1px;
+    border-left-color: #00cc00;
+    padding-left: 16px;
+  }
+
+  .ds-title {
+    font-size: var(--font-size-label);
+    line-height: 16px;
+    font-weight: 700;
+    color: #6d6d6d;
+    text-align: left;
+  }
+
+  .ds-value {
+    font-size: var(--font-size-note);
+    line-height: 16px;
+    font-weight: 400;
+    color: var(--BASE_0);
+  }
+
+  p {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+}

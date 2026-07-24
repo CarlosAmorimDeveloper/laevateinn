@@ -1,0 +1,76 @@
+@import "../../../src/global.less";
+
+.UploadFile-Phoenix {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+
+  .ds-upload-file-labels-wrapper {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .ds-upload-file-title {
+    font-size: var(--font-size-body);
+    line-height: 24px;
+    color: var(--BASE_0);
+    font-weight: 400;
+  }
+
+  &.titleHasBold {
+    .ds-upload-file-title {
+      font-weight: 700;
+    }
+  }
+
+  .ds-upload-file-description {
+    font-size: var(--font-size-note);
+    line-height: 20px;
+    font-weight: 700;
+    color: #6b7280;
+    text-align: center;
+  }
+
+  .ds-upload-file-button {
+    margin-top: 12px;
+    width: 287px;
+    border-radius: 16px;
+  }
+
+  .ds-upload-file-button-name {
+    font-size: var(--font-size-body);
+    line-height: 24px;
+    font-weight: 400;
+    color: var(--BASE_100);
+  }
+
+  &.loading {
+    .ds-upload-file-skeleton-icon {
+      width: 43px;
+      height: 54px;
+      border-radius: 8px;
+    }
+
+    .ds-upload-file-skeleton-title {
+      margin-top: 5px;
+      height: 24px;
+      width: 287px;
+      border-radius: 8px;
+    }
+
+    .ds-upload-file-skeleton-description {
+      width: 184px;
+      height: 20px;
+      margin-top: 4px;
+      border-radius: 8px;
+    }
+
+    .ds-upload-file-skeleton-button {
+      margin-top: 12px;
+      width: 287px;
+      border-radius: 16px;
+      height: 48px;
+    }
+  }
+}

@@ -1,0 +1,54 @@
+@import "../../../src/global.less";
+
+.DualSelector-Phoenix {
+  display: inline-flex;
+
+  .ds-selector-left {
+    padding: 4px 10px;
+    border-top-left-radius: 16px;
+    border-bottom-left-radius: 16px;
+    border: 1px solid var(--BASE_0);
+    background-color: var(--BASE_100);
+    color: var(--BASE_0);
+    font-size: var(--font-size-note);
+    font-weight: 400;
+    line-height: 24px;
+    min-width: 49px;
+    min-height: 32px;
+  }
+
+  .ds-selector-right {
+    padding: 4px 10px;
+    align-items: center;
+    border-top-right-radius: 16px;
+    border-bottom-right-radius: 16px;
+    border: 1px solid var(--BASE_0);
+    background-color: var(--BASE_0);
+    color: var(--BASE_100);
+    line-height: 24px;
+    font-size: var(--font-size-note);
+    font-weight: 700;
+    min-width: 49px;
+    min-height: 32px;
+  }
+
+  &.isOn {
+    .ds-selector-left {
+      background-color: var(--BASE_0);
+      color: var(--BASE_100);
+    }
+
+    .ds-selector-right {
+      background-color: var(--BASE_100);
+      color: var(--BASE_0);
+    }
+  }
+
+  &.loading {
+    .ds-selector-skeleton {
+      height: 34px;
+      width: 98px;
+      border-radius: 16px;
+    }
+  }
+}

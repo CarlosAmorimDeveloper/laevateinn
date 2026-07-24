@@ -1,0 +1,59 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`FixedIncomeCard Should render tree of snapshot test in component 1`] = `
+<div
+  className="FixedIncomeCard"
+  data-component="FixedIncomeCard"
+  onClick={[Function]}
+>
+  <div
+    data-component="Box"
+  >
+    <div
+      className="fixed-tag-container"
+      data-component="Box"
+    >
+      <p
+        className="fixed-tag-name"
+        data-component="Text"
+      >
+        Prefixado jun/2032
+      </p>
+    </div>
+    <div
+      className="fixed-card-content"
+      data-component="Box"
+    >
+      <p
+        className="fixed-card-value"
+        data-component="Text"
+      >
+        LCA Banco Original
+      </p>
+      <p
+        className="fixed-card-description"
+        data-component="Text"
+      >
+        103,50% do CDI
+      </p>
+    </div>
+  </div>
+  <div
+    className="fixed-card-value-wrapper"
+    data-component="Box"
+  >
+    <p
+      className="fixed-card-value-label"
+      data-component="Text"
+    >
+      Valor mínimo
+    </p>
+    <p
+      className="fixed-card-value"
+      data-component="Text"
+    >
+      R$ 4.830,50
+    </p>
+  </div>
+</div>
+`;

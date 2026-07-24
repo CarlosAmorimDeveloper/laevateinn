@@ -1,0 +1,32 @@
+@import "../../../src/picpay.less";
+
+.TextBalance-Picpay {
+  display: flex;
+
+  color: var(--color-black);
+
+  div {
+    margin-right: 12px;
+  }
+
+  .ds-sub-title {
+    font-size: var(--font-size-label);
+  }
+
+  .ds-value {
+    font-size: var(--font-size-body);
+    font-weight: 600;
+  }
+
+  .ds-sensitive-info {
+    width: 70px;
+    height: 16px;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+  }
+
+  &.whiteText {
+    color: var(--color-white);
+  }
+}

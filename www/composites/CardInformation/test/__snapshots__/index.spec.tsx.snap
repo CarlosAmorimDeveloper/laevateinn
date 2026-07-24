@@ -1,0 +1,85 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`CardInformation Should render tree of snapshot test in component 1`] = `
+<div
+  className="CardInformation"
+  data-component="CardInformation"
+  onMouseOut={[Function]}
+  onMouseOver={[Function]}
+>
+  <div
+    className="ds-card-information-icon-wrapper"
+    data-component="Box"
+    style={
+      {
+        "backgroundColor": "#E4E4E4",
+        "borderColor": "transparent",
+        "borderStyle": "solid",
+        "borderWidth": 1,
+      }
+    }
+  >
+    <img
+      className="ds-card-information-icon"
+      data-component="Image"
+      src="chart_box_plus_outline.svg"
+    />
+  </div>
+  <h3
+    className="ds-card-information-title"
+  >
+    Comece a investir com pouca grana
+  </h3>
+  <div
+    className="ds-card-information-description"
+    data-component="Box"
+  >
+    Com apenas R$5 você investe e vira sócio de grandes marcas. Bora Investir!
+  </div>
+  <a
+    className="Link"
+    href="://"
+  >
+    <button
+      className="Button tertiary"
+      data-component="ButtonReact"
+      onClick={[Function]}
+      style={
+        {
+          "alignItems": "center",
+          "display": "flex",
+          "paddingLeft": 0,
+        }
+      }
+    >
+      <div
+        data-component="Box"
+      >
+        <p
+          data-component="Text"
+          style={
+            {
+              "fontSize": 16,
+              "fontWeight": "600",
+            }
+          }
+        >
+          Abrir sua conta
+        </p>
+        <img
+          data-component="Image"
+          src="arrow_right_black.svg"
+          style={
+            {
+              "alignSelf": "center",
+              "height": 20,
+              "marginLeft": 8,
+              "width": 20,
+            }
+          }
+        />
+      </div>
+    </button>
+  </a>
+</div>
+`;

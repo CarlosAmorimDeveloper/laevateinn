@@ -1,0 +1,32 @@
+@import "../../../src/global.less";
+
+.FilterButtonListItem-Dash {
+  border-radius: 36px;
+  background-color: #f3f4f6;
+  display: flex;
+  align-items: center;
+  padding: 8px 16px;
+
+  p {
+    font-size: var(--font-size-note);
+    line-height: 16px;
+    font-weight: 600;
+    color: #6b7280;
+    text-align: center;
+  }
+
+  &.selected {
+    background-color: #131313;
+
+    p {
+      color: var(--BASE_100);
+    }
+  }
+
+  .ds-pointer {
+    width: 8px;
+    height: 8px;
+    border-radius: 8px;
+    margin-left: 10px;
+  }
+}

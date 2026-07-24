@@ -1,0 +1,35 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Breadcrumbs Should render tree of snapshot test in component 1`] = `
+<nav
+  className="ds-breadcrumbs"
+>
+  <li
+    className="ds-breadcrumb"
+  >
+    <a
+      href="/route"
+    >
+      Route
+    </a>
+  </li>
+  <li
+    className="ds-breadcrumb"
+  >
+    <a
+      href="/route2"
+    >
+      Route2
+    </a>
+  </li>
+  <li
+    className="ds-breadcrumb"
+  >
+    <a
+      href="/route3"
+    >
+      Route3
+    </a>
+  </li>
+</nav>
+`;

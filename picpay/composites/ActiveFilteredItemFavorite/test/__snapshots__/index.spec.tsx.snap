@@ -1,0 +1,94 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`ActiveFilteredItemFavorite Should render tree of snapshot test in component 1`] = `
+<div
+  className="ActiveFilteredItemFavorite bordered"
+  data-component="ActiveFilteredItemFavorite"
+  data-testid="active-filtered-item-loading"
+  style={
+    {
+      "display": "none",
+      "opacity": 0,
+    }
+  }
+>
+  <div
+    className="ds-query-part-container"
+    data-component="Box"
+    data-testid="active-filtered-item-favorite-click"
+  >
+    <div
+      className="ds-icon-container"
+      data-component="Box"
+    >
+      <div
+        className="ImageTicker"
+        data-component="ImageTicker"
+      >
+        <img
+          className="ds-image"
+          data-component="Image"
+          data-testid="image-ticker-on-error"
+          onError={[Function]}
+          src="https://www.logotypes101.com/logos/801/E2011EFEC4B8F8284AEEF42D27BB95E0/jbs_.png"
+        />
+      </div>
+    </div>
+    <div
+      className="ds-left-stack-container"
+      data-component="Box"
+    >
+      <p
+        className="ds-stack-card-title"
+        data-component="Text"
+      >
+        Bolsa Gringa
+      </p>
+      <p
+        className="ds-tag-container-favorite br"
+        data-component="Text"
+      >
+        JBSS3
+      </p>
+    </div>
+  </div>
+  <div
+    data-component="BoxAnimated"
+    style={
+      {
+        "display": "none",
+        "flex": 0,
+        "justifyContent": "normal",
+        "maxWidth": "40%",
+        "opacity": 0,
+      }
+    }
+  >
+    <div
+      className="ds-right-container"
+      data-component="Box"
+    >
+      <p
+        className="ds-stack-card-value"
+        data-component="Text"
+      >
+        100
+      </p>
+      <div
+        className="TextPercentVariation"
+        data-component="TextPercentVariation"
+      >
+        <div
+          className="ds-percentage-container"
+          data-component="Box"
+        >
+          <p
+            className="ds-percentage"
+            data-component="Text"
+          />
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;

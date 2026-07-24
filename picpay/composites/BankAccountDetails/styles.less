@@ -1,0 +1,101 @@
+@import "../../../src/picpay.less";
+
+.BankAccountDetails-Picpay {
+  display: flex;
+  justify-content: space-between;
+  border-radius: 12px;
+  border-style: solid;
+  border-width: 1px;
+  border-color: var(--secondary-500);
+  padding: 16px;
+
+  .ds-container {
+    display: flex;
+    flex: 1;
+    max-width: 100%;
+  }
+
+  .ds-box-ticker-image {
+    display: flex;
+  }
+
+  .ds-ticker-image {
+    width: 40px;
+    height: 40px;
+    margin-right: 16px;
+  }
+
+  .ds-informations {
+    flex: 1;
+    align-self: flex-start;
+    max-width: 70%;
+  }
+
+  .ds-title {
+    font-size: var(--font-size-body);
+    font-weight: 700;
+    line-height: 19px;
+  }
+
+  .ds-name {
+    font-size: var(--font-size-label);
+    font-weight: 400;
+    line-height: 16px;
+  }
+
+  .ds-agency {
+    font-size: var(--font-size-label);
+    font-weight: 400;
+    line-height: 16px;
+  }
+
+  .ds-account {
+    font-size: var(--font-size-label);
+    font-weight: 400;
+    line-height: 16px;
+  }
+
+  .ds-box-icon {
+    display: flex;
+    flex: 0.5;
+    justify-content: flex-end;
+  }
+
+  p {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  &.loading {
+    border-radius: none;
+    border-style: none;
+    border-width: none;
+    border-color: none;
+
+    .ds-skeleton-ticker {
+      width: 40px;
+      height: 40px;
+      border-radius: 8px;
+    }
+
+    .ds-skeleton-box-info {
+      flex: 1;
+      align-self: flex-start;
+      max-width: 85%;
+      padding-left: 10px;
+    }
+
+    .ds-skeleton-informations {
+      width: 170px;
+      height: 67px;
+      border-radius: 8px;
+    }
+
+    .ds-skeleton-icon {
+      width: 30px;
+      height: 30px;
+      border-radius: 8px;
+    }
+  }
+}

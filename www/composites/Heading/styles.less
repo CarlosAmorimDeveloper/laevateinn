@@ -1,0 +1,61 @@
+@import "../../../src/global.less";
+
+.Heading-Institutional {
+  .ds-title-heading {
+    color: var(--BASE_100);
+    white-space: pre-line;
+    font-weight: 600;
+    font-size: var(--font-size-title-lg);
+  }
+
+  .ds-description-heading {
+    color: var(--BASE_100);
+    font-weight: 400;
+    white-space: pre-line;
+    font-size: var(--font-size-body);
+    line-height: 26px;
+    text-align: center;
+    width: 478px;
+  }
+
+  &.dark {
+    .ds-title-heading {
+      color: var(--BASE_0);
+    }
+  }
+
+  &.dark {
+    .ds-description-heading {
+      color: var(--BASE_0);
+    }
+  }
+
+  @media screen and (min-width: 600px) and (max-width: 1200px) {
+    .ds-title-heading {
+      font-size: var(--font-size-title-lg);
+      text-align: center;
+    }
+
+    .ds-description-heading {
+      font-size: var(--font-size-body);
+      line-height: 26px;
+      text-align: center;
+    }
+  }
+
+  @media screen and (max-width: 600px) {
+    .ds-title-heading {
+      font-size: var(--font-size-title-md);
+      letter-spacing: -0.03em;
+      text-align: center;
+    }
+
+    .ds-description-heading {
+      font-size: var(--font-size-body);
+      text-align: center;
+      letter-spacing: 0em;
+      line-height: 26px;
+      width: 327px;
+    }
+  }
+}

@@ -1,0 +1,62 @@
+@import "../../../src/picpay.less";
+
+.TextPercentVariation-Picpay {
+  .ds-percentage {
+    color: var(--primary-500);
+    font-size: var(--font-size-note);
+    line-height: 16px;
+    max-width: 90%;
+
+    &.value {
+      color: var(--critical-500);
+    }
+
+    .us:not(&.value) {
+      color: var(--solid-500);
+    }
+  }
+
+  &.hasRightIcon .ds-percentage {
+    margin-left: 0px;
+    margin-right: 8px;
+  }
+
+  &.hasLeftIcon .ds-percentage {
+    margin-left: 6px;
+  }
+
+  .ds-percentage-container {
+    display: flex;
+  }
+
+  .ds-percent-variation-arrow-wrapper {
+    display: flex;
+    align-items: center;
+  }
+
+  .ds-percent-variation-pointer-wrapper {
+    align-items: center;
+    justify-content: center;
+    display: flex;
+  }
+
+  &.isNegative {
+    .ds-percentage {
+      color: var(--critical-500);
+    }
+  }
+
+  &.us:not(&.value) {
+    .ds-percentage {
+      color: var(--solid-500);
+    }
+  }
+
+  &.loading {
+    .ds-skeleton {
+      width: 74px;
+      height: 18px;
+      border-radius: 4px;
+    }
+  }
+}

@@ -1,0 +1,76 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Highlights Should render tree of snapshot test in component 1`] = `
+<div
+  className="Highlights"
+  data-component="Highlights"
+>
+  <div
+    data-component="Box"
+  >
+    <div
+      className="ds-highlight-icon-container"
+      data-component="Box"
+    >
+      <div
+        className="ImageTicker ds-highlights-image"
+        data-component="ImageTicker"
+      >
+        <img
+          className="ds-image"
+          data-component="Image"
+          data-testid="image-ticker-on-error"
+          onError={[Function]}
+          src="https://s3-alpha-sig.figma.com/img/2634/bde4/e232a455622ab573197bc1b0fac3350e?Expires=1664755200&Signature=Ko5AjTDAJ5vyVt0jUOfECdWA8nfRTem~CcQRJNKyd6sr~6I~BJIQHsbLSFALFu4722vbRvBzJgo9fw5GNtH9L53WEjvrtNWyAT1Ng1BUdePNAtGqedBKir6NiDAHGn1NDVxVN3YbcpfFxp7mAnIkEHWOuS3uPLFB7gFVqYn48n~0nOdRwaJCyqeY-MuPopng6Wojv9DUof4-6c-Y2h75Fjh-y-go2LvoNlj9qp6-cG7cV58PfHK2SRu2qjTdogKOrhc8IBWHRFk6cf7001kCAiTDgNfY-SD9hPc6SMvqqHtKuGPTeN1QOXqMl3zVqrV6HThWpKYvdTeFGDMrw7bI7Q__&Key-Pair-Id=APKAINTVSUGEWH5XD5UA"
+        />
+      </div>
+    </div>
+    <p
+      className="ds-highlight-title"
+      data-component="Text"
+    >
+      Ambev
+    </p>
+    <p
+      className="ds-tag-container br"
+      data-component="Text"
+    >
+      ABEV3
+    </p>
+  </div>
+  <div
+    className="ds-variation-wrapper"
+    data-component="Box"
+  >
+    <div
+      className="TextDayVariation isNegative"
+      data-component="Box"
+    >
+      <p
+        className="ds-price"
+        data-component="Text"
+      >
+        R$ 14,76
+      </p>
+      <div
+        className="ds-percentage-container"
+        data-component="Box"
+      >
+        <img
+          data-component="Image"
+          height={16}
+          src="down.webp"
+          width={16}
+        />
+        <p
+          className="ds-percentage"
+          data-component="Text"
+        >
+          -0,41
+          %
+        </p>
+      </div>
+    </div>
+  </div>
+</div>
+`;

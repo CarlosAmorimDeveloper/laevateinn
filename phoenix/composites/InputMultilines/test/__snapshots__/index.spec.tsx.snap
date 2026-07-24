@@ -1,0 +1,22 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`InputMultilines Should render tree of snapshot test in component 1`] = `
+<div
+  className="InputMultilines"
+  data-component="InputMultilines"
+>
+  <textarea
+    className="ds-text-area"
+    cols={50}
+    placeholder=""
+    rows={10}
+    wrap="soft"
+  />
+  <p
+    className="ds-label"
+    data-component="Text"
+  >
+    Observação
+  </p>
+</div>
+`;

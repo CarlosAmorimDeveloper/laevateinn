@@ -1,0 +1,74 @@
+@import "../../../src/picpay.less";
+
+.FooterTradeItem-Picpay {
+  border-top-width: 1px;
+  border-top-color: var(--scale-50);
+  border-top-style: solid;
+  padding-top: 16px;
+  background-color: var(--color-white);
+
+  .ds-container-loading {
+    display: flex;
+    justify-content: space-between;
+  }
+
+  .ds-title-subtotal-loading {
+    padding-right: 16px;
+    align-self: center;
+    width: 40%;
+  }
+
+  .ds-input-subtotal-loading {
+    height: 17px;
+    margin-bottom: 5px;
+    border-radius: 5px;
+  }
+
+  .ds-label-subtotal-loading {
+    height: 17px;
+    border-radius: 5px;
+  }
+
+  .ds-button-container-loading {
+    align-self: center;
+    width: 60%;
+  }
+
+  .ds-button-loading {
+    height: 45px;
+    border-radius: 5px;
+  }
+
+  .ds-container {
+    display: flex;
+    justify-content: space-between;
+  }
+
+  .ds-footer-wrapper {
+    padding-right: 16px;
+    align-self: center;
+    max-width: 60%;
+    flex-wrap: nowrap;
+  }
+
+  .ds-input-subtotal {
+    line-height: 21px;
+    font-weight: 700;
+    font-size: var(--font-size-body);
+    color: var(--scale-900);
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  .ds-label-subtotal {
+    line-height: 18px;
+    font-weight: 400;
+    font-size: var(--font-size-note);
+    color: var(--scale-900);
+  }
+
+  .ds-button-container {
+    width: 160px;
+  }
+}

@@ -1,0 +1,26 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`CheckboxCircle Should render tree of snapshot test in component 1`] = `
+<div
+  className="CheckboxCircle"
+  data-component="CheckboxCircle"
+>
+  <div
+    className="ds-container"
+  >
+    <div
+      className="ds-round"
+    >
+      <input
+        checked={false}
+        id="checkbox"
+        onChange={[Function]}
+        type="checkbox"
+      />
+      <label
+        htmlFor="checkbox"
+      />
+    </div>
+  </div>
+</div>
+`;

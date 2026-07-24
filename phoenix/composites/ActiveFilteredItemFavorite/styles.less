@@ -1,0 +1,31 @@
+@import "../../../src/global.less";
+
+.ActiveFilteredItemFavorite-Phoenix {
+  border: 1px solid #ccf5cc;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  justify-content: center;
+  border-radius: 16px;
+  background-color: #ccf5cc;
+
+  .ds-favorite-item {
+    flex: 1;
+    margin: 0px;
+    background-color: var(--BASE_100);
+  }
+
+  .ds-favorite-heart-wrapper {
+    display: flex;
+    width: 32px;
+    justify-content: center;
+  }
+
+  &.loading {
+    border: none;
+
+    .ds-favorite-heart-wrapper {
+      display: none;
+    }
+  }
+}

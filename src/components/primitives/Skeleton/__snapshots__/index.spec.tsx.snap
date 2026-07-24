@@ -1,0 +1,15 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Skeleton Should render tree of snapshot test in component 1`] = `
+<div
+  className="Skeleton"
+  data-component="Skeleton"
+  style={
+    {
+      "borderRadius": 8,
+      "height": 16,
+      "width": 100,
+    }
+  }
+/>
+`;

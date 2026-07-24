@@ -1,0 +1,35 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Profitability Should render tree of snapshot test in component 1`] = `
+<div
+  className="Profitability"
+  data-component="Profitability"
+>
+  <div
+    className="ds-profitability-value-wrapper"
+    data-component="Box"
+  >
+    <p
+      data-component="Text"
+    >
+      70
+    </p>
+    <p
+      data-component="Text"
+    >
+      (
+      0.03%
+      )
+    </p>
+  </div>
+  <div
+    className="ds-profitability-bar"
+    data-component="Box"
+  />
+  <p
+    data-component="Text"
+  >
+    Hoje
+  </p>
+</div>
+`;

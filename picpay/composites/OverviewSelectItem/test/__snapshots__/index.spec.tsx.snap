@@ -1,0 +1,44 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`OverviewSelectItem Should render tree of snapshot test in component 1`] = `
+<div
+  className="OverviewSelectItem all"
+  data-component="OverViewSelectItem"
+  onClick={[Function]}
+>
+  <div
+    className="ds-overview-wrapper"
+    data-component="Box"
+  >
+    <div
+      className="ds-overview-content"
+      data-component="Box"
+    >
+      <svg
+        fill="none"
+        height={16}
+        viewBox="0 0 24 24"
+        width={22}
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <path
+          clipRule="evenodd"
+          d="M20.17 9.619a.948.948 0 00.95-.953V5.81a.953.953 0 00-.65-.903l-8.55-2.857a.95.95 0 00-.6 0L2.77 4.906a.95.95 0 00-.65.903v2.857a.954.954 0 00.95.953h.95v6.842a2.846 2.846 0 00-1.9 2.682v1.905a.954.954 0 00.95.952h11.856a2.396 2.396 0 01-1.556-1.905H4.02v-.952a.955.955 0 01.95-.953h7.603l-1.26-1.244-.01-.011a2.398 2.398 0 01-.45-.65H9.72V9.62h3.8v2.043a2.419 2.419 0 011.9.068V9.619h1.9v3.235h1.165c.251 0 .5.039.735.114v-3.35h.95zM5.92 16.286V9.619h1.9v6.667h-1.9zm-1.9-8.572V6.496l7.6-2.54 7.6 2.54v1.218H4.02zm9.724 9.525l-1.364-1.348a.896.896 0 01-.192-.297.889.889 0 010-.683.897.897 0 01.191-.297l1.365-1.348a.914.914 0 01.996-.197c.111.046.212.113.296.197a.894.894 0 01.119 1.088h3.33c.241 0 .473.094.643.263a.894.894 0 010 1.271.915.915 0 01-.643.264h-3.33a.89.89 0 01-.119 1.087.91.91 0 01-.646.266.92.92 0 01-.646-.266zm8.117 1.87a.898.898 0 01.19.297.889.889 0 010 .683.899.899 0 01-.19.297l-1.365 1.348a.913.913 0 01-.996.197.914.914 0 01-.296-.197.894.894 0 01-.119-1.088h-3.33a.916.916 0 01-.643-.263.894.894 0 010-1.271.916.916 0 01.643-.264h3.33a.89.89 0 01.119-1.087.912.912 0 01.996-.197.91.91 0 01.296.197l1.365 1.348z"
+          fill="#333333"
+          fillRule="evenodd"
+        />
+      </svg>
+      <p
+        className="ds-overview-title"
+        data-component="Text"
+      >
+        All
+      </p>
+    </div>
+  </div>
+  <div
+    className="ds-overview-selected-line"
+    data-component="Box"
+  />
+</div>
+`;

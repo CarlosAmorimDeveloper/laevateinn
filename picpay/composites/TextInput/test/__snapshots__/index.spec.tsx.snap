@@ -1,0 +1,38 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`TextInput Should render tree of snapshot test in component 1`] = `
+<div
+  className="TextInput withPlaceholder"
+  data-component="Box"
+>
+  <div
+    className="ds-head"
+    data-component="Box"
+  >
+    <div
+      className="ds-container"
+      data-component="Box"
+    >
+      <div
+        className="ds-input-container"
+        data-component="Box"
+      >
+        <p
+          className="placeholder"
+          data-component="Text"
+        >
+          Digite seu nome
+        </p>
+        <input
+          className="ds-input"
+          data-component="Input"
+          onBlur={[Function]}
+          onChange={[Function]}
+          onFocus={[Function]}
+          type="text"
+        />
+      </div>
+    </div>
+  </div>
+</div>
+`;

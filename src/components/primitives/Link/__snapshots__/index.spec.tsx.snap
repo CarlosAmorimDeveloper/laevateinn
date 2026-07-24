@@ -1,0 +1,8 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Link Should render tree on snapshot test in component 1`] = `
+<a
+  className="Link"
+  href="https://www.google.com/"
+/>
+`;

@@ -1,0 +1,71 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`ExchangeCard Should render tree of snapshot test in component 1`] = `
+<div
+  className="ExchangeCard"
+  data-component="ExchangeCard"
+>
+  <div
+    data-component="Box"
+  >
+    <div
+      className="ds-exchange-title-wrapper"
+      data-component="Box"
+    >
+      <svg
+        fill="none"
+        height={24}
+        viewBox="0 0 24 24"
+        width={24}
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <path
+          d="M10.838 7.83a2 2 0 012.325 0l3.558 2.543a2 2 0 010 3.255l-3.559 2.542a2 2 0 01-2.325 0l-3.559-2.543a2 2 0 010-3.255l3.56-2.542z"
+          stroke="#136C4C"
+          strokeWidth={2}
+        />
+        <circle
+          cx={12}
+          cy={12}
+          fill="#136C4C"
+          r={1.25}
+          stroke="#136C4C"
+          strokeWidth={1.5}
+        />
+        <rect
+          height={16}
+          rx={2}
+          stroke="#136C4C"
+          strokeWidth={2}
+          width={22}
+          x={1}
+          y={4}
+        />
+      </svg>
+      <p
+        className="ds-exchange-title"
+        data-component="Text"
+      >
+        Converter real para dólar
+      </p>
+    </div>
+    <p
+      data-component="Text"
+    >
+      Converta seu saldo de real pro dólar pra investir na Bolsa Gringa.
+    </p>
+  </div>
+  <svg
+    fill="none"
+    height={16}
+    viewBox="0 0 7 10"
+    width={16}
+    xmlns="http://www.w3.org/2000/svg"
+  >
+    <path
+      d="M5.86 4.527L2.087.76a.667.667 0 10-.947.94l3.3 3.333-3.3 3.3a.667.667 0 00.217 1.088.667.667 0 00.513 0 .667.667 0 00.217-.148L5.86 5.507a.667.667 0 000-.98z"
+      fill="#136C4C"
+    />
+  </svg>
+</div>
+`;

@@ -1,0 +1,39 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`HighlightTopItem Should render tree of snapshot test in component 1`] = `
+<a
+  className="Link HighlightTopItem"
+  data-component="HighlightTopItem"
+  href="://"
+>
+  <div
+    className="ImageTicker ds-highlight-top-image"
+    data-component="ImageTicker"
+    style={
+      {
+        "borderBottomLeftRadius": undefined,
+        "borderBottomRightRadius": undefined,
+        "borderRadius": undefined,
+        "borderTopLeftRadius": 15.3,
+        "borderTopRightRadius": 15.3,
+        "height": 176,
+        "width": 221,
+      }
+    }
+  >
+    <p
+      data-component="Text"
+      style={
+        {
+          "fontSize": 102,
+          "fontWeight": "bold",
+        }
+      }
+    />
+  </div>
+  <div
+    className="ds-highlight-upside-icon"
+    data-component="Box"
+  />
+</a>
+`;

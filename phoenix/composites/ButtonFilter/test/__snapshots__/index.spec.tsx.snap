@@ -1,0 +1,10 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`ButtonFilter Should render tree of snapshot test in component 1`] = `
+<button
+  className="ButtonFilter"
+  data-component="ButtonReact"
+>
+  ButtonFilter
+</button>
+`;

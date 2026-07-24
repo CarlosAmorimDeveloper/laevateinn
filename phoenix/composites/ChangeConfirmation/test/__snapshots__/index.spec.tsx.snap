@@ -1,0 +1,81 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`ChangeConfirmation Should render tree of snapshot test in component 1`] = `
+<div
+  className="ChangeConfirmation"
+  data-component="ChangeConfirmation"
+>
+  <img
+    className="ds-icon"
+    data-component="Image"
+    src="file_check_black.svg"
+  />
+  <p
+    className="ds-title"
+    data-component="Text"
+  >
+    Salvar Alterações?
+  </p>
+  <p
+    className="ds-description"
+    data-component="Text"
+  >
+    A short passage of text...
+  </p>
+  <div
+    className="ds-buttons"
+    data-component="Box"
+  >
+    <a
+      className="Link"
+      data-testid="change-confirmation-click-secondary"
+      href="://"
+    >
+      <button
+        className="Button secondary ds-button-secondary"
+        data-component="ButtonReact"
+        data-testid="change-confirmation-click-secondary"
+        onClick={[Function]}
+      >
+        <div
+          data-component="Box"
+        >
+          <p
+            className="ds-label-secondary"
+            data-component="Text"
+          >
+            Não
+          </p>
+        </div>
+      </button>
+    </a>
+    <div
+      className="ds-separator"
+      data-component="Box"
+    />
+    <a
+      className="Link"
+      data-testid="change-confirmation-click-primary"
+      href="://"
+    >
+      <button
+        className="Button primary ds-button-primary"
+        data-component="ButtonReact"
+        data-testid="change-confirmation-click-primary"
+        onClick={[Function]}
+      >
+        <div
+          data-component="Box"
+        >
+          <p
+            className="ds-label-primary"
+            data-component="Text"
+          >
+            Sim
+          </p>
+        </div>
+      </button>
+    </a>
+  </div>
+</div>
+`;

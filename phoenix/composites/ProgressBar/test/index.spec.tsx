@@ -1,0 +1,57 @@
+import { render, screen } from "@testing-library/react";
+import renderer from "react-test-renderer";
+import { ProgressBar } from "..";
+
+describe("ProgressBar", () => {
+  test("should render tree of test in component", () => {
+    const tree = renderer
+      .create(
+        <ProgressBar
+          hasPercentage={true}
+          value={80}
+          barColor="#238662"
+          hasStep={false}
+          finishStep="0"
+          currentStep="0"
+          theme="light"
+        />
+      )
+      .toJSON();
+    expect(tree).toMatchSnapshot();
+  });
+
+  test("Should render loading statement", () => {
+    render(<ProgressBar loading dataTestId="progress-bar-loading" />);
+    expect(screen.getAllByTestId("progress-bar-loading")).toBeTruthy();
+  });
+
+  test("Should hasStep", () => {
+    render(<ProgressBar dataTestId="progress-bar-has-step" hasStep />);
+    expect(screen.getAllByTestId("progress-bar-has-step")).toBeTruthy();
+  });
+
+  test("Values should be matching", () => {
+    const tree = renderer.create(
+      <ProgressBar
+        hasPercentage={true}
+        value={80}
+        barColor="#238662"
+        hasStep={false}
+        finishStep="0"
+        currentStep="0"
+        theme="light"
+        loading={false}
+      />
+    ).root;
+    expect(tree.props).toMatchObject({
+      hasPercentage: true,
+      value: 80,
+      barColor: "#238662",
+      hasStep: false,
+      finishStep: "0",
+      currentStep: "0",
+      theme: "light",
+      loading: false,
+    });
+  });
+});

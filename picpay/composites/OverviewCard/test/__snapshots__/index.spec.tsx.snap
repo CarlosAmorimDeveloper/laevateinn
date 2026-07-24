@@ -1,0 +1,170 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`OverviewCard Should render tree of snapshot test in component 1`] = `
+<div
+  className="OverviewCard"
+  data-component="OverviewCard"
+>
+  <div
+    className="OverviewContent br black"
+    data-component="OverviewContent"
+  >
+    <div
+      className="ds-header"
+      data-component="Box"
+    >
+      <div
+        className="ds-header-flag"
+        data-component="Box"
+      >
+        <svg
+          fill="none"
+          height={16}
+          viewBox="0 0 24 24"
+          width={22}
+          xmlns="http://www.w3.org/2000/svg"
+        >
+          <path
+            d="M10.838 7.83a2 2 0 012.325 0l3.558 2.543a2 2 0 010 3.255l-3.559 2.542a2 2 0 01-2.325 0l-3.559-2.543a2 2 0 010-3.255l3.56-2.542z"
+            stroke="#F5F5F5"
+            strokeWidth={2}
+          />
+          <circle
+            cx={12}
+            cy={12}
+            fill="#F5F5F5"
+            r={1.25}
+            stroke="#F5F5F5"
+            strokeWidth={1.5}
+          />
+          <rect
+            height={16}
+            rx={2}
+            stroke="#F5F5F5"
+            strokeWidth={2}
+            width={22}
+            x={1}
+            y={4}
+          />
+        </svg>
+        <p
+          data-component="Text"
+        >
+          Total carteira Brazuca 
+        </p>
+      </div>
+      <div
+        className="ds-box-progress"
+        data-component="Box"
+      >
+        <div
+          className="ProgressBar ds-progress light"
+          data-component="ProgressBar"
+        >
+          <div
+            className="ds-container"
+            data-component="Box"
+          >
+            <div
+              className="ds-progressLine"
+              data-component="BoxAnimated"
+              style={
+                {
+                  "backgroundColor": "",
+                  "width": "0px",
+                }
+              }
+            />
+          </div>
+        </div>
+        <p
+          data-component="Text"
+        >
+          30%
+        </p>
+      </div>
+    </div>
+    <div
+      className="ds-box-amount"
+      data-component="Box"
+    >
+      <p
+        className="ds-amount"
+        data-component="Text"
+      >
+        R$ 15.084,74
+      </p>
+    </div>
+    <div
+      className="ds-diviser"
+      data-component="Box"
+    />
+    <div
+      className="ds-box-values"
+      data-component="Box"
+    >
+      <div
+        className="ds-section-amount"
+        data-component="Box"
+      >
+        <p
+          className="ds-label"
+          data-component="Text"
+        >
+          Valor investido
+        </p>
+        <p
+          className="ds-value"
+          data-component="Text"
+        >
+          R$ 10.000,74
+        </p>
+      </div>
+      <div
+        className="ds-section-balance"
+        data-component="Box"
+      >
+        <p
+          className="ds-label"
+          data-component="Text"
+        >
+          Saldo em conta
+        </p>
+        <p
+          className="ds-value"
+          data-component="Text"
+        >
+          R$ 5.084,00
+        </p>
+      </div>
+    </div>
+    <div
+      className="ds-convertion-value"
+      data-component="Box"
+    >
+      <p
+        data-component="Text"
+      >
+        U$ 1.00
+      </p>
+      <svg
+        fill="none"
+        height={14}
+        viewBox="0 0 14 14"
+        width={14}
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <path
+          d="M12.274 9.34h-3.02a.667.667 0 000 1.334h1.6a5.333 5.333 0 01-9.187-3.673.667.667 0 00-1.334 0 6.667 6.667 0 0011.254 4.82V13a.667.667 0 001.333 0v-3a.667.667 0 00-.646-.66zM7 .335a6.667 6.667 0 00-4.587 1.847V1A.667.667 0 001.08 1v3a.667.667 0 00.667.666h3a.667.667 0 000-1.333h-1.6a5.333 5.333 0 019.187 3.667.666.666 0 101.333 0A6.667 6.667 0 007 .334z"
+          fill="#333"
+        />
+      </svg>
+      <p
+        data-component="Text"
+      >
+        R$ 5,0991
+      </p>
+    </div>
+  </div>
+</div>
+`;

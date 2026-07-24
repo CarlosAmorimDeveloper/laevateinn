@@ -1,0 +1,260 @@
+@import "../../../src//global.less";
+@import "rsuite/dist/rsuite.css";
+
+.rs-stack {}
+
+.rs-calendar-header-has-month:not(.rs-calendar-header-has-time) .rs-calendar-header-backward {
+  border-radius: 10px;
+  border: 2px solid var(--color-black);
+  background-color: transparent;
+  height: 20px;
+  width: 20px;
+  align-items: center;
+  justify-content: center;
+  margin: 0px;
+  padding: 0px;
+  align-self: center;
+
+  .rs-icon {
+    color: var(--color-black);
+  }
+}
+
+.rs-calendar-header-has-month:not(.rs-calendar-header-has-time) .rs-calendar-header-forward {
+  border-radius: 16px;
+  border: 2px solid var(--color-black);
+  background-color: transparent;
+  height: 20px;
+  width: 20px;
+  align-items: center;
+  justify-content: center;
+  margin: 0px;
+  padding: 0px;
+  align-self: center;
+
+  .rs-icon {
+    color: var(--color-black);
+  }
+}
+
+.rs-calendar-month-dropdown-cell-active .rs-calendar-month-dropdown-cell-content {
+  background-color: var(--brand-100);
+  color: var(--brand-1100);
+}
+
+.rs-picker-default .rs-picker-toggle.rs-btn {
+  padding: 8px 16px;
+  border-radius: 16px;
+  display: flex;
+  border: 1px solid var(--gray-300);
+  justify-content: space-between;
+}
+
+.rs-picker-default:not(.rs-picker-disabled) .rs-btn:hover,
+.rs-picker-default:not(.rs-picker-disabled) .rs-picker-toggle:hover,
+.rs-picker-default:not(.rs-picker-disabled) .rs-btn:focus,
+.rs-picker-default:not(.rs-picker-disabled) .rs-picker-toggle:focus,
+.rs-picker-default:not(.rs-picker-disabled) .rs-btn-active,
+.rs-picker-default:not(.rs-picker-disabled) .rs-picker-toggle-active {
+  border-color: var(--gray-300);
+}
+
+.rs-picker-default:not(.rs-picker-disabled) .rs-picker-toggle:hover,
+.rs-picker-default:not(.rs-picker-disabled) .rs-picker-toggle:focus,
+.rs-picker-default:not(.rs-picker-disabled) .rs-picker-toggle-active {
+  border-color: var(--gray-300);
+}
+
+.rs-picker:not(.rs-picker-disabled):hover,
+.rs-picker.rs-picker-focused {
+  border-color: var(--gray-300);
+}
+
+.rs-picker-toggle-active,
+.rs-picker.rs-picker-focused {
+  box-shadow: none;
+}
+
+.rs-picker-toggle .rs-picker-toggle-placeholder {
+  color: var(--color-black);
+  font-size: var(--font-size-note);
+  font-weight: 400;
+  padding-right: 25px;
+}
+
+.rs-picker-has-value .rs-btn .rs-picker-toggle-value,
+.rs-picker-has-value .rs-picker-toggle .rs-picker-toggle-value {
+  color: var(--color-black);
+  font-size: var(--font-size-note);
+  font-weight: 400;
+}
+
+.rs-picker-date .rs-picker-toggle.rs-btn .rs-picker-toggle-clean,
+.rs-picker-daterange .rs-picker-toggle.rs-btn .rs-picker-toggle-clean {
+  right: 30px;
+  top: 10px;
+}
+
+input::placeholder {
+  color: var(--color-black);
+  font-size: var(--font-size-note);
+  font-weight: 400;
+}
+
+.rs-picker-toggle-clean:hover {
+  color: none;
+}
+
+.rs-picker-daterange-header {
+  display: none;
+}
+
+.rs-picker-daterange-predefined {
+  display: none;
+}
+
+.rs-stack-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border: none;
+}
+
+.rs-calendar {
+  padding: 32px;
+  margin: 0px;
+  display: flex;
+  padding-bottom: 0px;
+}
+
+.rs-calendar-header-has-month:not(.rs-calendar-header-has-time) .rs-calendar-header-month-toolbar {
+  display: flex;
+  text-align: center;
+  flex: 1;
+  justify-content: space-between;
+  padding: 0px;
+  margin: 0px;
+}
+
+.rs-calendar-header {
+  padding: 0px;
+}
+
+.rs-calendar-table {
+  flex: 1;
+}
+
+.rs-calendar-body {
+  padding: 0px;
+  display: flex;
+  width: 100%;
+  flex: 1;
+  margin: 0px;
+}
+
+.rs-picker-menu .rs-calendar-header {
+  display: flex;
+  padding: 0px;
+  margin-bottom: 16px;
+}
+
+.rs-picker-menu .rs-calendar {
+  font-weight: 400;
+  font-size: var(--font-size-body);
+}
+
+.rs-picker-menu .rs-calendar .rs-calendar-table-header-row .rs-calendar-table-cell-content {
+  font-weight: 600;
+  font-size: var(--font-size-label);
+  line-height: 20px;
+  color: var(--color-black);
+}
+
+.rs-calendar-header-title {
+  background-color: transparent;
+  flex: 1;
+}
+
+.rs-btn-subtle:hover,
+.rs-btn-subtle:focus {
+  color: var(--brand-1100);
+  background-color: var(--brand-100);
+}
+
+.rs-calendar-month-view .rs-calendar-header-title-date {
+  color: var(--brand-1100);
+  background: transparent;
+}
+
+.rs-calendar-month-dropdown-year-active {
+  color: var(--brand-1100);
+}
+
+.rs-picker-menu .rs-calendar .rs-calendar-month-dropdown-cell-content:hover {
+  background-color: var(--brand-100);
+  color: var(--brand-1100);
+}
+
+.rs-calendar-table-cell-content {
+  display: inline-block;
+  padding: 5px;
+  cursor: pointer;
+}
+
+.rs-picker-menu .rs-calendar .rs-calendar-table-cell:hover .rs-calendar-table-cell-content {
+  background-color: var(--brand-1100);
+  color: var(--color-white);
+}
+
+.rs-calendar-table-cell-in-range::before {
+  background-color: var(--brand-100);
+}
+
+.rs-calendar-table-cell-selected .rs-calendar-table-cell-content {
+  background-color: var(--brand-1100);
+  color: var(--color-white);
+}
+
+.rs-calendar-header-title {
+  font-weight: 700;
+  font-size: var(--font-size-body);
+  line-height: 28px;
+  color: var(--color-black);
+}
+
+.rs-calendar-table-cell-is-today .rs-calendar-table-cell-content {
+  box-shadow: none;
+}
+
+.rs-picker-menu .rs-picker-toolbar-ranges {
+  display: none;
+}
+
+.rs-picker-toggle-clean:hover {
+  color: var(--color-black);
+}
+
+.rs-picker-toolbar {
+  border: none;
+  display: flex;
+  padding: 0px;
+  padding-bottom: 32px;
+
+
+  button {
+    width: 210px;
+    background-color: var(--color-black);
+    border-radius: 4px;
+  }
+
+  button:disabled {
+    width: 210px;
+    background-color: var(--color-black);
+    border-radius: 4px;
+  }
+
+  button:hover {
+    background-color: var(--color-black);
+  }
+}

@@ -1,0 +1,21 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Switch Should render tree of snapshot test in component 1`] = `
+<div
+  className="Switch"
+  data-component="Switch"
+>
+  <label
+    className="switch"
+  >
+    <input
+      checked={false}
+      onChange={[Function]}
+      type="checkbox"
+    />
+    <span
+      className="slider round"
+    />
+  </label>
+</div>
+`;

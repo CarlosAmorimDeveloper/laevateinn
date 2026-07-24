@@ -1,0 +1,151 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`ActiveFilteredItemFavorite Should render tree of snapshot test in component 1`] = `
+<div
+  className="ActiveFilteredItemFavorite"
+  data-component="ActiveFilteredItemFavorite"
+>
+  <div
+    className="ActiveFilteredItem bordered ds-favorite-item"
+    data-component="BoxAnimated"
+    style={
+      {
+        "display": "none",
+        "opacity": 0,
+      }
+    }
+  >
+    <a
+      className="Link ds-active-filtered-link"
+      href="://"
+      onClick={[Function]}
+      style={
+        {
+          "color": "inherit",
+          "fontSize": "inherit",
+          "textDecoration": "none",
+        }
+      }
+    >
+      <div
+        className="ds-query-part-container"
+        data-component="Box"
+      >
+        <div
+          className="ds-icon-container"
+          data-component="Box"
+        >
+          <div
+            className="ImageTicker"
+            data-component="ImageTicker"
+            style={
+              {
+                "height": 40,
+                "width": 40,
+              }
+            }
+          >
+            <img
+              className="ds-image"
+              data-component="Image"
+              height={40}
+              onError={[Function]}
+              src="https://www.logotypes101.com/logos/801/E2011EFEC4B8F8284AEEF42D27BB95E0/jbs_.png"
+              style={
+                {
+                  "height": 40,
+                  "width": 40,
+                }
+              }
+              width={40}
+            />
+          </div>
+        </div>
+        <div
+          className="ds-left-stack-container"
+          data-component="Box"
+        >
+          <p
+            className="ds-tag-container"
+            data-component="Text"
+          >
+            JBSS3
+          </p>
+          <p
+            className="ds-stack-card-title"
+            data-component="Text"
+          >
+            Bolsa Gringa
+          </p>
+        </div>
+      </div>
+      <div
+        className="TextDayVariation hasCurrencyIcon"
+        data-component="Box"
+      >
+        <div
+          className="ds-day-variation-currency "
+          data-component="Box"
+        >
+          <div
+            data-component="Box"
+          >
+            <svg
+              className="ds-day-variation-currency-icon"
+              fill="none"
+              height={38}
+              viewBox="0 0 34 34"
+              width={38}
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                d="M14.848 5.46c.883-1.779 3.42-1.779 4.304 0l.113.228A3.402 3.402 0 0023.398 7.4l.24-.081c1.883-.634 3.677 1.16 3.043 3.043l.474.16-.474-.16-.08.24a3.402 3.402 0 001.711 4.133l.228.113c1.779.883 1.779 3.42 0 4.304l-.228.113a3.402 3.402 0 00-1.712 4.133l.081.24c.634 1.883-1.16 3.677-3.043 3.043l-.24-.08a3.402 3.402 0 00-4.133 1.711l-.113.228c-.883 1.779-3.42 1.779-4.304 0l-.113-.228a3.402 3.402 0 00-4.133-1.712l-.24.081.16.474-.16-.474c-1.883.634-3.677-1.16-3.043-3.043l.08-.24a3.402 3.402 0 00-1.711-4.133l-.228-.113c-1.779-.883-1.779-3.42 0-4.304l.228-.113A3.402 3.402 0 007.4 10.602l-.081-.24c-.634-1.883 1.16-3.677 3.043-3.043l.24.08a3.402 3.402 0 004.133-1.711l.113-.228z"
+                stroke="#000"
+              />
+              <path
+                d="M11.21 21v-3.192h1.525c1.044 0 1.488.36 1.62 1.332l.252 1.86h1.944l-.348-2.016c-.216-1.248-.9-1.728-1.932-1.824 1.032-.18 2.136-.84 2.136-2.34 0-1.332-1.068-2.22-2.868-2.22H9.387V21h1.824zm0-6.888h1.98c.757 0 1.32.348 1.32 1.104 0 .768-.563 1.116-1.32 1.116h-1.98v-2.22zm10.256 8.076v-1.02c1.824-.18 2.652-1.296 2.652-2.58 0-1.572-1.152-2.256-2.34-2.532l-.312-.072V13.92c.6.192.948.708 1.128 1.284l1.44-.576c-.288-.984-1.056-1.968-2.568-2.184v-1.032h-1.092v1.02c-1.644.18-2.508 1.284-2.508 2.484 0 1.584.924 2.256 2.256 2.508l.252.048v2.232c-.828-.228-1.248-.96-1.38-1.656l-1.512.576c.288 1.224 1.2 2.34 2.892 2.532v1.032h1.092zm-1.092-6.408c-.54-.144-.852-.42-.852-.96 0-.384.24-.804.852-.948v1.908zm1.092 3.948v-2.064c.612.144.984.492.984 1.008 0 .504-.3.924-.984 1.056z"
+                fill="#000"
+              />
+            </svg>
+          </div>
+          <p
+            className="ds-price"
+            data-component="Text"
+          >
+            142.70
+          </p>
+        </div>
+        <div
+          className="ds-day-wrapper"
+          data-component="Box"
+          style={
+            {
+              "marginTop": 0,
+            }
+          }
+        >
+          <div
+            className="ds-variation-container"
+            data-component="Box"
+          >
+            <p
+              className="ds-day-variation"
+              data-component="Text"
+            >
+              +0,35
+            </p>
+            <p
+              className="ds-day-variation"
+              data-component="Text"
+            >
+              (
+              1,64
+              %)
+            </p>
+          </div>
+        </div>
+      </div>
+    </a>
+  </div>
+</div>
+`;

@@ -1,0 +1,155 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`SearchClientItem Should render tree of snapshot test in component 1`] = `
+<div
+  className="SearchClientItem"
+  data-component="SearchClientItem"
+>
+  <div
+    className="ds-box-name"
+    data-component="Box"
+  >
+    <p
+      className="ds-title-bold"
+      data-component="Text"
+    >
+      Juliana Almeida Santos
+    </p>
+    <p
+      className="ds-label-regular"
+      data-component="Text"
+    >
+      Arrojado
+    </p>
+  </div>
+  <div
+    className="ds-box-doc"
+    data-component="Box"
+  >
+    <p
+      className="ds-title-regular"
+      data-component="Text"
+    >
+      123.345.567-99
+    </p>
+  </div>
+  <div
+    className="ds-box-data-year"
+    data-component="Box"
+  >
+    <p
+      className="ds-title-bold"
+      data-component="Text"
+    >
+      21/Set/2021
+    </p>
+    <p
+      className="ds-label-regular"
+      data-component="Text"
+    >
+      1 ano
+    </p>
+  </div>
+  <div
+    className="ds-box-account-bra-usd"
+    data-component="Box"
+  >
+    <div
+      className="ds-box-flag"
+      data-component="Box"
+    >
+      <img
+        className="ds-icon-flag"
+        data-component="Image"
+        src="flag_bra_rounded.svg"
+      />
+      <p
+        className="ds-title-regular"
+        data-component="Text"
+      >
+        00025-1
+      </p>
+    </div>
+    <div
+      className="ds-box-flag"
+      data-component="Box"
+    >
+      <img
+        className="ds-icon-flag"
+        data-component="Image"
+        src="flag_usd_rounded.svg"
+      />
+      <p
+        className="ds-title-regular"
+        data-component="Text"
+      >
+        10285-3
+      </p>
+    </div>
+  </div>
+  <div
+    className="ds-box-note"
+    data-component="Box"
+  >
+    <p
+      className="ds-title-regular"
+      data-component="Text"
+    >
+      4.0
+    </p>
+    <img
+      data-component="Image"
+      height={12}
+      src="rating_four_stars.svg"
+      width={87}
+    />
+  </div>
+  <div
+    className="ds-box-bank-origin"
+    data-component="Box"
+  >
+    <p
+      className="ds-title-regular"
+      data-component="Text"
+    >
+      Liga
+    </p>
+  </div>
+  <div
+    className="ds-box-tag-status"
+    data-component="Box"
+  >
+    <div
+      className="StatusTag active"
+      data-component="StatusTag"
+      style={
+        {
+          "borderRadius": 16,
+          "paddingBottom": 8,
+          "paddingLeft": 16,
+          "paddingRight": 16,
+          "paddingTop": 8,
+        }
+      }
+    >
+      <p
+        data-component="Text"
+      >
+        Ativo
+      </p>
+    </div>
+    <div
+      className="ds-box-option"
+      data-component="Box"
+    >
+      <img
+        className="ds-icon-option"
+        data-component="Image"
+        data-testid="search-client-item-click"
+        onClick={[Function]}
+        src="dots_vertical.svg"
+      />
+    </div>
+  </div>
+</div>
+`;

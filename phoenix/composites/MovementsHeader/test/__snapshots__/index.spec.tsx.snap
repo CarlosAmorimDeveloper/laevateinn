@@ -1,0 +1,243 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`AttendanceClientHeader Should render tree of snapshot test in component 1`] = `
+<div
+  className="MovementsHeader"
+  data-component="MovementsHeader"
+>
+  <div
+    className="ds-movements-header-box-date"
+    data-component="Box"
+    data-testid="movements-header-date-click"
+    onClick={[Function]}
+  >
+    <p
+      data-component="Text"
+    >
+      Data
+    </p>
+    <svg
+      fill="none"
+      height={16}
+      viewBox="0 0 16 16"
+      width={16}
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <path
+        clipRule="evenodd"
+        d="M6.864 5.812c.12.12.293.193.473.193l-.014-.013a.7.7 0 00.473-.194h.006a.663.663 0 000-.939L5.137 2.194a.658.658 0 00-.94.007L1.534 4.866a.66.66 0 000 .946c.26.26.68.26.947 0l1.525-1.53V8.67c0 .366.293.666.666.666.367 0 .667-.3.667-.666V4.281l1.526 1.53zm4.178 8.121a.651.651 0 01-.18-.126l-2.666-2.665a.66.66 0 010-.946.66.66 0 01.946-.001l1.526 1.53V6.672a.66.66 0 01.666-.666c.367 0 .667.293.667.666v5.054l1.525-1.53a.66.66 0 01.946 0c.26.26.26.679 0 .945l-2.665 2.665a.663.663 0 01-.765.128z"
+        fill="#ababab"
+        fillRule="evenodd"
+      />
+    </svg>
+  </div>
+  <div
+    className="ds-movements-header-box-hour"
+    data-component="Box"
+    data-testid="movements-header-hour-click"
+    onClick={[Function]}
+  >
+    <p
+      data-component="Text"
+    >
+      Hora
+    </p>
+    <svg
+      fill="none"
+      height={16}
+      viewBox="0 0 16 16"
+      width={16}
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <path
+        clipRule="evenodd"
+        d="M6.864 5.812c.12.12.293.193.473.193l-.014-.013a.7.7 0 00.473-.194h.006a.663.663 0 000-.939L5.137 2.194a.658.658 0 00-.94.007L1.534 4.866a.66.66 0 000 .946c.26.26.68.26.947 0l1.525-1.53V8.67c0 .366.293.666.666.666.367 0 .667-.3.667-.666V4.281l1.526 1.53zm4.178 8.121a.651.651 0 01-.18-.126l-2.666-2.665a.66.66 0 010-.946.66.66 0 01.946-.001l1.526 1.53V6.672a.66.66 0 01.666-.666c.367 0 .667.293.667.666v5.054l1.525-1.53a.66.66 0 01.946 0c.26.26.26.679 0 .945l-2.665 2.665a.663.663 0 01-.765.128z"
+        fill="#ababab"
+        fillRule="evenodd"
+      />
+    </svg>
+  </div>
+  <div
+    className="ds-movements-header-box-type"
+    data-component="Box"
+    data-testid="movements-header-type-click"
+    onClick={[Function]}
+  >
+    <p
+      data-component="Text"
+    >
+      Tipo
+    </p>
+    <svg
+      fill="none"
+      height={16}
+      viewBox="0 0 16 16"
+      width={16}
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <path
+        clipRule="evenodd"
+        d="M6.864 5.812c.12.12.293.193.473.193l-.014-.013a.7.7 0 00.473-.194h.006a.663.663 0 000-.939L5.137 2.194a.658.658 0 00-.94.007L1.534 4.866a.66.66 0 000 .946c.26.26.68.26.947 0l1.525-1.53V8.67c0 .366.293.666.666.666.367 0 .667-.3.667-.666V4.281l1.526 1.53zm4.178 8.121a.651.651 0 01-.18-.126l-2.666-2.665a.66.66 0 010-.946.66.66 0 01.946-.001l1.526 1.53V6.672a.66.66 0 01.666-.666c.367 0 .667.293.667.666v5.054l1.525-1.53a.66.66 0 01.946 0c.26.26.26.679 0 .945l-2.665 2.665a.663.663 0 01-.765.128z"
+        fill="#ababab"
+        fillRule="evenodd"
+      />
+    </svg>
+  </div>
+  <div
+    className="ds-movements-header-box-order-type"
+    data-component="Box"
+    data-testid="movements-header-order-type-click"
+    onClick={[Function]}
+  >
+    <p
+      data-component="Text"
+    >
+      Tipo de ordem
+    </p>
+    <svg
+      fill="none"
+      height={16}
+      viewBox="0 0 16 16"
+      width={16}
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <path
+        clipRule="evenodd"
+        d="M6.864 5.812c.12.12.293.193.473.193l-.014-.013a.7.7 0 00.473-.194h.006a.663.663 0 000-.939L5.137 2.194a.658.658 0 00-.94.007L1.534 4.866a.66.66 0 000 .946c.26.26.68.26.947 0l1.525-1.53V8.67c0 .366.293.666.666.666.367 0 .667-.3.667-.666V4.281l1.526 1.53zm4.178 8.121a.651.651 0 01-.18-.126l-2.666-2.665a.66.66 0 010-.946.66.66 0 01.946-.001l1.526 1.53V6.672a.66.66 0 01.666-.666c.367 0 .667.293.667.666v5.054l1.525-1.53a.66.66 0 01.946 0c.26.26.26.679 0 .945l-2.665 2.665a.663.663 0 01-.765.128z"
+        fill="#ababab"
+        fillRule="evenodd"
+      />
+    </svg>
+  </div>
+  <div
+    className="ds-movements-header-box-ticker"
+    data-component="Box"
+    data-testid="movements-header-ticker-click"
+    onClick={[Function]}
+  >
+    <p
+      data-component="Text"
+    >
+      Produto
+    </p>
+    <svg
+      fill="none"
+      height={16}
+      viewBox="0 0 16 16"
+      width={16}
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <path
+        clipRule="evenodd"
+        d="M6.864 5.812c.12.12.293.193.473.193l-.014-.013a.7.7 0 00.473-.194h.006a.663.663 0 000-.939L5.137 2.194a.658.658 0 00-.94.007L1.534 4.866a.66.66 0 000 .946c.26.26.68.26.947 0l1.525-1.53V8.67c0 .366.293.666.666.666.367 0 .667-.3.667-.666V4.281l1.526 1.53zm4.178 8.121a.651.651 0 01-.18-.126l-2.666-2.665a.66.66 0 010-.946.66.66 0 01.946-.001l1.526 1.53V6.672a.66.66 0 01.666-.666c.367 0 .667.293.667.666v5.054l1.525-1.53a.66.66 0 01.946 0c.26.26.26.679 0 .945l-2.665 2.665a.663.663 0 01-.765.128z"
+        fill="#ababab"
+        fillRule="evenodd"
+      />
+    </svg>
+  </div>
+  <div
+    className="ds-movements-header-box-ammount"
+    data-component="Box"
+    data-testid="movements-header-amount-click"
+    onClick={[Function]}
+  >
+    <p
+      data-component="Text"
+    >
+      Qtd.
+    </p>
+    <svg
+      fill="none"
+      height={16}
+      viewBox="0 0 16 16"
+      width={16}
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <path
+        clipRule="evenodd"
+        d="M6.864 5.812c.12.12.293.193.473.193l-.014-.013a.7.7 0 00.473-.194h.006a.663.663 0 000-.939L5.137 2.194a.658.658 0 00-.94.007L1.534 4.866a.66.66 0 000 .946c.26.26.68.26.947 0l1.525-1.53V8.67c0 .366.293.666.666.666.367 0 .667-.3.667-.666V4.281l1.526 1.53zm4.178 8.121a.651.651 0 01-.18-.126l-2.666-2.665a.66.66 0 010-.946.66.66 0 01.946-.001l1.526 1.53V6.672a.66.66 0 01.666-.666c.367 0 .667.293.667.666v5.054l1.525-1.53a.66.66 0 01.946 0c.26.26.26.679 0 .945l-2.665 2.665a.663.663 0 01-.765.128z"
+        fill="#ababab"
+        fillRule="evenodd"
+      />
+    </svg>
+  </div>
+  <div
+    className="ds-movements-header-box-value"
+    data-component="Box"
+    data-testid="movements-header-value-click"
+    onClick={[Function]}
+  >
+    <p
+      data-component="Text"
+    >
+      Valor Unit.
+    </p>
+    <svg
+      fill="none"
+      height={16}
+      viewBox="0 0 16 16"
+      width={16}
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <path
+        clipRule="evenodd"
+        d="M6.864 5.812c.12.12.293.193.473.193l-.014-.013a.7.7 0 00.473-.194h.006a.663.663 0 000-.939L5.137 2.194a.658.658 0 00-.94.007L1.534 4.866a.66.66 0 000 .946c.26.26.68.26.947 0l1.525-1.53V8.67c0 .366.293.666.666.666.367 0 .667-.3.667-.666V4.281l1.526 1.53zm4.178 8.121a.651.651 0 01-.18-.126l-2.666-2.665a.66.66 0 010-.946.66.66 0 01.946-.001l1.526 1.53V6.672a.66.66 0 01.666-.666c.367 0 .667.293.667.666v5.054l1.525-1.53a.66.66 0 01.946 0c.26.26.26.679 0 .945l-2.665 2.665a.663.663 0 01-.765.128z"
+        fill="#ababab"
+        fillRule="evenodd"
+      />
+    </svg>
+  </div>
+  <div
+    className="ds-movements-header-box-total-value"
+    data-component="Box"
+    data-testid="movements-header-total-value-click"
+    onClick={[Function]}
+  >
+    <p
+      data-component="Text"
+    >
+      Total
+    </p>
+    <svg
+      fill="none"
+      height={16}
+      viewBox="0 0 16 16"
+      width={16}
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <path
+        clipRule="evenodd"
+        d="M6.864 5.812c.12.12.293.193.473.193l-.014-.013a.7.7 0 00.473-.194h.006a.663.663 0 000-.939L5.137 2.194a.658.658 0 00-.94.007L1.534 4.866a.66.66 0 000 .946c.26.26.68.26.947 0l1.525-1.53V8.67c0 .366.293.666.666.666.367 0 .667-.3.667-.666V4.281l1.526 1.53zm4.178 8.121a.651.651 0 01-.18-.126l-2.666-2.665a.66.66 0 010-.946.66.66 0 01.946-.001l1.526 1.53V6.672a.66.66 0 01.666-.666c.367 0 .667.293.667.666v5.054l1.525-1.53a.66.66 0 01.946 0c.26.26.26.679 0 .945l-2.665 2.665a.663.663 0 01-.765.128z"
+        fill="#ababab"
+        fillRule="evenodd"
+      />
+    </svg>
+  </div>
+  <div
+    className="ds-movements-header-box-status"
+    data-component="Box"
+    data-testid="movements-header-order-status-click"
+    onClick={[Function]}
+  >
+    <p
+      data-component="Text"
+    >
+      Status da ordem
+    </p>
+    <svg
+      fill="none"
+      height={16}
+      viewBox="0 0 16 16"
+      width={16}
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <path
+        clipRule="evenodd"
+        d="M6.864 5.812c.12.12.293.193.473.193l-.014-.013a.7.7 0 00.473-.194h.006a.663.663 0 000-.939L5.137 2.194a.658.658 0 00-.94.007L1.534 4.866a.66.66 0 000 .946c.26.26.68.26.947 0l1.525-1.53V8.67c0 .366.293.666.666.666.367 0 .667-.3.667-.666V4.281l1.526 1.53zm4.178 8.121a.651.651 0 01-.18-.126l-2.666-2.665a.66.66 0 010-.946.66.66 0 01.946-.001l1.526 1.53V6.672a.66.66 0 01.666-.666c.367 0 .667.293.667.666v5.054l1.525-1.53a.66.66 0 01.946 0c.26.26.26.679 0 .945l-2.665 2.665a.663.663 0 01-.765.128z"
+        fill="#ababab"
+        fillRule="evenodd"
+      />
+    </svg>
+  </div>
+</div>
+`;

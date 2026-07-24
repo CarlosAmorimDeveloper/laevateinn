@@ -1,0 +1,64 @@
+@import "../../../src/global.less";
+
+.TariffExpandableItem-Institutional {
+  .ds-header {
+    display: flex;
+    padding-bottom: 8px;
+    justify-content: space-between;
+
+    .ds-header-left {
+      display: flex;
+      align-items: center;
+
+      h3 {
+        margin-right: 8px;
+      }
+
+      p {
+        font-size: var(--font-size-small);
+        line-height: 32px;
+        font-weight: 700;
+      }
+    }
+
+    .ds-header-tax {
+      padding: 0px 12px;
+      border: 1px solid var(--brand-1100);
+      border-radius: 30px;
+      text-align: center;
+      align-items: center;
+      display: flex;
+
+      p {
+        font-size: var(--font-size-label);
+        line-height: 24px;
+        font-weight: 600;
+      }
+    }
+  }
+
+  @media (max-width: 600px) {
+    margin-left: 0px;
+  }
+}
+
+.ds-description-tariff-expandable-item {
+  font-size: var(--font-size-body);
+  line-height: 25px;
+}
+
+@media (max-width: 600px) {
+  .ds-header {
+    align-items: flex-start;
+    padding-bottom: 8px;
+
+    .ds-header-left {
+      display: flex;
+
+      .ds-header-tax {
+        margin-left: 0px;
+        display: flex;
+      }
+    }
+  }
+}

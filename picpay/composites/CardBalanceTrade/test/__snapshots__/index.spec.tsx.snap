@@ -1,0 +1,26 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`CardBalanceTrade Should render tree of snapshot test in component 1`] = `
+<div
+  className="CardBalanceTrade"
+  data-component="CardBalanceTrade"
+>
+  <div
+    className="ds-container"
+    data-component="Box"
+  >
+    <p
+      className="ds-label"
+      data-component="Text"
+    >
+      label
+    </p>
+    <p
+      className="ds-value"
+      data-component="Text"
+    >
+      value
+    </p>
+  </div>
+</div>
+`;
